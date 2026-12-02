@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261201T233451Z",
-  "published_at": "2026-12-01T23:34:51+00:00",
-  "checked_at": "2026-12-01T23:34:51+00:00",
-  "valid_until": "2026-12-03T11:34:51+00:00",
+  "batch_id": "20261202T233444Z",
+  "published_at": "2026-12-02T23:34:44+00:00",
+  "checked_at": "2026-12-02T23:34:44+00:00",
+  "valid_until": "2026-12-04T11:34:44+00:00",
   "locale": "tr",
-  "input_digest": "51857b9123a7bd4eabc590ba6da3af92dade9b3ca94fe25c1cf853f717fc43eb",
+  "input_digest": "149277f661f509aeb53d255bed3366cff5e8c1061da72aa4344e731a1e977fe1",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "tr",
-      "data_as_of": "2026-12-02",
-      "reference_rate": "1327.450261",
-      "generated_at": "2026-12-01T23:34:51+00:00",
+      "data_as_of": "2026-12-03",
+      "reference_rate": "1327.385777",
+      "generated_at": "2026-12-02T23:34:44+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1327.450261 KRW"
+          "text": "1327.385777 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-02"
+          "text": "2026-12-03"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "USD/KRW, DXY 104,74 ile 1.326,1'e yükseldi; NDF 1.327,3 oldu",
-        "summary": "USD/KRW, KOSPI'nin %1,21 artışla 5.284,58'e çıkmasına karşın küresel dolar gücüyle Seul'de 1,3 won artarak 1.326,1'den kapandı (ECB 1.327,45). DXY 104,74'e (+%0,29) çıkınca 1A NDF 1.327,3'e yükseldi.",
+        "headline": "USD/KRW, KOSPI'nin 5.348'i aşmasına karşın 1.326,2'ye çıktı; NDF 1.325,2",
+        "summary": "Seul USD/KRW, 791,7 milyar wonluk yabancı alımıyla KOSPI'nin %1,22 artıp 5.348,86 olmasına rağmen 0,1 artarak 1.326,2 kapandı (ECB 1.327,39). ABD ADP (76 bin) sonrası 1A NDF 1.325,2'ye indi.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "tr",
-      "data_as_of": "2026-12-02",
-      "reference_rate": "1447.850000",
-      "generated_at": "2026-12-01T23:34:51+00:00",
+      "data_as_of": "2026-12-03",
+      "reference_rate": "1441.010000",
+      "generated_at": "2026-12-02T23:34:44+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1447.850000 KRW"
+          "text": "1441.010000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-02"
+          "text": "2026-12-03"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "EUR/KRW, DXY 104,74 ve %3,7 HICP ile 1.447,9 wona geriledi",
-        "summary": "EUR/KRW 1.447,9 wona düştü (ECB 1.447,85). Euro Bölgesi sanayi PMI'ının 4,5 yılın zirvesine çıkmasına rağmen %3,7'ye gevşeyen HICP ve 104,74'e tırmanan DXY, EUR/USD'yi %0,20 düşürerek 1,0859'a çekti.",
+        "headline": "EUR/KRW, Euro çekirdek enflasyonu ve Fransa endişeleriyle 1.441,0 wona düştü",
+        "summary": "EUR/KRW 1.441,0 wona geriledi (ECB 1.441,01). Çekirdek TÜFE'nin %2,4'e soğuması (HICP %3,7), Fransa mali belirsizliği ve ABD-Almanya getiri farkı EUR/USD'yi 1,0835'e çekti.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "tr",
-      "data_as_of": "2026-12-02",
-      "reference_rate": "8.303321",
-      "generated_at": "2026-12-01T23:34:51+00:00",
+      "data_as_of": "2026-12-03",
+      "reference_rate": "8.226352",
+      "generated_at": "2026-12-02T23:34:44+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.303321 KRW"
+          "text": "8.226352 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-02"
+          "text": "2026-12-03"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "JPY/KRW, USD/JPY 160'ı aşarken 100 yen başına 830,3 wona düştü",
-        "summary": "JPY/KRW 100 yen başına 830,3 wona geriledi (ECB 8,303). Getiri farkları USD/JPY'yi %0,80 artışla 160,86'ya taşıyıp 160 üzerine çıkarırken Tokyo'dan gelen müdahale uyarıları yenideki zayıflığı sınırlayamadı.",
+        "headline": "JPY/KRW, USD/JPY'nin 161'i aşarak 161,48'e çıkmasıyla 822,6 wona sert düştü",
+        "summary": "JPY/KRW 100 yen başına 822,6 wona sert geriledi (ECB 8,226). ABD getirileri USD/JPY'yi Temmuz sonundan bu yana en yüksek 161,48'e taşıdı; Katayama'nın uyarısına rağmen yen düştü.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "tr",
-      "data_as_of": "2026-12-02",
-      "reference_rate": "1733.059622",
-      "generated_at": "2026-12-01T23:34:51+00:00",
+      "data_as_of": "2026-12-03",
+      "reference_rate": "1728.140553",
+      "generated_at": "2026-12-02T23:34:44+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1733.059622 KRW"
+          "text": "1728.140553 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-02"
+          "text": "2026-12-03"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "GBP/KRW, sterlinin 1,301'e gerilemesiyle 1.733,1 wona düştü",
-        "summary": "GBP/KRW 1.733,1 wona geriledi (ECB 1.733,06). Güçlü ABD JOLTs (7,739 milyon) ve sanayi verileri dolar alımlarını hızlandırarak GBP/USD'yi %0,22 düşüşle Kasım 2025'ten bu yana en düşük 1,3010'a indirdi.",
+        "headline": "GBP/KRW, DXY'nin 104,8'de kalmasıyla 1,301 yakınındaki sterlinle 1.728,1'e indi",
+        "summary": "GBP/KRW 1.728,1 wona düştü (ECB 1.728,14). ABD tahvil getirileri ve 9 Aralık Fed faiz artışı beklentileri DXY'yi 104,7–104,8'de tutarak GBP/USD'yi 1,3010 desteğine bastırdı.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "tr",
-      "data_as_of": "2026-12-02",
-      "reference_rate": "199.178715",
-      "generated_at": "2026-12-01T23:34:51+00:00",
+      "data_as_of": "2026-12-03",
+      "reference_rate": "199.293281",
+      "generated_at": "2026-12-02T23:34:44+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "199.178715 KRW"
+          "text": "199.293281 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-02"
+          "text": "2026-12-03"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "CNY/KRW, 6,7069'luk güçlü fiksing rağmen 200'ün altına 199,2'ye indi",
-        "summary": "CNY/KRW 200'ün altına gerileyerek 199,2 wona indi (ECB 199,18). PBOC orta noktayı hafif güçlü 6,7069'a çekip CNH 6,66–6,67'de kalsa da referans kur uyarlamaları çaprazı aşağı çekti.",
+        "headline": "CNY/KRW, yuanın 6,65–6,66 bandında güçlü kalmasıyla 199,3 wona hafif yükseldi",
+        "summary": "CNY/KRW 199,3 won düzeyine hafif yükseldi (ECB 199,29). PBOC orta noktayı 6,7079'a çekse de yuanın 6,65–6,66'da istikrarını koruması çapraz kuru yukarı taşıdı.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "882.673901",
-      "data_as_of": "2026-12-02",
-      "headline": "AUD, RBA'nın sıkı duruş mesajıyla 0,664 yakınında 882,7 wona toparlandı",
-      "brief": "RBA Başkanı Bullock'un sıkı politika vurgusuyla Q3 GSYİH öncesi AUD/USD 0,663–0,665'e çıkarken kur 882,7 wona yükseldi."
+      "rate_to_krw": "879.415355",
+      "data_as_of": "2026-12-03",
+      "headline": "AUD, Avustralya 3. çeyrek GSYİH'nin %0,3 ile beklentiyi aşamamasıyla 879,4",
+      "brief": "Avustralya 3. çeyrek GSYİH %0,3'e yavaşlayınca AUD/USD 0,662–0,663'e, AUD/KRW 879,4 wona düştü."
     },
     "CAD": {
-      "rate_to_krw": "931.093248",
-      "data_as_of": "2026-12-02",
-      "headline": "CAD, WTI'daki %4,8 sıçramanın DXY gücünü dengelemesiyle 931,1 wonda",
-      "brief": "Hürmüz gerilimiyle WTI %4,8 artıp 85,9 dolara çıkarken USD/CAD 1,424–1,425'te kaldı; CAD 931,1 wona indi."
+      "rate_to_krw": "931.065452",
+      "data_as_of": "2026-12-03",
+      "headline": "CAD, Hürmüz gerginliğiyle WTI'ın 87 $'a çıkmasıyla 931,1 wonda sabit",
+      "brief": "WTI Hürmüz riskiyle %1,4 yükselip 86,8–87,4 dolara çıkarak CAD/KRW'yi 931,1 wonda tuttu."
     },
     "CHF": {
-      "rate_to_krw": "1574.948330",
-      "data_as_of": "2026-12-02",
-      "headline": "CHF, güçlü ABD verileriyle USD/CHF 0,847'ye çıkınca 1.574,9 wona düştü",
-      "brief": "Güçlü ABD JOLTs ve PMI verileri USD/CHF'yi 0,846–0,847'ye taşırken frank 1.574,9 wona geriledi."
+      "rate_to_krw": "1562.409194",
+      "data_as_of": "2026-12-03",
+      "headline": "CHF, ABD getirileriyle USD/CHF'nin 0,850'ye çıkmasıyla 1.562,4 wona düştü",
+      "brief": "Fed beklentileri ve ABD getirileri USD/CHF'yi 0,850'ye taşırken frank 1.562,4 wona indi."
     },
     "CNY": {
-      "rate_to_krw": "199.178715",
-      "data_as_of": "2026-12-02",
-      "headline": "CNY, 6,7069'luk güçlü fiksing rağmen 200 altına 199,2 wona düştü",
-      "brief": "Yuan, PBOC'nin 6,7069'luk orta noktasına ve 6,66–6,67'deki CNH'ye rağmen 200 altına 199,2 wona geriledi."
+      "rate_to_krw": "199.293281",
+      "data_as_of": "2026-12-03",
+      "headline": "CNY, yuanın 6,65–6,66 bandında güçlü kalmasıyla 199,3 wona çıktı",
+      "brief": "PBOC'nin 6,7079'luk sabitlemesine rağmen 6,65–6,66'daki yuan CNY/KRW'yi 199,3 wona taşıdı."
     },
     "EUR": {
-      "rate_to_krw": "1447.850000",
-      "data_as_of": "2026-12-02",
-      "headline": "EUR, 104,74 DXY ve %3,7 HICP ile 1.447,9 wona geriledi",
-      "brief": "Euro 1.447,9 wona düştü: %3,7'lik HICP ve 104,74'teki DXY, EUR/USD'yi %0,20 düşüşle 1,0859'a çekti."
+      "rate_to_krw": "1441.010000",
+      "data_as_of": "2026-12-03",
+      "headline": "EUR, %2,4 çekirdek TÜFE ve Fransa endişesiyle 1.441,0 wona geriledi",
+      "brief": "%2,4 çekirdek enflasyon ve Fransa mali endişeleri EUR/USD'yi 1,0835'e, EUR/KRW'yi 1.441,0'a çekti."
     },
     "GBP": {
-      "rate_to_krw": "1733.059622",
-      "data_as_of": "2026-12-02",
-      "headline": "GBP, sterlinin Kasım 2025'ten bu yana en düşük 1,301'e inmesiyle 1.733,1",
-      "brief": "ABD verileriyle artan dolar alımları GBP/USD'yi %0,22 düşüşle 1,3010'a, GBP/KRW'yi 1.733,1 wona çekti."
+      "rate_to_krw": "1728.140553",
+      "data_as_of": "2026-12-03",
+      "headline": "GBP, DXY'nin 104,8'de kalmasıyla 1,301'deki sterlinle 1.728,1 wona indi",
+      "brief": "Fed beklentileri DXY'yi 104,7–104,8'de tutarak GBP/USD'yi 1,3010'da, GBP/KRW'yi 1.728,1'de bastırdı."
     },
     "HKD": {
-      "rate_to_krw": "169.366914",
-      "data_as_of": "2026-12-02",
-      "headline": "HKD, 7,83–7,84 çıpasını koruyarak 169,4 wona hafif gevşedi",
-      "brief": "7,75–7,85 bandında 7,83–7,84'e sabitlenen Hong Kong doları 169,4 wona hafif geriledi."
+      "rate_to_krw": "169.387107",
+      "data_as_of": "2026-12-03",
+      "headline": "HKD, 7,83–7,84 çıpasında kalarak 169,4 wonda yatay seyretti",
+      "brief": "7,75–7,85 bandında 7,83–7,84'te sabitlenen Hong Kong doları 169,4 wonda yatay kaldı."
     },
     "JPY": {
-      "rate_to_krw": "8.303321",
-      "data_as_of": "2026-12-02",
-      "headline": "JPY, USD/JPY 160'ı aşıp 160,86'ya çıkınca 100 yen başına 830,3 won",
-      "brief": "Getiri farklarıyla USD/JPY %0,80 artarak 160,86'ya çıkarken Tokyo uyarıları arttı; JPY/KRW 830,3 wona indi."
+      "rate_to_krw": "8.226352",
+      "data_as_of": "2026-12-03",
+      "headline": "JPY, USD/JPY 161'i aşarak 161,48'e çıkınca 822,6 wona sert düştü",
+      "brief": "ABD getirileri Katayama'nın uyarısına rağmen USD/JPY'yi 161,48'e çıkarırken JPY/KRW 822,6'ya indi."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-02",
-      "headline": "KRW, KOSPI'deki 4. artış gününe rağmen USD gücüyle 1.326,1'e gevşedi",
-      "brief": "Yabancı girişleri KOSPI'yi %1,21 ile 5.284,58'e çıkarsa da DXY artışı Seul'ü 1.326,1'e (NDF 1.327,3) taşıdı."
+      "data_as_of": "2026-12-03",
+      "headline": "KRW, KOSPI'nin 5.348'i geçmesine rağmen 1.326,2; NDF 1.325,2",
+      "brief": "791,7 milyar won yabancı alımıyla KOSPI %1,22 artıp 5.348,86 olsa da Seul 1.326,2 kapandı (NDF 1.325,2)."
     },
     "USD": {
-      "rate_to_krw": "1327.450261",
-      "data_as_of": "2026-12-02",
-      "headline": "DXY güçlü ABD verileriyle 104,74'e çıktı; Seul 1.326,1'de kapandı",
-      "brief": "Güçlü JOLTs (7,739 milyon) DXY'yi %0,29 artırıp 104,74'e taşırken Seul 1.326,1'den (NDF 1.327,3) kapandı."
+      "rate_to_krw": "1327.385777",
+      "data_as_of": "2026-12-03",
+      "headline": "DXY 21 aylık zirve yakınında 104,7–104,8; Seul 1.326,2'de kapandı",
+      "brief": "ADP (76 bin) ve Fed fiyatlamasıyla DXY 104,7–104,8'de; Seul 1.326,2 (NDF 1.325,2) kapandı."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261201T233451Z",
-    "source_input_digest": "51857b9123a7bd4eabc590ba6da3af92dade9b3ca94fe25c1cf853f717fc43eb",
-    "translated_at": "2026-12-01T23:34:51+00:00",
+    "source_batch_id": "20261202T233444Z",
+    "source_input_digest": "149277f661f509aeb53d255bed3366cff5e8c1061da72aa4344e731a1e977fe1",
+    "translated_at": "2026-12-02T23:34:44+00:00",
     "direction": "ltr"
   }
 }

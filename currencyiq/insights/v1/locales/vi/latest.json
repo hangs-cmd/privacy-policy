@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261201T233451Z",
-  "published_at": "2026-12-01T23:34:51+00:00",
-  "checked_at": "2026-12-01T23:34:51+00:00",
-  "valid_until": "2026-12-03T11:34:51+00:00",
+  "batch_id": "20261202T233444Z",
+  "published_at": "2026-12-02T23:34:44+00:00",
+  "checked_at": "2026-12-02T23:34:44+00:00",
+  "valid_until": "2026-12-04T11:34:44+00:00",
   "locale": "vi",
-  "input_digest": "51857b9123a7bd4eabc590ba6da3af92dade9b3ca94fe25c1cf853f717fc43eb",
+  "input_digest": "149277f661f509aeb53d255bed3366cff5e8c1061da72aa4344e731a1e977fe1",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "vi",
-      "data_as_of": "2026-12-02",
-      "reference_rate": "1327.450261",
-      "generated_at": "2026-12-01T23:34:51+00:00",
+      "data_as_of": "2026-12-03",
+      "reference_rate": "1327.385777",
+      "generated_at": "2026-12-02T23:34:44+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1327.450261 KRW"
+          "text": "1327.385777 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-02"
+          "text": "2026-12-03"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "USD/KRW nhích lên 1.326,1 nhờ DXY 104,74; NDF tăng lên 1.327,3",
-        "summary": "USD/KRW tại Seoul tăng 1,3 KRW chốt 1.326,1 (ECB 1.327,45) do USD mạnh dù KOSPI tăng 1,21% lên 5.284,58. Với DXY đạt 104,74 (+0,29%), NDF 1M tăng lên 1.327,3.",
+        "headline": "USD/KRW nhích lên 1.326,2 dù KOSPI vượt 5.348; NDF lùi về 1.325,2",
+        "summary": "USD/KRW tại Seoul tăng 0,1 lên 1.326,2 (ECB 1.327,39) do USD mạnh dù KOSPI tăng 1,22% lên 5.348,86 nhờ khối ngoại mua ròng 791,7 tỷ KRW. Sau báo cáo ADP (76 nghìn), NDF lùi về 1.325,2.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "vi",
-      "data_as_of": "2026-12-02",
-      "reference_rate": "1447.850000",
-      "generated_at": "2026-12-01T23:34:51+00:00",
+      "data_as_of": "2026-12-03",
+      "reference_rate": "1441.010000",
+      "generated_at": "2026-12-02T23:34:44+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1447.850000 KRW"
+          "text": "1441.010000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-02"
+          "text": "2026-12-03"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "EUR/KRW giảm về 1.447,9 KRW khi DXY lên 104,74 và HICP đạt 3,7%",
-        "summary": "EUR/KRW giảm về 1.447,9 KRW (ECB 1.447,85). Dù PMI sản xuất Eurozone tăng nhanh nhất 4,5 năm, lạm phát HICP dịu xuống 3,7% và DXY lên 104,74 đã kéo EUR/USD giảm 0,20% xuống 1,0859.",
+        "headline": "EUR/KRW giảm về 1.441,0 KRW do lạm phát lõi Eurozone hạ nhiệt và rủi ro Pháp",
+        "summary": "EUR/KRW giảm xuống 1.441,0 KRW (ECB 1.441,01). Lạm phát lõi giảm còn 2,4% (HICP 3,7%), lo ngại tài khóa Pháp và chênh lệch lợi suất Mỹ–Đức kéo EUR/USD xuống vùng 1,0835.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "vi",
-      "data_as_of": "2026-12-02",
-      "reference_rate": "8.303321",
-      "generated_at": "2026-12-01T23:34:51+00:00",
+      "data_as_of": "2026-12-03",
+      "reference_rate": "8.226352",
+      "generated_at": "2026-12-02T23:34:44+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.303321 KRW"
+          "text": "8.226352 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-02"
+          "text": "2026-12-03"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "JPY/KRW giảm về 830,3 mỗi 100 JPY khi USD/JPY vượt 160 lên 160,86",
-        "summary": "JPY/KRW giảm xuống 830,3 KRW mỗi 100 JPY (ECB 8,303). Chênh lệch lợi suất đẩy USD/JPY tăng 0,80% lên đỉnh 4 tháng 160,86 vượt mốc 160, làm dấy lại cảnh báo can thiệp từ Tokyo.",
+        "headline": "JPY/KRW lao dốc về 822,6 mỗi 100 JPY khi USD/JPY vượt 161 lên 161,48",
+        "summary": "JPY/KRW giảm mạnh về 822,6 KRW mỗi 100 JPY (ECB 8,226). Lợi suất Mỹ đẩy USD/JPY lên 161,48; bất chấp cảnh báo hành động kiên quyết từ Bộ trưởng Katayama, đồng yên yếu vẫn kéo tỷ giá chéo giảm.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "vi",
-      "data_as_of": "2026-12-02",
-      "reference_rate": "1733.059622",
-      "generated_at": "2026-12-01T23:34:51+00:00",
+      "data_as_of": "2026-12-03",
+      "reference_rate": "1728.140553",
+      "generated_at": "2026-12-02T23:34:44+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1733.059622 KRW"
+          "text": "1728.140553 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-02"
+          "text": "2026-12-03"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "GBP/KRW lùi về 1.733,1 KRW khi bảng Anh giảm gần mốc 1,301",
-        "summary": "GBP/KRW giảm xuống 1.733,1 KRW (ECB 1.733,06). Dữ liệu JOLTs Mỹ (7,739 triệu) và sản xuất khả quan thúc đẩy lực mua USD, đẩy GBP/USD giảm 0,22% về 1,3010—mức thấp nhất từ tháng 11/2025.",
+        "headline": "GBP/KRW lùi về 1.728,1 KRW khi DXY quanh đỉnh 21 tháng ép bảng Anh ở 1,301",
+        "summary": "GBP/KRW giảm về 1.728,1 KRW (ECB 1.728,14). Lợi suất Mỹ tăng và kỳ vọng Fed nâng lãi suất ngày 9/12 giữ DXY ở 104,7–104,8, gây áp lực lên GBP/USD quanh ngưỡng 1,3010.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "vi",
-      "data_as_of": "2026-12-02",
-      "reference_rate": "199.178715",
-      "generated_at": "2026-12-01T23:34:51+00:00",
+      "data_as_of": "2026-12-03",
+      "reference_rate": "199.293281",
+      "generated_at": "2026-12-02T23:34:44+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "199.178715 KRW"
+          "text": "199.293281 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-02"
+          "text": "2026-12-03"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "CNY/KRW rơi xuống dưới 200 về 199,2 KRW dù PBOC ấn định 6,7069",
-        "summary": "CNY/KRW giảm xuống dưới 200 về quanh 199,2 KRW (ECB 199,18). Dù PBOC ấn định tỷ giá trung tâm mạnh hơn nhẹ ở 6,7069 và CNH giữ quanh 6,66–6,67, điều chỉnh tỷ giá tham chiếu đã kéo giảm cặp chéo.",
+        "headline": "CNY/KRW nhích lên 199,3 KRW khi nhân dân tệ giữ vững quanh 6,65–6,66",
+        "summary": "CNY/KRW tăng nhẹ lên quanh 199,3 KRW (ECB 199,29). Dù PBOC điều chỉnh nhẹ tỷ giá trung tâm từ 6,7069 lên 6,7079, đồng tệ ổn định quanh 6,65–6,66 đã nâng đỡ tỷ giá chéo.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "882.673901",
-      "data_as_of": "2026-12-02",
-      "headline": "AUD phục hồi lên 882,7 KRW quanh 0,664 nhờ phát biểu cứng rắn của RBA",
-      "brief": "AUD/USD nhích lên 0,663–0,665 trước GDP quý III khi Thống đốc RBA Bullock nhấn mạnh chính sách thắt chặt, đưa AUD lên 882,7 KRW."
+      "rate_to_krw": "879.415355",
+      "data_as_of": "2026-12-03",
+      "headline": "AUD giảm về 879,4 KRW sau khi GDP quý III Úc thấp hơn kỳ vọng ở 0,3%",
+      "brief": "GDP quý III Úc chậm lại 0,3% (dự báo 0,5%), ép AUD/USD quanh 0,662–0,663 và kéo AUD về 879,4 KRW."
     },
     "CAD": {
-      "rate_to_krw": "931.093248",
-      "data_as_of": "2026-12-02",
-      "headline": "CAD giữ ở 931,1 KRW khi dầu WTI tăng 4,8% bù đắp sức mạnh DXY",
-      "brief": "Dầu WTI vọt 4,8% lên quanh 85,9 USD do căng thẳng Hormuz, kìm USD/CAD ở 1,424–1,425 và CAD ở 931,1 KRW."
+      "rate_to_krw": "931.065452",
+      "data_as_of": "2026-12-03",
+      "headline": "CAD đi ngang ở 931,1 KRW khi WTI tăng gần 87 USD do căng thẳng Hormuz",
+      "brief": "Dầu WTI tăng 1,4% lên 86,8–87,4 USD do rủi ro Hormuz, giữ đồng CAD ổn định ở 931,1 KRW."
     },
     "CHF": {
-      "rate_to_krw": "1574.948330",
-      "data_as_of": "2026-12-02",
-      "headline": "CHF giảm về 1.574,9 KRW khi dữ liệu Mỹ đẩy USD/CHF lên 0,847",
-      "brief": "Số liệu JOLTs và PMI Mỹ khả quan đẩy USD/CHF lên 0,846–0,847, kéo đồng franc xuống 1.574,9 KRW."
+      "rate_to_krw": "1562.409194",
+      "data_as_of": "2026-12-03",
+      "headline": "CHF giảm về 1.562,4 KRW khi lợi suất Mỹ đẩy USD/CHF tiến sát 0,850",
+      "brief": "Kỳ vọng Fed và lợi suất Mỹ đẩy USD/CHF hướng tới 0,850, kéo đồng franc xuống 1.562,4 KRW."
     },
     "CNY": {
-      "rate_to_krw": "199.178715",
-      "data_as_of": "2026-12-02",
-      "headline": "CNY rơi dưới 200 về 199,2 KRW dù PBOC ấn định tỷ giá 6,7069",
-      "brief": "Nhân dân tệ lùi xuống dưới 200 về 199,2 KRW bất chấp tỷ giá tham chiếu 6,7069 và CNH ổn định ở 6,66–6,67."
+      "rate_to_krw": "199.293281",
+      "data_as_of": "2026-12-03",
+      "headline": "CNY nhích lên 199,3 KRW khi nhân dân tệ giữ vững vùng 6,65–6,66",
+      "brief": "Dù PBOC ấn định tỷ giá trung tâm 6,7079, đồng tệ vững tại 6,65–6,66 đưa CNY/KRW lên 199,3."
     },
     "EUR": {
-      "rate_to_krw": "1447.850000",
-      "data_as_of": "2026-12-02",
-      "headline": "EUR giảm về 1.447,9 KRW khi DXY lên 104,74 và HICP đạt 3,7%",
-      "brief": "Euro giảm về 1.447,9 KRW: lạm phát HICP 3,7% và DXY 104,74 kéo EUR/USD giảm 0,20% xuống 1,0859."
+      "rate_to_krw": "1441.010000",
+      "data_as_of": "2026-12-03",
+      "headline": "EUR giảm về 1.441,0 KRW do lạm phát lõi 2,4% và lo ngại tài khóa Pháp",
+      "brief": "Lạm phát lõi 2,4% cùng rủi ro Pháp kéo EUR/USD xuống 1,0835 và EUR/KRW về 1.441,0."
     },
     "GBP": {
-      "rate_to_krw": "1733.059622",
-      "data_as_of": "2026-12-02",
-      "headline": "GBP giảm về 1.733,1 KRW khi bảng Anh xuống đáy từ tháng 11/2025 ở 1,301",
-      "brief": "Lực mua USD sau dữ liệu Mỹ tích cực kéo GBP/USD giảm 0,22% về 1,3010 và GBP/KRW xuống 1.733,1."
+      "rate_to_krw": "1728.140553",
+      "data_as_of": "2026-12-03",
+      "headline": "GBP giảm về 1.728,1 KRW khi DXY ở 104,8 gây áp lực lên bảng Anh tại 1,301",
+      "brief": "Đặt cược Fed nâng lãi suất giữ DXY ở 104,7–104,8, ép GBP/USD tại 1,3010 và GBP/KRW về 1.728,1."
     },
     "HKD": {
-      "rate_to_krw": "169.366914",
-      "data_as_of": "2026-12-02",
-      "headline": "HKD lùi nhẹ về 169,4 KRW trong khi neo ổn định quanh 7,83–7,84",
-      "brief": "Neo quanh 7,83–7,84 trong biên độ 7,75–7,85, đô la Hồng Kông giảm nhẹ về 169,4 KRW."
+      "rate_to_krw": "169.387107",
+      "data_as_of": "2026-12-03",
+      "headline": "HKD giữ ổn định tại 169,4 KRW trong biên độ neo tỷ giá 7,83–7,84",
+      "brief": "Neo quanh 7,83–7,84 trong biên độ 7,75–7,85, đô la Hồng Kông đi ngang tại 169,4 KRW."
     },
     "JPY": {
-      "rate_to_krw": "8.303321",
-      "data_as_of": "2026-12-02",
-      "headline": "JPY giảm về 830,3 mỗi 100 JPY khi USD/JPY vượt 160 lên 160,86",
-      "brief": "Chênh lệch lợi suất đẩy USD/JPY tăng 0,80% lên 160,86, làm dấy lại cảnh báo can thiệp từ Tokyo và kéo JPY/KRW về 830,3."
+      "rate_to_krw": "8.226352",
+      "data_as_of": "2026-12-03",
+      "headline": "JPY lao dốc về 822,6 mỗi 100 JPY khi USD/JPY vượt 161 lên 161,48",
+      "brief": "Lợi suất Mỹ đẩy USD/JPY lên 161,48 bất chấp cảnh báo của Bộ trưởng Katayama, kéo JPY/KRW về 822,6."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-02",
-      "headline": "KRW giảm nhẹ 1,3 về 1.326,1 do USD mạnh dù KOSPI tăng phiên thứ 4",
-      "brief": "Dòng vốn ngoại đưa KOSPI lên 5.284,58 (+1,21%), nhưng USD mạnh khiến Seoul đóng cửa ở 1.326,1 (NDF 1.327,3)."
+      "data_as_of": "2026-12-03",
+      "headline": "KRW chốt ở 1.326,2 dù KOSPI vượt 5.348; NDF lùi về 1.325,2",
+      "brief": "Khối ngoại mua ròng 791,7 tỷ KRW đưa KOSPI lên 5.348,86 (+1,22%), nhưng Seoul chốt ở 1.326,2 (NDF 1.325,2)."
     },
     "USD": {
-      "rate_to_krw": "1327.450261",
-      "data_as_of": "2026-12-02",
-      "headline": "DXY chạm 104,74 nhờ dữ liệu Mỹ tích cực; Seoul chốt ở 1.326,1",
-      "brief": "Số liệu JOLTs mạnh (7,739 triệu) đẩy DXY tăng 0,29% lên 104,74 trong khi Seoul chốt ở 1.326,1 (NDF 1.327,3)."
+      "rate_to_krw": "1327.385777",
+      "data_as_of": "2026-12-03",
+      "headline": "DXY giữ đỉnh 21 tháng quanh 104,7–104,8; Seoul đóng cửa ở 1.326,2",
+      "brief": "Số liệu ADP (76 nghìn) và kỳ vọng Fed giữ DXY tại 104,7–104,8; Seoul đóng cửa 1.326,2 (NDF 1.325,2)."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261201T233451Z",
-    "source_input_digest": "51857b9123a7bd4eabc590ba6da3af92dade9b3ca94fe25c1cf853f717fc43eb",
-    "translated_at": "2026-12-01T23:34:51+00:00",
+    "source_batch_id": "20261202T233444Z",
+    "source_input_digest": "149277f661f509aeb53d255bed3366cff5e8c1061da72aa4344e731a1e977fe1",
+    "translated_at": "2026-12-02T23:34:44+00:00",
     "direction": "ltr"
   }
 }
