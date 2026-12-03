@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261202T233444Z",
-  "published_at": "2026-12-02T23:34:44+00:00",
-  "checked_at": "2026-12-02T23:34:44+00:00",
-  "valid_until": "2026-12-04T11:34:44+00:00",
+  "batch_id": "20261203T233351Z",
+  "published_at": "2026-12-03T23:33:51+00:00",
+  "checked_at": "2026-12-03T23:33:51+00:00",
+  "valid_until": "2026-12-05T11:33:51+00:00",
   "locale": "pt",
-  "input_digest": "149277f661f509aeb53d255bed3366cff5e8c1061da72aa4344e731a1e977fe1",
+  "input_digest": "8c2b156f1aea86dc12951d7fc317525aa52a07e360753f92da708eb09770ea95",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "pt",
-      "data_as_of": "2026-12-03",
-      "reference_rate": "1327.385777",
-      "generated_at": "2026-12-02T23:34:44+00:00",
+      "data_as_of": "2026-12-04",
+      "reference_rate": "1321.501801",
+      "generated_at": "2026-12-03T23:33:51+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1327.385777 KRW"
+          "text": "1321.501801 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-03"
+          "text": "2026-12-04"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "USD/KRW sobe a 1.326,2 apesar de KOSPI em 5.348; NDF recua a 1.325,2",
-        "summary": "USD/KRW avançou 0,1 a 1.326,2 em Seul (BCE 1.327,39) pela força do USD apesar dos +1,22% do KOSPI (5.348,86). Após ADP dos EUA de 76 mil vagas, o NDF 1M cedeu para 1.325,2.",
+        "headline": "USD/KRW atinge mínima de 26 meses em 1.321,3 com KOSPI a 5.518; NDF 1.317,8",
+        "summary": "USD/KRW recuou 4,9 a 1.321,3 em Seul (BCE 1.321,50) com alta de 3,17% do KOSPI (5.518,27), fluxo externo de 739,4 bi KRW e vendas exportadoras apesar do DXY >105. NDF 1M caiu a 1.317,8.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "pt",
-      "data_as_of": "2026-12-03",
-      "reference_rate": "1441.010000",
-      "generated_at": "2026-12-02T23:34:44+00:00",
+      "data_as_of": "2026-12-04",
+      "reference_rate": "1430.790000",
+      "generated_at": "2026-12-03T23:33:51+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1441.010000 KRW"
+          "text": "1430.790000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-03"
+          "text": "2026-12-04"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "EUR/KRW cai a 1.441,0 KRW com núcleo do IPC em 2,4% e tensão na França",
-        "summary": "EUR/KRW recuou para 1.441,0 KRW (BCE 1.441,01). O núcleo do IPC em 2,4% (IPCA 3,7%), incertezas fiscais francesas e spreads EUA-Alemanha levaram o EUR/USD perto de 1,0835.",
+        "headline": "EUR/KRW cai a 1.430,8 KRW com DXY acima de 105 levando EUR/USD a 1,0812",
+        "summary": "EUR/KRW recuou para 1.430,8 KRW (BCE 1.430,79). Apesar da revisão positiva do PMI composto europeu para 51,9, DXY acima de 105, temores franceses e força do won levaram EUR/USD a 1,0812.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "pt",
-      "data_as_of": "2026-12-03",
-      "reference_rate": "8.226352",
-      "generated_at": "2026-12-02T23:34:44+00:00",
+      "data_as_of": "2026-12-04",
+      "reference_rate": "8.241403",
+      "generated_at": "2026-12-03T23:33:51+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.226352 KRW"
+          "text": "8.241403 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-03"
+          "text": "2026-12-04"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "JPY/KRW despenca a 822,6 por 100 JPY com USD/JPY superando 161 a 161,48",
-        "summary": "JPY/KRW caiu para 822,6 KRW por 100 JPY (BCE 8,226). Os juros nos EUA levaram o USD/JPY a 161,48, máxima desde julho; apesar dos alertas de Katayama, a fraqueza do iene derrubou o par.",
+        "headline": "JPY/KRW reage a 824,1 por 100 JPY após diálogo cambial EUA-Japão",
+        "summary": "JPY/KRW subiu ligeiramente para 824,1 KRW por 100 JPY (BCE 8,241). Após atingir 161,48, USD/JPY recuou a 160,6–160,8 depois de conversa entre Bessent e Katayama com alertas de intervenção.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "pt",
-      "data_as_of": "2026-12-03",
-      "reference_rate": "1728.140553",
-      "generated_at": "2026-12-02T23:34:44+00:00",
+      "data_as_of": "2026-12-04",
+      "reference_rate": "1715.575540",
+      "generated_at": "2026-12-03T23:33:51+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1728.140553 KRW"
+          "text": "1715.575540 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-03"
+          "text": "2026-12-04"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "GBP/KRW cai a 1.728,1 KRW com DXY em 104,8 pressionando libra a 1,301",
-        "summary": "GBP/KRW baixou para 1.728,1 KRW (BCE 1.728,14). Rendimentos dos Treasuries e apostas de alta do Fed em 9 de dez. mantiveram o DXY em 104,7–104,8, pressionando GBP/USD em 1,3010.",
+        "headline": "GBP/KRW desliza a 1.715,6 KRW com libra abaixo de 1,30 apesar de PMI em 53,3",
+        "summary": "GBP/KRW caiu para 1.715,6 KRW (BCE 1.715,58). Mesmo com o PMI de serviços do Reino Unido em 53,3 (composto 53,4), a força do dólar puxou GBP/USD abaixo de 1,30 para 1,2970.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "pt",
-      "data_as_of": "2026-12-03",
-      "reference_rate": "199.293281",
-      "generated_at": "2026-12-02T23:34:44+00:00",
+      "data_as_of": "2026-12-04",
+      "reference_rate": "198.461731",
+      "generated_at": "2026-12-03T23:33:51+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "199.293281 KRW"
+          "text": "198.461731 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-03"
+          "text": "2026-12-04"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "CNY/KRW avança a 199,3 KRW com iuan firme perto de 6,65–6,66",
-        "summary": "CNY/KRW subiu levemente para cerca de 199,3 KRW (BCE 199,29). Embora o PBOC tenha ajustado o ponto médio para 6,7079, a firmeza do iuan em 6,65–6,66 sustentou o cruzamento.",
+        "headline": "CNY/KRW recua a 198,5 KRW com rali do won superando fixing de 6,7052",
+        "summary": "CNY/KRW caiu para cerca de 198,5 KRW (BCE 198,46). Embora o PBOC tenha fortalecido o ponto médio para 6,7052 ante 6,7079 e o iuan seguisse perto de 6,66, a força do won em Seul (1.321,3) pesou no par.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "879.415355",
-      "data_as_of": "2026-12-03",
-      "headline": "AUD cai a 879,4 KRW após PIB do 3.º tri da Austrália frustrar em 0,3%",
-      "brief": "O PIB do 3.º tri australiano desacelerou a 0,3% (est. 0,5%), pesando no AUD/USD em 0,662–0,663 e AUD a 879,4."
+      "rate_to_krw": "874.405671",
+      "data_as_of": "2026-12-04",
+      "headline": "AUD cai a 874,4 KRW com superávit comercial recuando a A$ 1,54 bi",
+      "brief": "O superávit comercial de out. caiu a A$ 1,54 bi antes do RBA, levando AUD/KRW a 874,4 com a força do won."
     },
     "CAD": {
-      "rate_to_krw": "931.065452",
-      "data_as_of": "2026-12-03",
-      "headline": "CAD estável a 931,1 KRW com WTI subindo perto de 87 $ por tensão em Ormuz",
-      "brief": "O WTI subiu 1,4% a 86,8–87,4 $ com riscos em Ormuz, amortecendo o DXY e mantendo o CAD em 931,1 KRW."
+      "rate_to_krw": "926.737483",
+      "data_as_of": "2026-12-04",
+      "headline": "CAD cai a 926,7 KRW após queda de 3% do petróleo WTI para US$ 84,3",
+      "brief": "Aversão ao risco derrubou o WTI em 3% a US$ 84,3 antes do BoC, puxando o CAD para 926,7 KRW."
     },
     "CHF": {
-      "rate_to_krw": "1562.409194",
-      "data_as_of": "2026-12-03",
-      "headline": "CHF cai a 1.562,4 KRW com juros dos EUA levando USD/CHF perto de 0,850",
-      "brief": "Apostas no Fed e juros maiores nos EUA elevaram USD/CHF a 0,850, derrubando o franco a 1.562,4 KRW."
+      "rate_to_krw": "1557.407206",
+      "data_as_of": "2026-12-04",
+      "headline": "CHF cai a 1.557,4 KRW com IPC suíço em 1,4% reforçando SNB em 0%",
+      "brief": "IPC suíço em 1,4% (-0,3% m/m) reforça pausa do SNB em 0%, levando USD/CHF a 0,851 e CHF a 1.557,4."
     },
     "CNY": {
-      "rate_to_krw": "199.293281",
-      "data_as_of": "2026-12-03",
-      "headline": "CNY sobe a 199,3 KRW com iuan firme perto de 6,65–6,66",
-      "brief": "Mesmo com o fixing do PBOC em 6,7079, a firmeza do iuan em 6,65–6,66 elevou o CNY/KRW para 199,3."
+      "rate_to_krw": "198.461731",
+      "data_as_of": "2026-12-04",
+      "headline": "CNY recua a 198,5 KRW com rali do won superando fixing de 6,7052",
+      "brief": "Mesmo com o fixing do PBOC em 6,7052 e iuan em 6,66, a disparada do won levou CNY/KRW a 198,5."
     },
     "EUR": {
-      "rate_to_krw": "1441.010000",
-      "data_as_of": "2026-12-03",
-      "headline": "EUR cai a 1.441,0 KRW com núcleo do IPC em 2,4% e tensão na França",
-      "brief": "Núcleo do IPC em 2,4% e temores fiscais franceses levaram EUR/USD para 1,0835 e EUR/KRW a 1.441,0."
+      "rate_to_krw": "1430.790000",
+      "data_as_of": "2026-12-04",
+      "headline": "EUR cai a 1.430,8 KRW com DXY >105 empurrando EUR/USD a 1,0812",
+      "brief": "Apesar do PMI composto em 51,9, DXY >105 e tensão francesa levaram EUR/USD a 1,0812 e EUR a 1.430,8."
     },
     "GBP": {
-      "rate_to_krw": "1728.140553",
-      "data_as_of": "2026-12-03",
-      "headline": "GBP cai a 1.728,1 KRW com DXY em 104,8 pressionando libra em 1,301",
-      "brief": "Apostas de alta do Fed mantiveram DXY em 104,7–104,8, pressionando GBP/USD em 1,3010 e GBP/KRW a 1.728,1."
+      "rate_to_krw": "1715.575540",
+      "data_as_of": "2026-12-04",
+      "headline": "GBP cai a 1.715,6 KRW abaixo de 1,30 apesar de PMI de serviços em 53,3",
+      "brief": "Mesmo com PMI de serviços em 53,3, a força do dólar puxou GBP/USD abaixo de 1,30 a 1,2970 e GBP a 1.715,6."
     },
     "HKD": {
-      "rate_to_krw": "169.387107",
-      "data_as_of": "2026-12-03",
-      "headline": "HKD segue estável em 169,4 KRW dentro da banda 7,83–7,84",
-      "brief": "Ancorado perto de 7,83–7,84 na banda 7,75–7,85, o dólar de Hong Kong manteve-se estável em 169,4 KRW."
+      "rate_to_krw": "168.711309",
+      "data_as_of": "2026-12-04",
+      "headline": "HKD recua a 168,7 KRW na banda 7,83–7,84 acompanhando força do won",
+      "brief": "Estável em 7,83–7,84 na banda 7,75–7,85, o dólar de HK acompanhou a queda do USD/KRW para 168,7 KRW."
     },
     "JPY": {
-      "rate_to_krw": "8.226352",
-      "data_as_of": "2026-12-03",
-      "headline": "JPY despenca a 822,6 por 100 JPY com USD/JPY superando 161 a 161,48",
-      "brief": "Os juros dos EUA levaram USD/JPY a 161,48 apesar dos alertas de Katayama, derrubando JPY/KRW a 822,6."
+      "rate_to_krw": "8.241403",
+      "data_as_of": "2026-12-04",
+      "headline": "JPY reage a 824,1 por 100 JPY após alerta cambial entre EUA e Japão",
+      "brief": "Conversas entre Bessent e Katayama recuaram USD/JPY de 161,48 para 160,7, elevando JPY/KRW a 824,1."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-03",
-      "headline": "KRW fecha a 1.326,2 apesar de KOSPI acima de 5.348; NDF a 1.325,2",
-      "brief": "Compras externas (791,7 bi KRW) elevaram o KOSPI 1,22% a 5.348,86, mas Seul fechou a 1.326,2 (NDF 1.325,2)."
+      "data_as_of": "2026-12-04",
+      "headline": "KRW atinge máxima de 26 meses a 1.321,3 com KOSPI a 5.518; NDF 1.317,8",
+      "brief": "Fluxo externo (739,4 bi), KOSPI +3,17% (5.518,27) e exportadores levaram Seul a 1.321,3 (NDF 1.317,8)."
     },
     "USD": {
-      "rate_to_krw": "1327.385777",
-      "data_as_of": "2026-12-03",
-      "headline": "DXY sustenta máximas de 21 meses em 104,7–104,8; Seul em 1.326,2",
-      "brief": "ADP (76 mil) e apostas no Fed sustentam DXY em 104,7–104,8; Seul fechou a 1.326,2 (NDF 1.325,2)."
+      "rate_to_krw": "1321.501801",
+      "data_as_of": "2026-12-04",
+      "headline": "DXY supera 105 com 181 mil pedidos e ISM 55,8; Seul fecha a 1.321,3",
+      "brief": "Pedidos de auxílio em 181 mil (menor desde 1969) e ISM 55,8 levaram DXY >105; Seul fechou a 1.321,3 (NDF 1.317,8)."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261202T233444Z",
-    "source_input_digest": "149277f661f509aeb53d255bed3366cff5e8c1061da72aa4344e731a1e977fe1",
-    "translated_at": "2026-12-02T23:34:44+00:00",
+    "source_batch_id": "20261203T233351Z",
+    "source_input_digest": "8c2b156f1aea86dc12951d7fc317525aa52a07e360753f92da708eb09770ea95",
+    "translated_at": "2026-12-03T23:33:51+00:00",
     "direction": "ltr"
   }
 }

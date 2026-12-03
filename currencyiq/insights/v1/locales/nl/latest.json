@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261202T233444Z",
-  "published_at": "2026-12-02T23:34:44+00:00",
-  "checked_at": "2026-12-02T23:34:44+00:00",
-  "valid_until": "2026-12-04T11:34:44+00:00",
+  "batch_id": "20261203T233351Z",
+  "published_at": "2026-12-03T23:33:51+00:00",
+  "checked_at": "2026-12-03T23:33:51+00:00",
+  "valid_until": "2026-12-05T11:33:51+00:00",
   "locale": "nl",
-  "input_digest": "149277f661f509aeb53d255bed3366cff5e8c1061da72aa4344e731a1e977fe1",
+  "input_digest": "8c2b156f1aea86dc12951d7fc317525aa52a07e360753f92da708eb09770ea95",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "nl",
-      "data_as_of": "2026-12-03",
-      "reference_rate": "1327.385777",
-      "generated_at": "2026-12-02T23:34:44+00:00",
+      "data_as_of": "2026-12-04",
+      "reference_rate": "1321.501801",
+      "generated_at": "2026-12-03T23:33:51+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1327.385777 KRW"
+          "text": "1321.501801 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-03"
+          "text": "2026-12-04"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "USD/KRW stijgt nipt naar 1.326,2 ondanks KOSPI 5.348; NDF naar 1.325,2",
-        "summary": "USD/KRW klom in Seoel 0,1 naar 1.326,2 KRW (EZB 1.327,39) door brede USD-kracht ondanks +1,22% voor KOSPI (5.348,86). Na 76K VS-ADP-banen zakte 1M NDF licht naar 1.325,2.",
+        "headline": "USD/KRW naar 26-maands dieptepunt 1.321,3 op KOSPI 5.518; NDF 1.317,8",
+        "summary": "USD/KRW daalde in Seoel met 4,9 naar 1.321,3 KRW (EZB 1.321,50) door +3,17% voor KOSPI (5.518,27), 739,4 mld KRW instroom en exportaanbod ondanks DXY >105. 1M NDF zakte naar 1.317,8.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "nl",
-      "data_as_of": "2026-12-03",
-      "reference_rate": "1441.010000",
-      "generated_at": "2026-12-02T23:34:44+00:00",
+      "data_as_of": "2026-12-04",
+      "reference_rate": "1430.790000",
+      "generated_at": "2026-12-03T23:33:51+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1441.010000 KRW"
+          "text": "1430.790000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-03"
+          "text": "2026-12-04"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "EUR/KRW daalt naar 1.441,0 KRW door lagere kerninflatie en Franse zorgen",
-        "summary": "EUR/KRW zakte naar 1.441,0 KRW (EZB 1.441,01). Kerninflatie van 2,4% (HICP 3,7%), Franse begrotingszorgen en bredere renteverschillen drukten EUR/USD omlaag naar 1,0835–1,0837.",
+        "headline": "EUR/KRW zakt naar 1.430,8 KRW nu DXY boven 105 EUR/USD naar 1,0812 duwt",
+        "summary": "EUR/KRW daalde naar 1.430,8 KRW (EZB 1.430,79). Ondanks een opwaartse bijstelling van de euro-PMI naar 51,9 duwden DXY boven 105, Franse zorgen en won-kracht EUR/USD naar 1,0812.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "nl",
-      "data_as_of": "2026-12-03",
-      "reference_rate": "8.226352",
-      "generated_at": "2026-12-02T23:34:44+00:00",
+      "data_as_of": "2026-12-04",
+      "reference_rate": "8.241403",
+      "generated_at": "2026-12-03T23:33:51+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.226352 KRW"
+          "text": "8.241403 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-03"
+          "text": "2026-12-04"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "JPY/KRW keldert naar 822,6 per 100 JPY nu USD/JPY boven 161 uitbreekt",
-        "summary": "JPY/KRW dook naar 822,6 KRW per 100 JPY (EZB 8,226). VS-rentes joegen USD/JPY op tot 161,48, het hoogste peil sinds eind juli; ondanks Katayama's waarschuwing drukte yen-zwakte de koers.",
+        "headline": "JPY/KRW veert op naar 824,1 per 100 JPY na VS-Japan-overleg en waarschuwing",
+        "summary": "JPY/KRW steeg licht naar 824,1 KRW per 100 JPY (EZB 8,241). Na een piek van 161,48 zakte USD/JPY terug naar 160,6–160,8 na valuta-overleg tussen Bessent en Katayama.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "nl",
-      "data_as_of": "2026-12-03",
-      "reference_rate": "1728.140553",
-      "generated_at": "2026-12-02T23:34:44+00:00",
+      "data_as_of": "2026-12-04",
+      "reference_rate": "1715.575540",
+      "generated_at": "2026-12-03T23:33:51+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1728.140553 KRW"
+          "text": "1715.575540 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-03"
+          "text": "2026-12-04"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "GBP/KRW daalt naar 1.728,1 KRW nu DXY rond 104,8 het pond bij 1,301 drukt",
-        "summary": "GBP/KRW gleed af naar 1.728,1 KRW (EZB 1.728,14). Hogere VS-rentes en Fed-verkrappingsverwachtingen voor 9 dec. hielden DXY rond 104,7–104,8 en zetten GBP/USD bij 1,3010 onder druk.",
+        "headline": "GBP/KRW daalt naar 1.715,6 KRW nu het pond onder 1,30 zakt ondanks PMI 53,3",
+        "summary": "GBP/KRW gleed af naar 1.715,6 KRW (EZB 1.715,58). Hoewel de Britse diensten-PMI steeg naar 53,3 (samengesteld 53,4), zette brede USD-kracht GBP/USD onder 1,30 bij 1,2970.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "nl",
-      "data_as_of": "2026-12-03",
-      "reference_rate": "199.293281",
-      "generated_at": "2026-12-02T23:34:44+00:00",
+      "data_as_of": "2026-12-04",
+      "reference_rate": "198.461731",
+      "generated_at": "2026-12-03T23:33:51+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "199.293281 KRW"
+          "text": "198.461731 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-03"
+          "text": "2026-12-04"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "CNY/KRW stijgt licht naar 199,3 KRW door stabiele yuan rond 6,65–6,66",
-        "summary": "CNY/KRW trok licht aan tot circa 199,3 KRW (EZB 199,29). Hoewel de PBOC het middenpunt nipt hoger zette op 6,7079, steunde een vaste yuan nabij 6,65–6,66 de kruiskoers.",
+        "headline": "CNY/KRW daalt naar 198,5 KRW doordat won-rally sterker PBOC-fixing overvleugelt",
+        "summary": "CNY/KRW zakte naar circa 198,5 KRW (EZB 198,46). Hoewel de PBOC de middenkoers versterkte naar 6,7052 en de yuan bij 6,66 bleef, drukte de won-rally in Seoel (1.321,3) de kruiskoers.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "879.415355",
-      "data_as_of": "2026-12-03",
-      "headline": "AUD daalt naar 879,4 KRW nu Australisch Q3-bbp tegenvalt op 0,3%",
-      "brief": "Australisch Q3-bbp viel terug tot 0,3% (raming 0,5%), wat AUD/USD rond 0,662–0,663 en AUD/KRW op 879,4 zette."
+      "rate_to_krw": "874.405671",
+      "data_as_of": "2026-12-04",
+      "headline": "AUD zakt naar 874,4 KRW nu handelsoverschot okt daalt naar A$1,54 mld",
+      "brief": "Het Australische handelsoverschot kromp tot A$1,54 mld voor de RBA, wat AUD/KRW met de sterke won naar 874,4 zette."
     },
     "CAD": {
-      "rate_to_krw": "931.065452",
-      "data_as_of": "2026-12-03",
-      "headline": "CAD stabiel op 931,1 KRW nu WTI stijgt naar 87 $ door Hormuz-zorgen",
-      "brief": "WTI-olie steeg 1,4% naar 86,8–87,4 $ door spanningen bij Hormuz en hield CAD/KRW stabiel op 931,1."
+      "rate_to_krw": "926.737483",
+      "data_as_of": "2026-12-04",
+      "headline": "CAD daalt naar 926,7 KRW nu WTI-olie 3% zakt naar $84,3/vat",
+      "brief": "Risk-off-verkoop duwde WTI 3% lager naar $84,3 voor het BoC-besluit, waardoor CAD/KRW daalde naar 926,7."
     },
     "CHF": {
-      "rate_to_krw": "1562.409194",
-      "data_as_of": "2026-12-03",
-      "headline": "CHF daalt naar 1.562,4 KRW nu VS-rentes USD/CHF naar 0,850 tillen",
-      "brief": "Fed-verwachtingen en hogere VS-rentes stuwden USD/CHF richting 0,850, waardoor CHF zakte naar 1.562,4 KRW."
+      "rate_to_krw": "1557.407206",
+      "data_as_of": "2026-12-04",
+      "headline": "CHF zakt naar 1.557,4 KRW nu Zwitserse CPI van 1,4% SNB-pauze stut",
+      "brief": "Zwitserse CPI koelde af tot 1,4% (-0,3% m/m) voor 0% SNB-rente; USD/CHF steeg naar 0,851 en CHF zakte naar 1.557,4."
     },
     "CNY": {
-      "rate_to_krw": "199.293281",
-      "data_as_of": "2026-12-03",
-      "headline": "CNY trekt aan naar 199,3 KRW door vaste yuan nabij 6,65–6,66",
-      "brief": "Ondanks het PBOC-fixing van 6,7079 steunde een vaste yuan rond 6,65–6,66 de koers op 199,3 KRW."
+      "rate_to_krw": "198.461731",
+      "data_as_of": "2026-12-04",
+      "headline": "CNY zakt naar 198,5 KRW doordat won-rally sterker 6,7052-fixing overstemt",
+      "brief": "Ondanks een sterker PBOC-fixing (6,7052) en stabiele yuan op 6,66 duwde de won-stijging CNY/KRW naar 198,5."
     },
     "EUR": {
-      "rate_to_krw": "1441.010000",
-      "data_as_of": "2026-12-03",
-      "headline": "EUR zakt naar 1.441,0 KRW door 2,4% kerninflatie en Franse zorgen",
-      "brief": "Kerninflatie van 2,4% en Franse begrotingszorgen drukten EUR/USD naar 1,0835 en EUR/KRW naar 1.441,0."
+      "rate_to_krw": "1430.790000",
+      "data_as_of": "2026-12-04",
+      "headline": "EUR daalt naar 1.430,8 KRW nu DXY boven 105 EUR/USD naar 1,0812 drukt",
+      "brief": "Ondanks PMI 51,9 duwden DXY >105 en Franse zorgen EUR/USD naar 1,0812 en EUR/KRW naar 1.430,8."
     },
     "GBP": {
-      "rate_to_krw": "1728.140553",
-      "data_as_of": "2026-12-03",
-      "headline": "GBP zakt naar 1.728,1 KRW nu DXY rond 104,8 pond bij 1,301 drukt",
-      "brief": "Fed-verkrappingskansen hielden DXY bij 104,7–104,8, wat GBP/USD op 1,3010 en GBP/KRW op 1.728,1 drukte."
+      "rate_to_krw": "1715.575540",
+      "data_as_of": "2026-12-04",
+      "headline": "GBP zakt naar 1.715,6 KRW onder 1,30 ondanks Britse diensten-PMI 53,3",
+      "brief": "Ondanks diensten-PMI 53,3 drukte USD-sterkte GBP/USD onder 1,30 naar 1,2970 en GBP/KRW naar 1.715,6."
     },
     "HKD": {
-      "rate_to_krw": "169.387107",
-      "data_as_of": "2026-12-03",
-      "headline": "HKD blijft stabiel op 169,4 KRW binnen de band 7,83–7,84",
-      "brief": "Gekoppeld rond 7,83–7,84 binnen 7,75–7,85 bleef de Hongkong-dollar vlak op 169,4 KRW."
+      "rate_to_krw": "168.711309",
+      "data_as_of": "2026-12-04",
+      "headline": "HKD zakt naar 168,7 KRW in pegband 7,83–7,84 door won-stijging",
+      "brief": "Stabiel rond 7,83–7,84 binnen 7,75–7,85 volgde de Hongkong-dollar de daling van USD/KRW naar 168,7 KRW."
     },
     "JPY": {
-      "rate_to_krw": "8.226352",
-      "data_as_of": "2026-12-03",
-      "headline": "JPY keldert naar 822,6 per 100 JPY nu USD/JPY door 161 naar 161,48 gaat",
-      "brief": "VS-rentes joegen USD/JPY naar 161,48 ondanks Katayama's waarschuwing, wat JPY/KRW op 822,6 zette."
+      "rate_to_krw": "8.241403",
+      "data_as_of": "2026-12-04",
+      "headline": "JPY herstelt naar 824,1 per 100 JPY na VS-Japan-waarschuwing",
+      "brief": "Overleg tussen Bessent en Katayama drukte USD/JPY van 161,48 naar 160,7 en tilde JPY/KRW naar 824,1."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-03",
-      "headline": "KRW naar 1.326,2 ondanks KOSPI boven 5.348; NDF op 1.325,2",
-      "brief": "Buitenlandse instroom (791,7 mld KRW) tilde KOSPI +1,22% naar 5.348,86; Seoel sloot op 1.326,2 (NDF 1.325,2)."
+      "data_as_of": "2026-12-04",
+      "headline": "KRW naar 26-maands top 1.321,3 dankzij KOSPI 5.518; NDF 1.317,8",
+      "brief": "Instroom van 739,4 mld KRW, KOSPI +3,17% (5.518,27) en exporteurs sloten Seoel op 1.321,3 (NDF 1.317,8)."
     },
     "USD": {
-      "rate_to_krw": "1327.385777",
-      "data_as_of": "2026-12-03",
-      "headline": "DXY blijft op 21-maands top rond 104,7–104,8; Seoel sluit op 1.326,2",
-      "brief": "ADP-banen (76K) en Fed-kansen houden DXY bij 104,7–104,8; Seoel sloot op 1.326,2 (NDF 1.325,2)."
+      "rate_to_krw": "1321.501801",
+      "data_as_of": "2026-12-04",
+      "headline": "DXY boven 105 na 181K aanvragen & ISM 55,8; Seoel sluit op 1.321,3",
+      "brief": "181K uitkeringsaanvragen (laagst sinds 1969) en ISM 55,8 tilden DXY >105; Seoel zakte naar 1.321,3 (NDF 1.317,8)."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261202T233444Z",
-    "source_input_digest": "149277f661f509aeb53d255bed3366cff5e8c1061da72aa4344e731a1e977fe1",
-    "translated_at": "2026-12-02T23:34:44+00:00",
+    "source_batch_id": "20261203T233351Z",
+    "source_input_digest": "8c2b156f1aea86dc12951d7fc317525aa52a07e360753f92da708eb09770ea95",
+    "translated_at": "2026-12-03T23:33:51+00:00",
     "direction": "ltr"
   }
 }
