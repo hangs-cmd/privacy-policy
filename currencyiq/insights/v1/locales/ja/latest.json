@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261203T233351Z",
-  "published_at": "2026-12-03T23:33:51+00:00",
-  "checked_at": "2026-12-03T23:33:51+00:00",
-  "valid_until": "2026-12-05T11:33:51+00:00",
+  "batch_id": "20261204T233412Z",
+  "published_at": "2026-12-04T23:34:12+00:00",
+  "checked_at": "2026-12-04T23:34:12+00:00",
+  "valid_until": "2026-12-06T11:34:12+00:00",
   "locale": "ja",
-  "input_digest": "8c2b156f1aea86dc12951d7fc317525aa52a07e360753f92da708eb09770ea95",
+  "input_digest": "75c783076b5fb91285be8ebd9975892753e11f7bab10d5d08cf4b290156b545d",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "ja",
-      "data_as_of": "2026-12-04",
-      "reference_rate": "1321.501801",
-      "generated_at": "2026-12-03T23:33:51+00:00",
+      "data_as_of": "2026-12-05",
+      "reference_rate": "1319.850014",
+      "generated_at": "2026-12-04T23:34:12+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1321.501801 KRW"
+          "text": "1319.850014 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-04"
+          "text": "2026-12-05"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "KOSPI 5,518急騰と輸出ネゴ売りでドル・ウォン26カ月ぶり安値1,321.3；NDF 1,317.8",
-        "summary": "ソウル市場のドル・ウォンはDXY 105突破にもかかわらず外国人7,394億ウォン買い越しとKOSPI 3.17%急騰（5,518.27）、輸出ネゴ売りで4.9ウォン安の1,321.3引け（ECB 1,321.50）。米失業申請18.1万件後もNDFは1,317.8へ低下。",
+        "headline": "KOSPI 5%急落でソウル1,322.7引け；米雇用減でNDFは1,316.5へ急落",
+        "summary": "ソウル市場のドル・ウォンは一時26カ月ぶり安値の1,314.6をつけた後、OpenAI懸念によるKOSPI 5.01%急落（5,241.55）と外人売りで1,322.7（+1.4、ECB 1,319.85）引け。米NFP（-6千人）でDXY 104.8、NDF 1,316.5へ下落。",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "ja",
-      "data_as_of": "2026-12-04",
-      "reference_rate": "1430.790000",
-      "generated_at": "2026-12-03T23:33:51+00:00",
+      "data_as_of": "2026-12-05",
+      "reference_rate": "1425.570000",
+      "generated_at": "2026-12-04T23:34:12+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1430.790000 KRW"
+          "text": "1425.570000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-04"
+          "text": "2026-12-05"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "DXY 105突破とEUR/USD 1.0812下落でEUR/KRWは1,430.8へ急落",
-        "summary": "EUR/KRWは1,430.8ウォン台（ECB基準1,430.79）へ急落。ユーロ圏11月総合PMI改定値が51.9へ上方修正されたものの、DXYの105突破と仏財政懸念でEUR/USDが1.0812へ下げ、ウォン高も加わった。",
+        "headline": "米雇用ショックでEUR/USD 1.086へ反発もEUR/KRWは1,425.6へ下落",
+        "summary": "EUR/KRWは1,425.6ウォン台（ECB基準1,425.57）へ下落。ECB基準1.0801後、米11月非農業部門雇用者数の6千人減という予想外の悪化でEUR/USDは1.086近辺へ反発したが、仏財政懸念が上値を抑えた。",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "ja",
-      "data_as_of": "2026-12-04",
-      "reference_rate": "8.241403",
-      "generated_at": "2026-12-03T23:33:51+00:00",
+      "data_as_of": "2026-12-05",
+      "reference_rate": "8.195286",
+      "generated_at": "2026-12-04T23:34:12+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.241403 KRW"
+          "text": "8.195286 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-04"
+          "text": "2026-12-05"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "日米財務相協議の介入牽制でUSD/JPY 160.7へ反落；円・ウォン824.1",
-        "summary": "JPY/KRWは100円当たり824.1ウォン台（ECB基準8.241）へ小反発。一時161.48円まで上昇したUSD/JPYはベッセント米財務長官と片山財務相のオンライン協議および断固たる措置の警告を受け160.6〜160.8円台へ反落した。",
+        "headline": "介入警戒のなかUSD/JPY 160.7前後；円・ウォンは819.5へ小幅低下",
+        "summary": "JPY/KRWは100円当たり819.5ウォン台（ECB基準8.195）へ低下。米雇用6千人減に伴う米金利低下でUSD/JPYは161.1円から160.7円近辺へ緩んだものの、日銀利上げ観測と為替介入警戒の綱引きで小幅な値動きにとどまった。",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "ja",
-      "data_as_of": "2026-12-04",
-      "reference_rate": "1715.575540",
-      "generated_at": "2026-12-03T23:33:51+00:00",
+      "data_as_of": "2026-12-05",
+      "reference_rate": "1709.050148",
+      "generated_at": "2026-12-04T23:34:12+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1715.575540 KRW"
+          "text": "1709.050148 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-04"
+          "text": "2026-12-05"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "英サービスPMI 53.3もポンド1.30割れでGBP/KRWは1,715.6へ下落",
-        "summary": "GBP/KRWは1,715.6ウォン台（ECB基準1,715.58）へ下落。英11月サービスPMIが53.3（総合53.4）へ改善しBOEのタカ派観測を支えたが、ドル高でGBP/USDが1.30を割り込み1.2970へ軟化した。",
+        "headline": "NFP悪化によるドル反落でポンド1.30回復もGBP/KRWは1,709.1へ下落",
+        "summary": "GBP/KRWは1,709.1ウォン台（ECB基準1,709.05）へ下落。AI・暗号資産安に伴うリスクオフで軟調に推移した後、米雇用悪化によるドル安とBOE 12月利上げ観測を背景にGBP/USDは1.30付近へ持ち直した。",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "ja",
-      "data_as_of": "2026-12-04",
-      "reference_rate": "198.461731",
-      "generated_at": "2026-12-03T23:33:51+00:00",
+      "data_as_of": "2026-12-05",
+      "reference_rate": "197.861178",
+      "generated_at": "2026-12-04T23:34:12+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "198.461731 KRW"
+          "text": "197.861178 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-04"
+          "text": "2026-12-05"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "PBOCの6.7052元元高設定もウォン急伸でCNY/KRWは198.5へ下落",
-        "summary": "CNY/KRWは198.5ウォン台（ECB基準198.46）へ下落した。PBOCが基準値を6.7079元から6.7052元へ元高設定し人民元が6.66元台で底堅く推移したものの、ソウル市場での急激なウォン高（1,321.3）がクロスを押し下げた。",
+        "headline": "PBOCの6.7050元高設定も米半導体調査と中国株安でCNY/KRWは197.9へ小幅安",
+        "summary": "CNY/KRWは197.9ウォン台（ECB基準197.86）へ小幅下落。PBOCが基準値を6.7050元へ元高設定したものの、米半導体関連の調査報道と香港株安でオンショア人民元が6.6706元へ軟化し、基準1,319.85ウォンに対し低下した。",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "874.405671",
-      "data_as_of": "2026-12-04",
-      "headline": "豪10月貿易黒字15.4億豪ドル縮小とウォン高で874.4ウォンへ下落",
-      "brief": "豪10月貿易黒字の15.4億豪ドル縮小とRBA据え置き観測、ウォン高が重なり874.4ウォンへ下落した。"
+      "rate_to_krw": "866.924106",
+      "data_as_of": "2026-12-05",
+      "headline": "Q3 GDP 0.3%減速も0.660維持し豪ドルは866.9ウォンへ低下",
+      "brief": "Q3 GDP 0.3%増に減速も4.9%インフレでRBA利下げ観測後退し0.660維持、豪ドルは866.9ウォンへ。"
     },
     "CAD": {
-      "rate_to_krw": "926.737483",
-      "data_as_of": "2026-12-04",
-      "headline": "WTI原油3%急落の84.3ドル割れでカナダドルは926.7ウォンへ下落",
-      "brief": "リスクオフでWTIが84.3ドルへ3%下落しBOC会合控えの警戒とウォン高で926.7ウォンへ下げた。"
+      "rate_to_krw": "924.974046",
+      "data_as_of": "2026-12-05",
+      "headline": "加雇用2.4万人増・失業率6.4%で利上げ観測も925.0ウォンへ小幅安",
+      "brief": "加雇用2.4万人増と失業率6.4%がBOC利上げ観測を強めたがWTI 83.15ドル下落で925.0ウォンへ。"
     },
     "CHF": {
-      "rate_to_krw": "1557.407206",
-      "data_as_of": "2026-12-04",
-      "headline": "スイスCPI 1.4%鈍化とSNB 0%据え置き観測で1,557.4ウォン",
-      "brief": "スイス11月CPIの1.4%鈍化でSNB 0%維持観測が強まり、USD/CHF 0.851とウォン高で1,557.4へ。"
+      "rate_to_krw": "1545.668438",
+      "data_as_of": "2026-12-05",
+      "headline": "SNB会合控えUSD/CHF 0.8537近辺；スイスフラン1,545.7ウォン",
+      "brief": "SNB政策金利0.00%・10年債利回り0.629%でUSD/CHFは0.8537前後、フランは1,545.7ウォンへ。"
     },
     "CNY": {
-      "rate_to_krw": "198.461731",
-      "data_as_of": "2026-12-04",
-      "headline": "PBOC 6.7052元元高設定もウォン急伸でCNY/KRWは198.5へ下落",
-      "brief": "PBOC基準値の6.7052元設定後もソウル市場のウォン急騰を受けCNY/KRWは198.5ウォンへ下げた。"
+      "rate_to_krw": "197.861178",
+      "data_as_of": "2026-12-05",
+      "headline": "PBOC 6.7050元高設定も米半導体調査で人民元197.9ウォンへ低下",
+      "brief": "PBOC基準値6.7050も米半導体調査や香港株安で6.6706元へ軟化し、197.9ウォンへ低下した。"
     },
     "EUR": {
-      "rate_to_krw": "1430.790000",
-      "data_as_of": "2026-12-04",
-      "headline": "DXY 105突破とEUR/USD 1.0812下落で1,430.8ウォンへ急落",
-      "brief": "ユーロPMI改定51.9もDXY 105突破と仏懸念でEUR/USDが1.0812へ下げ1,430.8ウォンへ急落。"
+      "rate_to_krw": "1425.570000",
+      "data_as_of": "2026-12-05",
+      "headline": "米雇用ショックでEUR/USD 1.086反発も1,425.6ウォンへ下落",
+      "brief": "米NFP 6千人減でEUR/USDは1.0801から1.086へ反発したが仏財政懸念で1,425.6ウォン引け。"
     },
     "GBP": {
-      "rate_to_krw": "1715.575540",
-      "data_as_of": "2026-12-04",
-      "headline": "英サービスPMI 53.3もポンド1.30割れで1,715.6ウォンへ下落",
-      "brief": "英サービスPMI 53.3でもドル高に押されGBP/USDが1.30を割り込み1,715.6ウォンへ下げた。"
+      "rate_to_krw": "1709.050148",
+      "data_as_of": "2026-12-05",
+      "headline": "米雇用悪化後のドル安でポンド1.30回復も1,709.1ウォンへ下落",
+      "brief": "リスクオフ後の米雇用悪化とBOE利上げ観測でGBP/USDは1.30付近へ戻したが1,709.1ウォンへ。"
     },
     "HKD": {
-      "rate_to_krw": "168.711309",
-      "data_as_of": "2026-12-04",
-      "headline": "ペッグ7.83〜7.84安定もウォン高連動で香港ドルは168.7ウォン",
-      "brief": "ドルペッグ7.83〜7.84安定の中、基準レート1,321.50ウォン連動で168.7ウォンへ下落した。"
+      "rate_to_krw": "168.481203",
+      "data_as_of": "2026-12-05",
+      "headline": "アジア株安のなか7.8347安定も基準連動で香港ドル168.5ウォン",
+      "brief": "ペッグ帯7.75〜7.85内の7.8347で安定し、ECB基準1,319.85ウォン連動で168.5ウォンへ。"
     },
     "JPY": {
-      "rate_to_krw": "8.241403",
-      "data_as_of": "2026-12-04",
-      "headline": "日米財務相の介入牽制でUSD/JPY 160.7へ反落；円・ウォン824.1",
-      "brief": "ベッセント・片山両氏協議でUSD/JPYが161.48円から160.7円へ反落し100円当たり824.1ウォンへ。"
+      "rate_to_krw": "8.195286",
+      "data_as_of": "2026-12-05",
+      "headline": "介入警戒のなかUSD/JPY 160.7前後；円・ウォンは819.5ウォンへ低下",
+      "brief": "米NFP 6千人減で米金利が低下しUSD/JPYは160.7近辺へ緩み、100円当たり819.5ウォンへ。"
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-04",
-      "headline": "KOSPI 5,518急騰と輸出ネゴ売りでウォン1,321.3（NDF 1,317.8）",
-      "brief": "外人7,394億ウォン買いとKOSPI +3.17%・輸出売りで26カ月ぶり高値1,321.3（NDF 1,317.8）。"
+      "data_as_of": "2026-12-05",
+      "headline": "KOSPI 5%安でソウル1,322.7引け；米雇用減でNDF 1,316.5へ反発",
+      "brief": "1,314.6後にKOSPI 5.01%急落で1,322.7引けも、米NFP（-6千人）でNDFは1,316.5へ低下。"
     },
     "USD": {
-      "rate_to_krw": "1321.501801",
-      "data_as_of": "2026-12-04",
-      "headline": "米失業申請18.1万件・ISM 55.8でDXY 105突破；ソウル1,321.3引け",
-      "brief": "1969年以来の18.1万件とISM 55.8でDXYは105突破もソウルは1,321.3（NDF 1,317.8）引け。"
+      "rate_to_krw": "1319.850014",
+      "data_as_of": "2026-12-05",
+      "headline": "米雇用6千人減ショックでDXY 104.8へ反落；1M NDF 1,316.5",
+      "brief": "米NFP 6千人減（失業率4.0%）を受けDXYは105.3から104.8へ急落し、NDFも1,316.5へ下落。"
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261203T233351Z",
-    "source_input_digest": "8c2b156f1aea86dc12951d7fc317525aa52a07e360753f92da708eb09770ea95",
-    "translated_at": "2026-12-03T23:33:51+00:00",
+    "source_batch_id": "20261204T233412Z",
+    "source_input_digest": "75c783076b5fb91285be8ebd9975892753e11f7bab10d5d08cf4b290156b545d",
+    "translated_at": "2026-12-04T23:34:12+00:00",
     "direction": "ltr"
   }
 }
