@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261206T233013Z",
-  "published_at": "2026-12-06T23:30:13+00:00",
-  "checked_at": "2026-12-06T23:30:13+00:00",
-  "valid_until": "2026-12-08T11:30:13+00:00",
+  "batch_id": "20261207T233326Z",
+  "published_at": "2026-12-07T23:33:26+00:00",
+  "checked_at": "2026-12-07T23:33:26+00:00",
+  "valid_until": "2026-12-09T11:33:26+00:00",
   "locale": "vi",
-  "input_digest": "75c783076b5fb91285be8ebd9975892753e11f7bab10d5d08cf4b290156b545d",
+  "input_digest": "1b15645071f882fd52e48a8f0b3e91227f5c78bd4b6eb15d2e84c9d3f5b3d96c",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "vi",
-      "data_as_of": "2026-12-07",
-      "reference_rate": "1319.850014",
-      "generated_at": "2026-12-06T23:30:13+00:00",
+      "data_as_of": "2026-12-08",
+      "reference_rate": "1312.323976",
+      "generated_at": "2026-12-07T23:33:26+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1319.850014 KRW"
+          "text": "1312.323976 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-07"
+          "text": "2026-12-08"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "USD/KRW Seoul chốt 1.322,7 khi KOSPI giảm 5% trước khi NDF rơi về 1.316,5",
-        "summary": "Sau đáy 26 tháng 1.314,6, Seoul đóng cửa 1.322,7 (+1,4; ECB 1.319,85) khi KOSPI lao dốc 5,01% (5.241,55) do lo ngại OpenAI và khối ngoại bán ròng. Sau NFP (-6.000), DXY lùi về 104,8 và NDF 1M về 1.316,5.",
+        "headline": "USD/KRW chốt Seoul ở đáy 26 tháng 1.314,4 nhờ lực bán xuất khẩu; NDF 1.311,5",
+        "summary": "USD/KRW tại Seoul giảm 8,3 won xuống 1.314,4 (ECB 1.312,32), thấp nhất từ 9/2024, do lực bán USD của hãng chip và dư chấn NFP (-6.000) dù KOSPI giảm 0,34% (5.223,94); 1M NDF ở 1.311,5.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "vi",
-      "data_as_of": "2026-12-07",
-      "reference_rate": "1425.570000",
-      "generated_at": "2026-12-06T23:30:13+00:00",
+      "data_as_of": "2026-12-08",
+      "reference_rate": "1425.840000",
+      "generated_at": "2026-12-07T23:33:26+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1425.570000 KRW"
+          "text": "1425.840000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-07"
+          "text": "2026-12-08"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "EUR/KRW giảm về 1.425,6 KRW dù cú sốc NFP kéo EUR/USD bật lại gần 1,086",
-        "summary": "EUR/KRW hạ về 1.425,6 KRW (ECB 1.425,57). Từ mốc 1,0801, EUR/USD hồi lên 1,086 sau báo cáo bảng lương Mỹ giảm bất ngờ 6.000 việc, song rủi ro tài khóa Pháp hạn chế đà tăng so với won.",
+        "headline": "EUR/KRW nhích lên 1.425,8 KRW khi USD dịu trước FOMC đẩy EUR/USD tới 1,0865",
+        "summary": "EUR/KRW tăng nhẹ lên 1.425,8 KRW (ECB 1.425,84). Đà suy yếu của USD sau báo cáo NFP (-6.000) nâng EUR/USD lên 1,083–1,0865 trước thềm Fed, nhưng thận trọng tại Pháp hạn chế đà tăng.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "vi",
-      "data_as_of": "2026-12-07",
-      "reference_rate": "8.195286",
-      "generated_at": "2026-12-06T23:30:13+00:00",
+      "data_as_of": "2026-12-08",
+      "reference_rate": "8.179909",
+      "generated_at": "2026-12-07T23:33:26+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.195286 KRW"
+          "text": "8.179909 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-07"
+          "text": "2026-12-08"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "JPY/KRW hạ về 819,5 mỗi 100 JPY với USD/JPY quanh 160,7 giữa cảnh báo can thiệp",
-        "summary": "JPY/KRW lùi về 819,5 KRW mỗi 100 JPY (ECB 8,195). Dù lợi suất Mỹ giảm sau NFP -6.000 kéo USD/JPY từ 161,1 xuống 160,7, cảnh giác can thiệp và kỳ vọng BoJ giữ biên độ hẹp.",
+        "headline": "JPY/KRW giảm về 818,0 mỗi 100 JPY với USD/JPY quanh 160,8 giữa thận trọng BoJ",
+        "summary": "JPY/KRW hạ xuống 818,0 KRW mỗi 100 JPY (ECB 8,180). USD/JPY neo ở 160,4–161,1 giữa bất định chính sách BoJ và cảnh giác can thiệp, khiến yên yếu đi trước đồng won tăng giá.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "vi",
-      "data_as_of": "2026-12-07",
-      "reference_rate": "1709.050148",
-      "generated_at": "2026-12-06T23:30:13+00:00",
+      "data_as_of": "2026-12-08",
+      "reference_rate": "1704.123342",
+      "generated_at": "2026-12-07T23:33:26+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1709.050148 KRW"
+          "text": "1704.123342 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-07"
+          "text": "2026-12-08"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "GBP/KRW giảm về 1.709,1 KRW khi bảng Anh hồi phục sát 1,30 sau tin việc làm Mỹ",
-        "summary": "GBP/KRW hạ về 1.709,1 KRW (ECB 1.709,05). Áp lực né rủi ro công nghệ đè nặng đầu phiên trước khi NFP Mỹ yếu và kỳ vọng BoE tăng lãi suất kéo GBP/USD trở lại gần mốc 1,3000.",
+        "headline": "GBP/KRW lùi về 1.704,1 KRW khi bảng Anh đi ngang quanh 1,30 chờ các NHTW",
+        "summary": "GBP/KRW giảm xuống 1.704,1 KRW (ECB 1.704,12). Trong khi GBP/USD dao động hẹp ở 1,298–1,300 trước loạt quyết định lãi suất, đà tăng mạnh của won kéo tỷ giá xuống thấp hơn.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "vi",
-      "data_as_of": "2026-12-07",
-      "reference_rate": "197.861178",
-      "generated_at": "2026-12-06T23:30:13+00:00",
+      "data_as_of": "2026-12-08",
+      "reference_rate": "196.876683",
+      "generated_at": "2026-12-07T23:33:26+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "197.861178 KRW"
+          "text": "196.876683 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-07"
+          "text": "2026-12-08"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "CNY/KRW lùi về 197,9 KRW dù PBOC định giá 6,7050 giữa áp lực điều tra chip Mỹ",
-        "summary": "CNY/KRW giảm về quanh 197,9 KRW (ECB 197,86). Dù PBOC hạ nhẹ tỷ giá trung tâm về 6,7050, tin điều tra bán dẫn Mỹ và chứng khoán Hồng Kông giảm kéo nhân dân tệ về 6,6706 bên cạnh tỷ giá tham chiếu 1.319,85.",
+        "headline": "CNY/KRW giảm về 196,9 KRW dù nhân dân tệ giữ mốc 6,67 trước đà tăng của won",
+        "summary": "CNY/KRW hạ về quanh 196,9 KRW (ECB 196,88). Dù tỷ giá trung tâm PBOC 6,7073 và thặng dư thương mại giữ nhân dân tệ quanh 6,67, việc tham chiếu USD/KRW giảm xuống 1.312,32 kéo cặp này đi xuống.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "866.924106",
-      "data_as_of": "2026-12-07",
-      "headline": "AUD giảm về 866,9 KRW nhưng giữ mốc 0,660 dù GDP quý 3 chậm còn 0,3%",
-      "brief": "GDP 0,3% và lạm phát 4,9% đẩy lùi việc RBA cắt giảm, giúp AUD/USD giữ 0,660 khi AUD/KRW ở 866,9."
+      "rate_to_krw": "865.089188",
+      "data_as_of": "2026-12-08",
+      "headline": "AUD giảm về 865,1 KRW nhưng giữ mốc 0,659 trước kỳ họp giữ lãi 4,85% của RBA",
+      "brief": "AUD/USD quanh 0,658–0,659 trước quyết định RBA 7–8/12 (4,85%), trong khi won tăng kéo AUD về 865,1."
     },
     "CAD": {
-      "rate_to_krw": "924.974046",
-      "data_as_of": "2026-12-07",
-      "headline": "CAD lùi về 925,0 KRW khi +24K việc làm & thất nghiệp 6,4% bù giá dầu",
-      "brief": "Thị trường việc làm (+24K; thất nghiệp 6,4%) củng cố kỳ vọng BoC tăng lãi dù WTI xuống 83,15 USD (925,0)."
+      "rate_to_krw": "923.053020",
+      "data_as_of": "2026-12-08",
+      "headline": "CAD lùi về 923,1 KRW khi dầu WTI giảm 2% đẩy USD/CAD lên 1,425 trước BoC",
+      "brief": "WTI giảm ~2% về 81–82 USD trước kỳ họp BoC và Fed đẩy USD/CAD lên 1,422–1,425 (CAD 923,1)."
     },
     "CHF": {
-      "rate_to_krw": "1545.668438",
-      "data_as_of": "2026-12-07",
-      "headline": "CHF giảm về 1.545,7 KRW với USD/CHF quanh 0,8537 trước kỳ họp SNB",
-      "brief": "Lãi suất SNB giữ 0,00% và lợi suất 10Y ở 0,629% giữ USD/CHF quanh 0,8537, đưa CHF về 1.545,7 KRW."
+      "rate_to_krw": "1539.950319",
+      "data_as_of": "2026-12-08",
+      "headline": "CHF giảm về 1.540,0 KRW với USD/CHF quanh 0,852 trước kỳ họp SNB ngày 10/12",
+      "brief": "Với kỳ vọng SNB giữ lãi suất 0,00%, USD/CHF neo ở 0,851–0,852, đưa CHF về 1.540,0 KRW."
     },
     "CNY": {
-      "rate_to_krw": "197.861178",
-      "data_as_of": "2026-12-07",
-      "headline": "CNY lùi về 197,9 KRW dù định giá 6,7050 dưới sức ép điều tra chip Mỹ",
-      "brief": "Dù PBOC định giá 6,7050, tin điều tra chip Mỹ và chứng khoán Hồng Kông giảm kéo nhân dân tệ về 6,6706."
+      "rate_to_krw": "196.876683",
+      "data_as_of": "2026-12-08",
+      "headline": "CNY lùi về 196,9 KRW dù định giá 6,7073 và nhân dân tệ ổn định quanh 6,67",
+      "brief": "PBOC định giá 6,7073 và thặng dư giữ tệ quanh 6,67, song đà tăng của won kéo CNY/KRW xuống 196,9."
     },
     "EUR": {
-      "rate_to_krw": "1425.570000",
-      "data_as_of": "2026-12-07",
-      "headline": "EUR hạ về 1.425,6 KRW dù cú sốc NFP kéo EUR/USD hồi lên 1,086",
-      "brief": "Mức giảm -6.000 việc làm Mỹ đẩy EUR/USD từ 1,0801 lên 1,086, nhưng rủi ro Pháp giữ EUR ở 1.425,6."
+      "rate_to_krw": "1425.840000",
+      "data_as_of": "2026-12-08",
+      "headline": "EUR nhích lên 1.425,8 KRW khi USD dịu trước FOMC nâng EUR/USD tới 1,0865",
+      "brief": "USD yếu sau NFP (-6.000) kéo EUR/USD lên 1,083–1,0865 trước Fed, nhưng rủi ro Pháp giữ EUR ở 1.425,8."
     },
     "GBP": {
-      "rate_to_krw": "1709.050148",
-      "data_as_of": "2026-12-07",
-      "headline": "GBP giảm về 1.709,1 KRW khi bảng Anh hồi về gần 1,30 sau tin Mỹ",
-      "brief": "Sau bán tháo công nghệ, NFP âm và kỳ vọng tăng lãi BoE đưa GBP/USD về gần 1,30 (GBP/KRW 1.709,1)."
+      "rate_to_krw": "1704.123342",
+      "data_as_of": "2026-12-08",
+      "headline": "GBP giảm về 1.704,1 KRW khi bảng Anh đi ngang quanh 1,30 chờ các NHTW",
+      "brief": "GBP/USD dao động hẹp ở 1,298–1,300 trước loạt họp chính sách, trong khi won mạnh kéo GBP về 1.704,1."
     },
     "HKD": {
-      "rate_to_krw": "168.481203",
-      "data_as_of": "2026-12-07",
-      "headline": "HKD lùi về 168,5 KRW quanh mốc neo 7,8347 dù chứng khoán suy yếu",
-      "brief": "Ổn định gần 7,8347 trong biên độ 7,75–7,85, đô la HK theo đà tỷ giá 1.319,85 xuống còn 168,5 KRW."
+      "rate_to_krw": "167.517271",
+      "data_as_of": "2026-12-08",
+      "headline": "HKD lùi về 167,5 KRW quanh mốc neo 7,834 theo đà tăng giá của đồng won",
+      "brief": "Ổn định gần 7,834 trong biên độ 7,75–7,85, đô la HK theo đà tỷ giá 1.312,32 xuống còn 167,5 KRW."
     },
     "JPY": {
-      "rate_to_krw": "8.195286",
-      "data_as_of": "2026-12-07",
-      "headline": "JPY giảm về 819,5 mỗi 100 JPY với USD/JPY gần 160,7 giữa cảnh giác",
-      "brief": "Lợi suất Mỹ giảm sau NFP (-6.000) kéo USD/JPY về 160,7, đưa JPY/KRW xuống còn 819,5 mỗi 100 JPY."
+      "rate_to_krw": "8.179909",
+      "data_as_of": "2026-12-08",
+      "headline": "JPY giảm về 818,0 mỗi 100 JPY với USD/JPY gần 160,8 giữa bất định BoJ",
+      "brief": "Bất định lộ trình BoJ và cảnh giác can thiệp giữ USD/JPY ở 160,4–161,1, đưa JPY/KRW về 818,0."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-07",
-      "headline": "KRW chốt Seoul ở 1.322,7 khi KOSPI giảm 5% trước khi NDF vọt về 1.316,5",
-      "brief": "Sau 1.314,6, cú rơi 5,01% của KOSPI chốt Seoul ở 1.322,7 trước khi NFP -6K kéo NDF về 1.316,5."
+      "data_as_of": "2026-12-08",
+      "headline": "KRW chốt Seoul ở 1.314,4 (đáy 26 tháng) nhờ lực bán chip; NDF về 1.311,5",
+      "brief": "Dù KOSPI giảm 0,34% (5.223,94), lực bán của hãng chip kéo Seoul giảm 8,3 won xuống 1.314,4 và NDF về 1.311,5."
     },
     "USD": {
-      "rate_to_krw": "1319.850014",
-      "data_as_of": "2026-12-07",
-      "headline": "DXY lùi về 104,8 sau cú sốc -6K việc làm Mỹ; NDF 1M hạ về 1.316,5",
-      "brief": "Báo cáo NFP giảm bất ngờ 6.000 việc (thất nghiệp 4,0%) kéo DXY từ 105,3 xuống 104,8 và NDF về 1.316,5."
+      "rate_to_krw": "1312.323976",
+      "data_as_of": "2026-12-08",
+      "headline": "DXY lùi về 104,6 trước FOMC dưới dư chấn -6K NFP; NDF 1M hạ về 1.311,5",
+      "brief": "Dư chấn NFP giảm 6.000 việc làm kéo DXY về 104,63–104,67 trước thềm Fed và NDF về 1.311,5."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261206T233013Z",
-    "source_input_digest": "75c783076b5fb91285be8ebd9975892753e11f7bab10d5d08cf4b290156b545d",
-    "translated_at": "2026-12-06T23:30:13+00:00",
+    "source_batch_id": "20261207T233326Z",
+    "source_input_digest": "1b15645071f882fd52e48a8f0b3e91227f5c78bd4b6eb15d2e84c9d3f5b3d96c",
+    "translated_at": "2026-12-07T23:33:26+00:00",
     "direction": "ltr"
   }
 }
