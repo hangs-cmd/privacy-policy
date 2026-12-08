@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261207T233326Z",
-  "published_at": "2026-12-07T23:33:26+00:00",
-  "checked_at": "2026-12-07T23:33:26+00:00",
-  "valid_until": "2026-12-09T11:33:26+00:00",
+  "batch_id": "20261208T233416Z",
+  "published_at": "2026-12-08T23:34:16+00:00",
+  "checked_at": "2026-12-08T23:34:16+00:00",
+  "valid_until": "2026-12-10T11:34:16+00:00",
   "locale": "en",
-  "input_digest": "1b15645071f882fd52e48a8f0b3e91227f5c78bd4b6eb15d2e84c9d3f5b3d96c",
+  "input_digest": "6afb8eb2ab6f3b65b378b3d894e41ad0197806a10be76eec89710ffc3d87ba31",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "en",
-      "data_as_of": "2026-12-08",
-      "reference_rate": "1312.323976",
-      "generated_at": "2026-12-07T23:33:26+00:00",
+      "data_as_of": "2026-12-09",
+      "reference_rate": "1318.956297",
+      "generated_at": "2026-12-08T23:34:16+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1312.323976 KRW"
+          "text": "1318.956297 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-08"
+          "text": "2026-12-09"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "Seoul USD/KRW hits 26-month low of 1,314.4 on chip-exporter flows; NDF at 1,311.5",
-        "summary": "Seoul USD/KRW dropped 8.3 won to 1,314.4 (ECB 1,312.32), its lowest close since Sept 2024, on chip-exporter dollar sales and US NFP (-6,000) drag despite KOSPI -0.34% (5,223.94); 1M NDF ended near 1,311.5.",
+        "headline": "Seoul USD/KRW rebounds 5.8 to 1,320.2 on futures & importer bids; NDF at 1,317.7",
+        "summary": "Seoul USD/KRW climbed 5.8 won to 1,320.2 (ECB 1,318.96) on foreign equity outflows, dollar futures buying, and importer demand despite KOSPI +2.00% (5,328.41); 1M NDF dipped to 1,317.7.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "en",
-      "data_as_of": "2026-12-08",
-      "reference_rate": "1425.840000",
-      "generated_at": "2026-12-07T23:33:26+00:00",
+      "data_as_of": "2026-12-09",
+      "reference_rate": "1430.540000",
+      "generated_at": "2026-12-08T23:34:16+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1425.840000 KRW"
+          "text": "1430.540000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-08"
+          "text": "2026-12-09"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "EUR/KRW edges up to 1,425.8 as pre-FOMC dollar dip nudges EUR/USD to 1.0865",
-        "summary": "EUR/KRW firmed slightly to 1,425.8 (ECB ref 1,425.84). Post-NFP (-6,000) dollar softness lifted EUR/USD toward 1.083–1.0865 ahead of the Fed, though French political caution capped broader euro gains.",
+        "headline": "EUR/KRW rises to 1,430.5 even as German output slump pins EUR/USD near 1.085",
+        "summary": "EUR/KRW gained to 1,430.5 (ECB ref 1,430.54). Weak German industrial output and pre-FOMC caution kept EUR/USD muted around 1.085, while won weakness drove the cross higher.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "en",
-      "data_as_of": "2026-12-08",
-      "reference_rate": "8.179909",
-      "generated_at": "2026-12-07T23:33:26+00:00",
+      "data_as_of": "2026-12-09",
+      "reference_rate": "8.209699",
+      "generated_at": "2026-12-08T23:34:16+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.179909 KRW"
+          "text": "8.209699 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-08"
+          "text": "2026-12-09"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "JPY/KRW slips to 818.0 per 100 JPY as USD/JPY hovers near 160.8 on BoJ caution",
-        "summary": "JPY/KRW declined to 818.0 per 100 JPY (ECB ref 8.180). USD/JPY lingered around 160.4–161.1 amid BoJ rate uncertainty and intervention watch, leaving the yen softer against a surging won.",
+        "headline": "JPY/KRW gains to 821.0 per 100 JPY as Japan Q3 GDP dips -0.2% with USD/JPY ~160.5",
+        "summary": "JPY/KRW climbed to 821.0 per 100 JPY (ECB ref 8.210). Japan's -0.2% Q3 GDP revision and US-Japan FX monitoring kept USD/JPY near 160.2–160.8, while a softer won lifted the cross.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "en",
-      "data_as_of": "2026-12-08",
-      "reference_rate": "1704.123342",
-      "generated_at": "2026-12-07T23:33:26+00:00",
+      "data_as_of": "2026-12-09",
+      "reference_rate": "1713.426758",
+      "generated_at": "2026-12-08T23:34:16+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1704.123342 KRW"
+          "text": "1713.426758 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-08"
+          "text": "2026-12-09"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "GBP/KRW slides to 1,704.1 while cable consolidates near 1.30 ahead of Fed week",
-        "summary": "GBP/KRW dropped to 1,704.1 (ECB ref 1,704.12). With GBP/USD holding a tight 1.298–1.300 range before major central bank decisions, strong KRW appreciation drove the cross down.",
+        "headline": "GBP/KRW advances to 1,713.4 while cable holds tight near 1.30 pre-FOMC",
+        "summary": "GBP/KRW rose to 1,713.4 (ECB ref 1,713.43). Softer UK BRC retail sales and 5.14% 10Y Gilt yields kept GBP/USD rangebound at 1.298–1.300, with won depreciation pushing the pair up.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "en",
-      "data_as_of": "2026-12-08",
-      "reference_rate": "196.876683",
-      "generated_at": "2026-12-07T23:33:26+00:00",
+      "data_as_of": "2026-12-09",
+      "reference_rate": "197.640265",
+      "generated_at": "2026-12-08T23:34:16+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "196.876683 KRW"
+          "text": "197.640265 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-08"
+          "text": "2026-12-09"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "CNY/KRW dips to 196.9 even as PBOC 6.7073 fix and trade flows anchor yuan near 6.67",
-        "summary": "CNY/KRW fell to around 196.9 (ECB ref 196.88). While a 6.7073 PBOC midpoint and corporate FX conversions kept the yuan steady near 6.67, Korea's sharp won rally toward 1,312.32 pulled the cross lower.",
+        "headline": "CNY/KRW climbs to 197.6 as won retreats despite PBOC 6.7062 yuan fixing",
+        "summary": "CNY/KRW rose to around 197.6 (ECB ref 197.64). Although the PBOC set its midpoint weaker than expected at 6.7062 to pace yuan gains near 6.67, Seoul's USD/KRW rebound lifted the cross.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "865.089188",
-      "data_as_of": "2026-12-08",
-      "headline": "AUD eases to 865.1 KRW while holding 0.659 ahead of 4.85% RBA rate hold bet",
-      "brief": "AUD/USD hovered around 0.658–0.659 before the Dec 7–8 RBA decision (seen steady at 4.85%), as won gains pulled AUD to 865.1."
+      "rate_to_krw": "867.624939",
+      "data_as_of": "2026-12-09",
+      "headline": "AUD climbs to 867.6 KRW despite hitting 1-year low at 0.656 on RBA hold",
+      "brief": "After the RBA unanimously held at 4.85% on Dec 8 with growth warnings, AUD/USD slid to 0.655–0.657, while won weakness lifted AUD to 867.6."
     },
     "CAD": {
-      "rate_to_krw": "923.053020",
-      "data_as_of": "2026-12-08",
-      "headline": "CAD dips to 923.1 KRW as 2% WTI slide lifts USD/CAD toward 1.425 pre-BoC",
-      "brief": "WTI crude fell roughly 2% toward $81–82 ahead of BoC and Fed meetings, pushing USD/CAD to 1.422–1.425 and CAD to 923.1."
+      "rate_to_krw": "924.778589",
+      "data_as_of": "2026-12-09",
+      "headline": "CAD rises to 924.8 KRW with USD/CAD near 1.43 ahead of BoC & FOMC tonight",
+      "brief": "Even as WTI bounced toward $82, USD/CAD rose to 1.427–1.430 ahead of today's expected 25bp BoC hike (to 2.75%) and FOMC; CAD reached 924.8."
     },
     "CHF": {
-      "rate_to_krw": "1539.950319",
-      "data_as_of": "2026-12-08",
-      "headline": "CHF drops to 1,540.0 KRW with USD/CHF near 0.852 ahead of Dec 10 SNB decision",
-      "brief": "With the SNB expected to hold at 0.00% on Dec 10, USD/CHF traded near 0.851–0.852 while CHF slipped to 1,540.0 KRW."
+      "rate_to_krw": "1541.862470",
+      "data_as_of": "2026-12-09",
+      "headline": "CHF lifts to 1,541.9 KRW as USD/CHF nears 0.856 ahead of Dec 10 SNB hold",
+      "brief": "With the SNB widely seen holding at 0.00% on Dec 10, rate-gap pressure lifted USD/CHF to 0.855–0.856 while won weakness pushed CHF to 1,541.9."
     },
     "CNY": {
-      "rate_to_krw": "196.876683",
-      "data_as_of": "2026-12-08",
-      "headline": "CNY falls to 196.9 KRW despite 6.7073 PBOC midpoint and steady yuan near 6.67",
-      "brief": "PBOC set its fix at 6.7073 and trade surpluses steadied the yuan near 6.67, yet won strength lowered CNY/KRW to 196.9."
+      "rate_to_krw": "197.640265",
+      "data_as_of": "2026-12-09",
+      "headline": "CNY rises to 197.6 KRW despite PBOC's 6.7062 weaker fixing near 6.67",
+      "brief": "The PBOC set its midpoint weaker than forecast at 6.7062 to pace yuan gains near 6.67, while Seoul's USD/KRW rebound lifted CNY to 197.6."
     },
     "EUR": {
-      "rate_to_krw": "1425.840000",
-      "data_as_of": "2026-12-08",
-      "headline": "EUR edges up to 1,425.8 KRW as pre-Fed dollar softness lifts EUR/USD to 1.0865",
-      "brief": "Lingering NFP (-6,000) dollar softness nudged EUR/USD to 1.083–1.0865 ahead of FOMC, though French caution kept EUR at 1,425.8."
+      "rate_to_krw": "1430.540000",
+      "data_as_of": "2026-12-09",
+      "headline": "EUR gains to 1,430.5 KRW while weak German data holds EUR/USD near 1.085",
+      "brief": "Weak German industrial output and pre-FOMC caution capped EUR/USD at 1.085–1.087, as Korean won depreciation lifted EUR to 1,430.5 KRW."
     },
     "GBP": {
-      "rate_to_krw": "1704.123342",
-      "data_as_of": "2026-12-08",
-      "headline": "GBP drops to 1,704.1 KRW as cable consolidates near 1.30 before central banks",
-      "brief": "GBP/USD held a tight 1.298–1.300 band before major policy meetings, while KRW strength pulled GBP/KRW to 1,704.1."
+      "rate_to_krw": "1713.426758",
+      "data_as_of": "2026-12-09",
+      "headline": "GBP rises to 1,713.4 KRW with cable pinned near 1.30 and 5.14% Gilt yields",
+      "brief": "Soft UK BRC retail sales and 5.14% 10Y Gilt yields kept GBP/USD at 1.298–1.300, while won weakness in Seoul lifted GBP/KRW to 1,713.4."
     },
     "HKD": {
-      "rate_to_krw": "167.517271",
-      "data_as_of": "2026-12-08",
-      "headline": "HKD eases to 167.5 KRW near 7.834 in its linked band on firmer won reference",
-      "brief": "Anchored near 7.834 inside its 7.75–7.85 peg band, HKD tracked the 1,312.32 USD/KRW reference rate down to 167.5."
+      "rate_to_krw": "168.419689",
+      "data_as_of": "2026-12-09",
+      "headline": "HKD rises to 168.4 KRW while holding steady near 7.831 inside peg band",
+      "brief": "Anchored safely within the 7.75–7.85 peg band at 7.830–7.832, HKD tracked the higher 1,318.96 USD/KRW ECB reference rate to 168.4."
     },
     "JPY": {
-      "rate_to_krw": "8.179909",
-      "data_as_of": "2026-12-08",
-      "headline": "JPY drops to 818.0 per 100 JPY with USD/JPY near 160.8 on BoJ caution",
-      "brief": "BoJ rate path uncertainty and intervention watch kept USD/JPY at 160.4–161.1, pulling JPY/KRW down to 818.0."
+      "rate_to_krw": "8.209699",
+      "data_as_of": "2026-12-09",
+      "headline": "JPY climbs to 821.0 per 100 JPY as Japan Q3 GDP contracts 0.2% near 160.5",
+      "brief": "Japan's -0.2% Q3 GDP revision, real wage gains, and US-Japan FX watch held USD/JPY at 160.2–160.8, while won weakness raised JPY to 821.0."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-08",
-      "headline": "KRW hits 26-month high in Seoul at 1,314.4 on chip-exporter flows; NDF 1,311.5",
-      "brief": "Seoul USD/KRW fell 8.3 won to 1,314.4 on chip-exporter sales despite KOSPI -0.34% (5,223.94), with NDF at 1,311.5."
+      "data_as_of": "2026-12-09",
+      "headline": "KRW weakens to 1,320.2 (+5.8) despite KOSPI +2.00%; NDF eases to 1,317.7",
+      "brief": "Despite KOSPI jumping 2.00% (5,328.41), foreign equity outflows, futures buying, and importer demand pushed Seoul to 1,320.2; NDF hit 1,317.7."
     },
     "USD": {
-      "rate_to_krw": "1312.323976",
-      "data_as_of": "2026-12-08",
-      "headline": "DXY eases to 104.6 before FOMC on NFP (-6K) overhang; 1M NDF hits 1,311.5",
-      "brief": "Softness after -6,000 US payrolls pulled DXY to 104.63–104.67 ahead of the Fed, and 1M NDF fell to 1,311.5."
+      "rate_to_krw": "1318.956297",
+      "data_as_of": "2026-12-09",
+      "headline": "DXY trims to 104.7 ahead of FOMC rate decision; 1M NDF slips to 1,317.7",
+      "brief": "Pre-FOMC profit-taking ahead of an expected 25bp hike and 2027 dot plot trimmed DXY to 104.68–104.85, pulling NDF down to 1,317.7."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261207T233326Z",
-    "source_input_digest": "1b15645071f882fd52e48a8f0b3e91227f5c78bd4b6eb15d2e84c9d3f5b3d96c",
-    "translated_at": "2026-12-07T23:33:26+00:00",
+    "source_batch_id": "20261208T233416Z",
+    "source_input_digest": "6afb8eb2ab6f3b65b378b3d894e41ad0197806a10be76eec89710ffc3d87ba31",
+    "translated_at": "2026-12-08T23:34:16+00:00",
     "direction": "ltr"
   }
 }
