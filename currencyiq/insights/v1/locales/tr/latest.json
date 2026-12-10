@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261209T233429Z",
-  "published_at": "2026-12-09T23:34:29+00:00",
-  "checked_at": "2026-12-09T23:34:29+00:00",
-  "valid_until": "2026-12-11T11:34:29+00:00",
+  "batch_id": "20261210T233424Z",
+  "published_at": "2026-12-10T23:34:24+00:00",
+  "checked_at": "2026-12-10T23:34:24+00:00",
+  "valid_until": "2026-12-12T11:34:24+00:00",
   "locale": "tr",
-  "input_digest": "cadccab2c28484bf5c5ba00edbaa68ab1575201211b5da434d83546afffff92d",
+  "input_digest": "380b64110a4b179c02362131908cfd66a6faba4e83ca7929257d56fa6bf8ad24",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "tr",
-      "data_as_of": "2026-12-10",
-      "reference_rate": "1319.411765",
-      "generated_at": "2026-12-09T23:34:29+00:00",
+      "data_as_of": "2026-12-11",
+      "reference_rate": "1322.238600",
+      "generated_at": "2026-12-10T23:34:24+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1319.411765 KRW"
+          "text": "1322.238600 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-10"
+          "text": "2026-12-11"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "Seul 1.319,9'da kapandı; Warsh konuşması sonrası NDF 1.317,6'ya gevşedi",
-        "summary": "Gün içinde 1.325'i gören Seul 1.319,9'da (-0,3) kapandı; Fed'in 25 bp artışı (%4,00–4,25) sonrası Warsh'ın güçlü dolar vurgusu 1A NDF'yi 1.317,6'ya çekti.",
+        "headline": "Seul 1.321,2 kapandı; ABD teknoloji düşüşü ve DXY 105,76 NDF'yi 1.331,4'e taşıdı",
+        "summary": "Seul 1.321,2 (+1,3) kapansa da %2,9 ABD çekirdek TÜFE ve Wall Street çöküşü DXY'yi 21 ayın zirvesi 105,76'ya, 1A NDF'yi 1.331,4'e sıçrattı.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "tr",
-      "data_as_of": "2026-12-10",
-      "reference_rate": "1435.520000",
-      "generated_at": "2026-12-09T23:34:29+00:00",
+      "data_as_of": "2026-12-11",
+      "reference_rate": "1435.290000",
+      "generated_at": "2026-12-10T23:34:24+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1435.520000 KRW"
+          "text": "1435.290000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-10"
+          "text": "2026-12-11"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "Warsh'ın açıklamalarıyla EUR/USD 1,088–1,090'a toparlandı; EUR/KRW 1.435,5",
-        "summary": "EUR/KRW 1.435,5 wona yükseldi (ECB 1.435,52). Euro Bölgesi enflasyonundaki soğumanın ardından Warsh'ın güçlü doların enflasyonu baskıladığına değinmesiyle EUR/USD 1,088–1,090 bandına toparlandı.",
+        "headline": "Dolar rallisi EUR/USD'yi 1,0755'e iterken EUR/KRW 1.435,3'e geriledi",
+        "summary": "EUR/KRW hafif düşüşle 1.435,3 wona indi (ECB 1.435,29). %2,9'luk yapışkan ABD çekirdek TÜFE ve borsa satışlarıyla hızlanan dolar talebi EUR/USD'yi %1,25 düşürerek 1,0755'e çekti.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "tr",
-      "data_as_of": "2026-12-10",
-      "reference_rate": "8.185198",
-      "generated_at": "2026-12-09T23:34:29+00:00",
+      "data_as_of": "2026-12-11",
+      "reference_rate": "8.202595",
+      "generated_at": "2026-12-10T23:34:24+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.185198 KRW"
+          "text": "8.202595 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-10"
+          "text": "2026-12-11"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "Faiz farkıyla USD/JPY 161'i aşarken JPY/KRW 100 yen başına 818,5'e geriledi",
-        "summary": "JPY/KRW 100 yen başına 818,5 wona indi (ECB 8,185). Fed'in 25 bp artırımı sonrası USD/JPY müdahale eşiği 161,2–161,3'ü test edip Warsh sonrası 161 başlarında dengelendi.",
+        "headline": "USD/JPY 161,73'e çıkarken zayıf won JPY/KRW'yi 100 yen başına 820,3'e taşıdı",
+        "summary": "Won kaybının daha belirgin olmasıyla JPY/KRW 100 yen başına 820,3'e toparlandı (ECB 8,203). USD/JPY üçüncü günde 161,73'e çıkarak müdahale endişesini artırdı.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "tr",
-      "data_as_of": "2026-12-10",
-      "reference_rate": "1721.453412",
-      "generated_at": "2026-12-09T23:34:29+00:00",
+      "data_as_of": "2026-12-11",
+      "reference_rate": "1720.599871",
+      "generated_at": "2026-12-10T23:34:24+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1721.453412 KRW"
+          "text": "1720.599871 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-10"
+          "text": "2026-12-11"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "17 Aralık BoE faiz artışı beklentisiyle sterlin 1,30'da; GBP/KRW 1.721,5",
-        "summary": "GBP/KRW 1.721,5 wona çıktı (ECB 1.721,45). %5,14 İngiltere tahvil getirisi ve 17 Aralık'ta BoE'nin 25 bp artırım beklentisi GBP/USD'yi 1,300–1,305 aralığında güçlü tuttu.",
+        "headline": "Güçlü dolar sterlini 1,2912'ye çekerken GBP/KRW 1.720,6'ya hafif geriledi",
+        "summary": "GBP/KRW 1.720,6 wona geriledi (ECB 1.720,60). 17 Aralık BoE +25 bp beklentisine karşın New York'taki genele yayılan dolar gücü GBP/USD'yi 1,30 altına, 1,2912'ye itti.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "tr",
-      "data_as_of": "2026-12-10",
-      "reference_rate": "197.683738",
-      "generated_at": "2026-12-09T23:34:29+00:00",
+      "data_as_of": "2026-12-11",
+      "reference_rate": "198.170572",
+      "generated_at": "2026-12-10T23:34:24+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "197.683738 KRW"
+          "text": "198.170572 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-10"
+          "text": "2026-12-11"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "Çin enflasyonu yavaşlarken PBOC 6,7081 sabitlemesiyle CNY/KRW 197,7'ye çıktı",
-        "summary": "CNY/KRW 197,7 won civarına yükseldi (ECB 197,68). Çin'de Kasım TÜFE (+%0,6) ve ÜFE (+%5,3) yavaşlaması ile 6,7081 PBOC fiksingi yuanı 6,675'te tutarken USD/KRW artışı çaprazı destekledi.",
+        "headline": "PBOC 6,7053 fiksingi ve yükselen USD/KRW ile CNY/KRW 198,2'ye çıktı",
+        "summary": "CNY/KRW 198,2 wona yükseldi (ECB 198,17). PBOC'nin 6,7053'lük (önceki 6,7081) daha güçlü fiksingi yuanı 6,679'da tutarken yükselen USD/KRW çaprazı yukarı taşıdı.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "869.643182",
-      "data_as_of": "2026-12-10",
-      "headline": "AUD/KRW 869,6'ya yükseldi; FOMC sonrası dolar gerilemesi AUD/USD'yi 0,660'a çekti",
-      "brief": "Çin enflasyonundaki yavaşlamaya rağmen RBA'nın %4,85 duruşu ve FOMC sonrası dolar gerilemesi AUD/USD'yi 0,659–0,660'a, AUD'yi 869,6'ya taşıdı."
+      "rate_to_krw": "870.611428",
+      "data_as_of": "2026-12-11",
+      "headline": "AUD/USD NY satışlarıyla 0,659'a gerilese de USD/KRW artışı AUD'yi 870,6'ya taşıdı",
+      "brief": "RBA'nın %4,85 duruşuna rağmen Wall Street düşüşü ve güçlü dolar AUD/USD'yi 0,659'a çekti; yüksek USD/KRW ise AUD'yi 870,6 wona çıkardı."
     },
     "CAD": {
-      "rate_to_krw": "926.680008",
-      "data_as_of": "2026-12-10",
-      "headline": "CAD, BoC'nin 25 bp artışı (%2,75) ve Fed nokta grafiğiyle 926,7'ye çıktı",
-      "brief": "BoC 9 Aralık'ta faizi 25 bp artırarak %2,75'e çıkarsa da şahin Fed projeksiyonları USD/CAD'ı 1,43'te tuttu; CAD/KRW 926,7 wona çıktı."
+      "rate_to_krw": "924.204765",
+      "data_as_of": "2026-12-11",
+      "headline": "DXY sıçraması ve riskten kaçış USD/CAD'ı 1,431–1,438'e itti; CAD 924,2'ye indi",
+      "brief": "BoC'nin 9 Aralık 25 bp artışına (%2,75) karşın NY riskten kaçışı ve DXY rallisi USD/CAD'ı 1,431–1,438'e çıkarıp CAD'ı 924,2'ye indirdi."
     },
     "CHF": {
-      "rate_to_krw": "1543.072127",
-      "data_as_of": "2026-12-10",
-      "headline": "CHF 1.543,1'de; bugünkü SNB %0,00 beklentisi öncesi USD/CHF 0,855 civarında",
-      "brief": "Bugün (10 Ara) SNB'nin %0,00'da sabit kalması beklenirken USD/CHF 0,855–0,856 bandında seyretti; eurodaki toparlanma CHF'yi 1.543,1'e taşıdı."
+      "rate_to_krw": "1539.350064",
+      "data_as_of": "2026-12-11",
+      "headline": "SNB'nin %0,00 sabit kararıyla USD/CHF 0,8635'e çıktı; CHF 1.539,4'e geriledi",
+      "brief": "SNB 10 Aralık'ta %0,00'da sabit kalırken (2027–28 tahmini %0,9) güçlü dolar USD/CHF'yi 0,8635'e çıkardı ve CHF 1.539,4 wona indi."
     },
     "CNY": {
-      "rate_to_krw": "197.683738",
-      "data_as_of": "2026-12-10",
-      "headline": "Çin TÜFE %0,6'ya inip PBOC 6,7081 belirlerken CNY/KRW 197,7'ye yükseldi",
-      "brief": "Çin Kasım TÜFE (+%0,6) ve ÜFE (+%5,3) yavaşlaması ile 6,7081 fiksingi yuanı 6,675'te tutarken USD/KRW artışı CNY'yi 197,7'ye çıkardı."
+      "rate_to_krw": "198.170572",
+      "data_as_of": "2026-12-11",
+      "headline": "PBOC 6,7053 güçlü fiksingi ve 6,679'da dengelenen yuanla CNY 198,2'ye çıktı",
+      "brief": "PBOC'nin 6,7053'lük (önceki 6,7081) fiksingi yuanı 6,679'da tutarken yükselen ECB USD/KRW (1.322,24) CNY'yi 198,2 wona yükseltti."
     },
     "EUR": {
-      "rate_to_krw": "1435.520000",
-      "data_as_of": "2026-12-10",
-      "headline": "EUR/KRW 1.435,5'e tırmandı; Warsh sonrası EUR/USD 1,088–1,090'a toparlandı",
-      "brief": "Euro Bölgesi enflasyonundaki düşüş sonrası Warsh'ın güçlü dolar vurgusu EUR/USD'yi 1,088–1,090'a taşırken EUR/KRW 1.435,5 wona ulaştı."
+      "rate_to_krw": "1435.290000",
+      "data_as_of": "2026-12-11",
+      "headline": "Dolar rallisi EUR/USD'yi %1,25 düşüşle 1,0755'e iterken EUR 1.435,3'e indi",
+      "brief": "ECB EUR/KRW 1.435,29'a hafif geriledi; New York'ta %2,9 çekirdek TÜFE ve güvenli liman alımları EUR/USD'yi %1,25 kayıpla 1,0755'e çekti."
     },
     "GBP": {
-      "rate_to_krw": "1721.453412",
-      "data_as_of": "2026-12-10",
-      "headline": "GBP 1.721,5'e yükseldi; %5,14 tahvil getirisi ve BoE beklentisi sterlini destekliyor",
-      "brief": "%5,14 İngiltere 10 yıllık getirisi ve 17 Aralık BoE +25 bp beklentisi EUR/GBP'yi 0,8339'a çekip GBP/USD'yi 1,300–1,305'te (1.721,5) tuttu."
+      "rate_to_krw": "1720.599871",
+      "data_as_of": "2026-12-11",
+      "headline": "Genele yayılan dolar gücü GBP/USD'yi 1,2912'ye çekerken GBP 1.720,6'ya indi",
+      "brief": "17 Aralık BoE +25 bp beklentisine rağmen NY'deki dolar rallisi GBP/USD'yi 1,30 altına, 1,2912'ye itti ve GBP/KRW 1.720,6'ya hafif düştü."
     },
     "HKD": {
-      "rate_to_krw": "168.559485",
-      "data_as_of": "2026-12-10",
-      "headline": "HKD sabit kur bandı içinde 7,828'de dengelenerek 168,6 wona yükseldi",
-      "brief": "7,75–7,85 sabit kur aralığında 7,828'de istikrarlı kalan HKD, yükselen ECB USD/KRW referansını (1.319,41) izleyerek 168,6'ya çıktı."
+      "rate_to_krw": "168.843742",
+      "data_as_of": "2026-12-11",
+      "headline": "HKD sabit kur bandında 7,834'te dengelenerek ECB kuruyla 168,8'e yükseldi",
+      "brief": "7,75–7,85 sabit kur aralığında 7,834 yakınında istikrarlı kalan HKD, yükselen ECB USD/KRW referansını (1.322,24) izleyerek 168,8'e çıktı."
     },
     "JPY": {
-      "rate_to_krw": "8.185198",
-      "data_as_of": "2026-12-10",
-      "headline": "Fed'in 25 bp artışıyla USD/JPY 161'i aşarken JPY 100 yen başına 818,5'e indi",
-      "brief": "Faiz farkı USD/JPY'yi 161,2–161,3'e çıkardıktan sonra Warsh ile 161 başına geriledi; 17–18 Aralık BoJ (%1,50) beklentisine karşın JPY 818,5'e düştü."
+      "rate_to_krw": "8.202595",
+      "data_as_of": "2026-12-11",
+      "headline": "Won kaybı JPY'yi 100 yen başına 820,3'e taşıdı; USD/JPY 161,73'e tırmandı",
+      "brief": "ABD faiz kaygıları müdahale riski altında USD/JPY'yi üst üste 3. günde 161,73'e çıkarsa da won kaybı JPY/KRW'yi 820,3'e yükseltti."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-10",
-      "headline": "KOSPI %1,27 düşse de Seul 1.319,9 (-0,3) kapandı; NDF 1.317,6'ya gevşedi",
-      "brief": "KOSPI %1,27 düşüşle 5.260,88'e inse de Seul FOMC öncesi 1.319,9'da (-0,3) kapandı; Warsh konuşması sonrası 1A NDF 1.317,6'ya indi."
+      "data_as_of": "2026-12-11",
+      "headline": "KOSPI %1,71 artışla Seul 1.321,2 kapandı; ABD borsa düşüşü NDF'yi 1.331,4 yaptı",
+      "brief": "KOSPI %1,71 yükselişle 5.351,09'a çıkıp Seul 1.321,2 (+1,3) kapansa da Wall Street çöküşü 1A NDF'yi 1.331,4'e sıçrattı."
     },
     "USD": {
-      "rate_to_krw": "1319.411765",
-      "data_as_of": "2026-12-10",
-      "headline": "Fed'in 25 bp artışıyla 105,2'ye sıçrayan DXY, Warsh sonrası 104,5'e geriledi",
-      "brief": "Fed'in %4,00–4,25'e 25 bp artışı ve şahin 2027 projeksiyonu DXY'yi 105,2'ye taşıdı; ardından Warsh'ın sözleri DXY'yi 104,5'e, NDF'yi 1.317,6'ya çekti."
+      "rate_to_krw": "1322.238600",
+      "data_as_of": "2026-12-11",
+      "headline": "%2,9 çekirdek TÜFE ve borsa düşüşü DXY'yi 105,76 zirvesine taşıdı; NDF 1.331,4",
+      "brief": "Manşet TÜFE (-%0,1) soğusa da çekirdek %2,9'a çıktı; AI hisse satışlarıyla DXY %1,12 artarak 21 ayın zirvesi 105,76'ya, NDF 1.331,4'e çıktı."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261209T233429Z",
-    "source_input_digest": "cadccab2c28484bf5c5ba00edbaa68ab1575201211b5da434d83546afffff92d",
-    "translated_at": "2026-12-09T23:34:29+00:00",
+    "source_batch_id": "20261210T233424Z",
+    "source_input_digest": "380b64110a4b179c02362131908cfd66a6faba4e83ca7929257d56fa6bf8ad24",
+    "translated_at": "2026-12-10T23:34:24+00:00",
     "direction": "ltr"
   }
 }
