@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261214T233327Z",
-  "published_at": "2026-12-14T23:33:27+00:00",
-  "checked_at": "2026-12-14T23:33:27+00:00",
-  "valid_until": "2026-12-16T11:33:27+00:00",
+  "batch_id": "20261215T233326Z",
+  "published_at": "2026-12-15T23:33:26+00:00",
+  "checked_at": "2026-12-15T23:33:26+00:00",
+  "valid_until": "2026-12-17T11:33:26+00:00",
   "locale": "id",
-  "input_digest": "5e4f04b6c4580ef5266bc97b0bc997880e84d2d6c1b459a6e3bc0760109fefa5",
+  "input_digest": "0060144a7bf23b6d23f6af3d272669171f11723522460ecbb89e5e9d63503f92",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "id",
-      "data_as_of": "2026-12-15",
-      "reference_rate": "1325.376604",
-      "generated_at": "2026-12-14T23:33:27+00:00",
+      "data_as_of": "2026-12-16",
+      "reference_rate": "1341.554086",
+      "generated_at": "2026-12-15T23:33:26+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1325.376604 KRW"
+          "text": "1341.554086 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-15"
+          "text": "2026-12-16"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "Rebound KOSPI bawa Seoul ke 1.322,3; reli DXY dorong NDF ke 1.323,3",
-        "summary": "Seoul turun 5,4 won ke 1.322,3 saat KOSPI rebound 1,32% ke 5.131,24, lalu pelemahan saham AS dan DXY di 105,9 mendorong NDF 1M ke 1.323,3.",
+        "headline": "Jual asing bawa Seoul ke 1.344,4 sebelum jeda dolar turunkan NDF ke 1.338,8",
+        "summary": "Seoul melonjak 22,1 won ke 1.344,4 saat asing jual 2,8T won dan KOSPI turun 2,36% (5.010,04), sebelum jeda DXY di 105,7 menekan NDF 1M ke 1.338,8.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "id",
-      "data_as_of": "2026-12-15",
-      "reference_rate": "1425.310000",
-      "generated_at": "2026-12-14T23:33:27+00:00",
+      "data_as_of": "2026-12-16",
+      "reference_rate": "1439.890000",
+      "generated_at": "2026-12-15T23:33:26+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1425.310000 KRW"
+          "text": "1439.890000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-15"
+          "text": "2026-12-16"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "EUR/KRW turun ke 1.425,3 saat EUR/USD melemah ke 1,074 jelang ECB",
-        "summary": "EUR/KRW melemah ke 1.425,3 KRW (ECB 1.425,31). Menjelang keputusan suku bunga ECB 17 Des., kekuatan dolar baru menekan EUR/USD menuju 1,074.",
+        "headline": "EUR/KRW melonjak ke 1.439,9 akibat won jatuh meski EUR/USD turun ke 1,073",
+        "summary": "EUR/KRW naik 14,6 won ke 1.439,9 KRW (ECB 1.439,89). Jelang rapat ECB 17 Des, EUR/USD melemah ke 1,0733 namun pelemahan won yang lebih dalam mendominasi.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "id",
-      "data_as_of": "2026-12-15",
-      "reference_rate": "8.188143",
-      "generated_at": "2026-12-14T23:33:27+00:00",
+      "data_as_of": "2026-12-16",
+      "reference_rate": "8.279036",
+      "generated_at": "2026-12-15T23:33:26+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.188143 KRW"
+          "text": "8.279036 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-15"
+          "text": "2026-12-16"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "JPY/KRW turun ke 818,8 per 100 JPY saat USD/JPY mendaki ke 161,8",
-        "summary": "JPY/KRW melemah ke 818,8 KRW per 100 JPY (ECB 8,188). Jelang keputusan BoJ 18 Des., USD/JPY naik ke 161,8 memicu kembali peringatan intervensi lisan.",
+        "headline": "JPY/KRW naik ke 827,9 per 100 JPY akibat won jatuh meski USD/JPY tembus 162",
+        "summary": "JPY/KRW naik 9,1 won ke 827,9 KRW per 100 JPY (ECB 8,279). Jelang BoJ 18 Des, USD/JPY mencapai 162,04 namun jatuhnya won mendorong kurs silang menguat.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "id",
-      "data_as_of": "2026-12-15",
-      "reference_rate": "1706.181618",
-      "generated_at": "2026-12-14T23:33:27+00:00",
+      "data_as_of": "2026-12-16",
+      "reference_rate": "1720.607038",
+      "generated_at": "2026-12-15T23:33:26+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1706.181618 KRW"
+          "text": "1720.607038 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-15"
+          "text": "2026-12-16"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "GBP/KRW merosot ke 1.706,2 saat pound tergelincir ke 1,288 jelang BoE",
-        "summary": "GBP/KRW turun ke 1.706,2 KRW (ECB 1.706,18). Kehati-hatian jelang keputusan BoE 17 Des. dan dolar yang kokoh menarik GBP/USD turun ke 1,288.",
+        "headline": "GBP/KRW naik ke 1.720,6 meski pound tergelincir ke 1,2825 jelang BoE",
+        "summary": "GBP/KRW menguat 14,4 won ke 1.720,6 KRW (ECB 1.720,61). GBP/USD turun ke 1,2825 menjelang keputusan BoE 17 Des, namun pelemahan tajam won mendorong kurs naik.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "id",
-      "data_as_of": "2026-12-15",
-      "reference_rate": "198.053247",
-      "generated_at": "2026-12-14T23:33:27+00:00",
+      "data_as_of": "2026-12-16",
+      "reference_rate": "200.274007",
+      "generated_at": "2026-12-15T23:33:26+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "198.053247 KRW"
+          "text": "200.274007 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-15"
+          "text": "2026-12-16"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "CNY/KRW turun ke 198,1 saat dolar kuat imbangi fixing kuat PBOC 6,7057",
-        "summary": "CNY/KRW turun tipis ke 198,1 KRW (ECB 198,05). PBOC menguatkan fixing ke 6,7057, namun kekuatan USD dan penurunan tipis USD/KRW menekan kurs silang.",
+        "headline": "CNY/KRW tembus 200,3 akibat pelemahan won meski kurs tengah PBOC 6,7066",
+        "summary": "CNY/KRW naik 2,2 won ke 200,3 KRW (ECB 200,27). Meski PBOC melemahkan fixing ke 6,7066, lonjakan tajam USD/KRW mengangkat pasangan ini kembali di atas 200.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "859.500693",
-      "data_as_of": "2026-12-15",
-      "headline": "AUD turun ke 859,5 KRW saat penghindaran risiko tekan AUD/USD ke 0,6462",
-      "brief": "Kekhawatiran pengetatan Fed dan pelemahan bursa AS memicu penghindaran risiko, menekan AUD/USD ke 0,6462 dan AUD/KRW turun 6,5 won ke 859,5."
+      "rate_to_krw": "864.227837",
+      "data_as_of": "2026-12-16",
+      "headline": "AUD naik ke 864,2 KRW akibat won jatuh meski AUD/USD turun ke 0,6442",
+      "brief": "Penghindaran risiko, minyak melemah, dan jeda RBA menekan AUD/USD ke 0,6442, namun lonjakan USD/KRW mengangkat AUD/KRW 4,7 won ke 864,2."
     },
     "CAD": {
-      "rate_to_krw": "919.139743",
-      "data_as_of": "2026-12-15",
-      "headline": "CAD melemah ke 919,1 KRW saat reli dolar angkat USD/CAD ke 1,4418",
-      "brief": "Penguatan dolar dan gejolak minyak mengangkat USD/CAD ke 1,4418, menurunkan referensi ECB CAD/KRW sebesar 4,7 won ke 919,1."
+      "rate_to_krw": "929.561007",
+      "data_as_of": "2026-12-16",
+      "headline": "CAD naik ke 929,6 KRW akibat won lemah dan USD/CAD naik ke 1,4432",
+      "brief": "Minyak yang lebih lembut dan selisih kebijakan mengangkat USD/CAD ke 1,4432, sementara pelemahan won mendorong CAD/KRW naik 10,4 won ke 929,6."
     },
     "CHF": {
-      "rate_to_krw": "1531.603267",
-      "data_as_of": "2026-12-15",
-      "headline": "CHF turun ke 1.531,6 KRW saat dolar kokoh dorong USD/CHF ke 0,8645",
-      "brief": "Indeks dolar yang menguat mendorong USD/CHF ke 0,8645 dan meredam daya tarik safe-haven, menurunkan CHF/KRW 11,0 won ke 1.531,6."
+      "rate_to_krw": "1544.780603",
+      "data_as_of": "2026-12-16",
+      "headline": "CHF melonjak ke 1.544,8 KRW karena won turun dengan USD/CHF di 0,8684",
+      "brief": "Kehati-hatian The Fed menjaga USD/CHF di dekat 0,8684, sedangkan kejatuhan won di Seoul menaikkan CHF/KRW 13,2 won ke 1.544,8."
     },
     "CNY": {
-      "rate_to_krw": "198.053247",
-      "data_as_of": "2026-12-15",
-      "headline": "CNY turun tipis ke 198,1 KRW meski PBOC perkuat fixing ke 6,7057",
-      "brief": "PBOC memperkuat titik tengah 31 pips ke 6,7057, namun referensi USD/KRW ECB yang sedikit lebih rendah membawa CNY/KRW ke 198,1."
+      "rate_to_krw": "200.274007",
+      "data_as_of": "2026-12-16",
+      "headline": "CNY kembali di atas 200,3 KRW meski PBOC melemahkan fixing ke 6,7066",
+      "brief": "PBOC melemahkan titik tengah 9 pip ke 6,7066, namun lonjakan tajam kurs acuan USD/KRW ECB mengangkat CNY/KRW 2,2 won ke 200,3."
     },
     "EUR": {
-      "rate_to_krw": "1425.310000",
-      "data_as_of": "2026-12-15",
-      "headline": "EUR melemah ke 1.425,3 KRW saat EUR/USD turun ke 1,0743 jelang ECB",
-      "brief": "Kehati-hatian jelang keputusan ECB 17 Des. dan aksi jual teknikal menekan EUR/USD ke 1,0743, menarik EUR/KRW turun 8,9 won ke 1.425,3."
+      "rate_to_krw": "1439.890000",
+      "data_as_of": "2026-12-16",
+      "headline": "EUR melonjak ke 1.439,9 KRW meski EUR/USD turun ke 1,0733 jelang ECB",
+      "brief": "Jelang rapat ECB 17 Des, EUR/USD melemah ke 1,0733, namun jatuhnya won mengangkat EUR/KRW acuan ECB 14,6 won ke 1.439,9."
     },
     "GBP": {
-      "rate_to_krw": "1706.181618",
-      "data_as_of": "2026-12-15",
-      "headline": "GBP turun ke 1.706,2 KRW saat pound melemah ke 1,2885 jelang BoE",
-      "brief": "Kewaspadaan jelang keputusan BoE 17 Des., data tenaga kerja/IHK Inggris, dan dolar kuat menekan GBP/USD ke 1,2885 dan GBP/KRW ke 1.706,2."
+      "rate_to_krw": "1720.607038",
+      "data_as_of": "2026-12-16",
+      "headline": "GBP naik ke 1.720,6 KRW meski pound turun ke 1,2825 jelang BoE",
+      "brief": "GBP/USD melemah ke 1,2825 jelang keputusan BoE 17 Des dan inflasi Inggris, namun pelemahan won mengangkat GBP/KRW 14,4 won ke 1.720,6."
     },
     "HKD": {
-      "rate_to_krw": "169.204378",
-      "data_as_of": "2026-12-15",
-      "headline": "HKD stagnan di 169,2 KRW dengan pasak stabil di sekitar 7,833",
-      "brief": "HKD bergerak tenang dekat 7,833 dalam pita 7,75–7,85 dan bertahan di 169,2 KRW seiring referensi USD/KRW ECB yang datar di 1.325,4."
+      "rate_to_krw": "171.252379",
+      "data_as_of": "2026-12-16",
+      "headline": "HKD naik ke 171,3 KRW terdorong lonjakan USD/KRW dengan patokan 7,8338",
+      "brief": "HKD bergerak tenang dekat 7,8338 dalam rentang 7,75–7,85 dan naik 2,0 won ke 171,3 seiring lonjakan acuan USD/KRW ECB (1.341,6)."
     },
     "JPY": {
-      "rate_to_krw": "8.188143",
-      "data_as_of": "2026-12-15",
-      "headline": "JPY turun ke 818,8 per 100 JPY saat USD/JPY naik ke 161,81 meski diperingatkan",
-      "brief": "Meski ada peringatan lisan Tokyo jelang BoJ 18 Des., USD/JPY naik ke 161,81, menyeret JPY/KRW turun 3,5 won ke 818,8 per 100 JPY."
+      "rate_to_krw": "8.279036",
+      "data_as_of": "2026-12-16",
+      "headline": "JPY naik ke 827,9 per 100 JPY karena won jatuh meski USD/JPY tembus 162",
+      "brief": "USD/JPY menyentuh 162,15 (ECB 162,04) di tengah waspada intervensi jelang BoJ 18 Des, namun pelemahan won mengangkat JPY/KRW 9,1 won ke 827,9."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-15",
-      "headline": "Rebound KOSPI bawa Seoul ke 1.322,3; penurunan saham AS angkat NDF ke 1.323,3",
-      "brief": "Rebound KOSPI 1,32% dan penjualan dolar eksportir menekan Seoul turun 5,4 won ke 1.322,3 sebelum pelemahan saham AS mengangkat NDF 1M ke 1.323,3."
+      "data_as_of": "2026-12-16",
+      "headline": "Jual asing bawa Seoul ke 1.344,4 sebelum NDF turun ke 1.338,8",
+      "brief": "Asing melepas 2,8T won saat KOSPI turun 2,36% (5.010,04) sehingga Seoul naik 22,1 won ke 1.344,4, lalu NDF 1M turun ke 1.338,8."
     },
     "USD": {
-      "rate_to_krw": "1325.376604",
-      "data_as_of": "2026-12-15",
-      "headline": "DXY melonjak ke 105,9 dipicu sikap Fed & penurunan tek; NDF 1.323,3",
-      "brief": "Kekhawatiran pengetatan Fed dan penurunan saham teknologi AS mengangkat DXY ke 105,9, mendorong NDF 1M ke 1.323,3 usai Seoul di 1.322,3."
+      "rate_to_krw": "1341.554086",
+      "data_as_of": "2026-12-16",
+      "headline": "DXY jeda di 105,7 meski PPI AS & Fed; NDF 1M turun ke 1.338,8",
+      "brief": "Meski PPI inti tinggi dan saham AS turun, kekhawatiran perlambatan menekan DXY dari 106+ ke 105,7–105,8 dan NDF 1M ke 1.338,8."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261214T233327Z",
-    "source_input_digest": "5e4f04b6c4580ef5266bc97b0bc997880e84d2d6c1b459a6e3bc0760109fefa5",
-    "translated_at": "2026-12-14T23:33:27+00:00",
+    "source_batch_id": "20261215T233326Z",
+    "source_input_digest": "0060144a7bf23b6d23f6af3d272669171f11723522460ecbb89e5e9d63503f92",
+    "translated_at": "2026-12-15T23:33:26+00:00",
     "direction": "ltr"
   }
 }
