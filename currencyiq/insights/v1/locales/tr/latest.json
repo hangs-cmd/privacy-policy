@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261217T233627Z",
-  "published_at": "2026-12-17T23:36:27+00:00",
-  "checked_at": "2026-12-17T23:36:27+00:00",
-  "valid_until": "2026-12-19T11:36:27+00:00",
+  "batch_id": "20261218T233353Z",
+  "published_at": "2026-12-18T23:33:53+00:00",
+  "checked_at": "2026-12-18T23:33:53+00:00",
+  "valid_until": "2026-12-20T11:33:53+00:00",
   "locale": "tr",
-  "input_digest": "66f2f68df88b36089548a99b38b29f94a6e27db03332dede2e88b1febb3b6a80",
+  "input_digest": "8429cb7f70d871450165e1b6cf360df43a58c6e840ca7456a4cbefc2db2f26a9",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "tr",
-      "data_as_of": "2026-12-18",
-      "reference_rate": "1344.580338",
-      "generated_at": "2026-12-17T23:36:27+00:00",
+      "data_as_of": "2026-12-19",
+      "reference_rate": "1345.048580",
+      "generated_at": "2026-12-18T23:33:53+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1344.580338 KRW"
+          "text": "1345.048580 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-18"
+          "text": "2026-12-19"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "KOSPI %2,26 sıçrayınca Seul 1.344,8'de kapandı; zayıf dolar NDF'yi 1.339,1'e çekti",
-        "summary": "Çip hisseleri KOSPI'yi %2,26 (5.153,66) yükseltip ihracatçı satışları Seul'ü 5,2 won düşüşle 1.344,8'e çekti; DXY 106,07'ye gerilerken 1M NDF 1.339,1'e indi.",
+        "headline": "BoJ ve ECB artışları Seul'ü 1.338,1'e (-6,7) çekti; NDF 1.339,1'de kapandı",
+        "summary": "ECB ve BoJ faiz artışlarıyla Seul spot 6,7 won düşüşle 1.338,1'den kapandı (KOSPI 5.150,48, -%0,06); 1M NDF DXY 106,1 civarında 1.339,1 oldu.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "tr",
-      "data_as_of": "2026-12-18",
-      "reference_rate": "1440.180000",
-      "generated_at": "2026-12-17T23:36:27+00:00",
+      "data_as_of": "2026-12-19",
+      "reference_rate": "1439.740000",
+      "generated_at": "2026-12-18T23:33:53+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1440.180000 KRW"
+          "text": "1439.740000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-18"
+          "text": "2026-12-19"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "EUR/KRW ECB'nin 25 bp artışına karşın won rallisiyle 1.440,2'ye düştü",
-        "summary": "EUR/KRW 6,5 won düşerek 1.440,2 KRW'ye geriledi (ECB 1.440,18). ECB mevduat faizini 25 bp artırarak %2,75'e çıkarıp EUR/USD'yi 1,073'e taşısa da won daha hızlı yükseldi.",
+        "headline": "ECB artışı sonrası euro 1,070'te soluklandı; EUR/KRW 1.439,7'ye indi",
+        "summary": "EUR/KRW 0,4 won düşüşle 1.439,7 KRW oldu (ECB 1.439,74). 25 bp faiz artırımı sonrası hafta sonu öncesi EUR/USD 1,0704 civarında yatay seyretti.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "tr",
-      "data_as_of": "2026-12-18",
-      "reference_rate": "8.341616",
-      "generated_at": "2026-12-17T23:36:27+00:00",
+      "data_as_of": "2026-12-19",
+      "reference_rate": "8.328455",
+      "generated_at": "2026-12-18T23:33:53+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.341616 KRW"
+          "text": "8.328455 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-18"
+          "text": "2026-12-19"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "JPY/KRW bugünkü BoJ kararı öncesi 100 yen başına 834,2'de yatay kaldı",
-        "summary": "JPY/KRW 100 yen başına 834,2 KRW ile yatay seyretti (ECB 8,342). 18 Ara BoJ kararı (%1,50'ye +25 bp beklentisi) öncesi USD/JPY 161,5'e inerken won da eşlik etti.",
+        "headline": "BoJ faizi 31 yılın zirvesi %1,50'ye çekti; USD/JPY 160,9, JPY/KRW 832,8",
+        "summary": "JPY/KRW 100 yen başına 1,3 won düşüşle 832,8 oldu (ECB 8,328). BoJ 7-2 oyla faizi 25 bp artırıp %1,50'ye çıkarınca Tokyo'da USD/JPY 160,9'a indi.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "tr",
-      "data_as_of": "2026-12-18",
-      "reference_rate": "1717.608053",
-      "generated_at": "2026-12-17T23:36:27+00:00",
+      "data_as_of": "2026-12-19",
+      "reference_rate": "1721.188791",
+      "generated_at": "2026-12-18T23:33:53+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1717.608053 KRW"
+          "text": "1721.188791 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-18"
+          "text": "2026-12-19"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "GBP/KRW sürpriz 5-4 BoE pası sonrası güçlü wonla 1.717,6'ya geriledi",
-        "summary": "GBP/KRW 7,0 won düşüşle 1.717,6 KRW oldu (ECB 1.717,61). BoE'nin %4,00'te sürpriz 5-4 durmasına rağmen şubat artışı sinyali GBP/USD'yi 1,279'da tutarken won yükseldi.",
+        "headline": "İngiltere perakende satış sürprizi (+%0,3) sterlini 1,280 ve 1.721,2'ye taşıdı",
+        "summary": "GBP/KRW 3,6 won artışla 1.721,2 KRW'ye çıktı (ECB 1.721,19). Kasım perakende satışlarının beklentiyi (-%0,3) aşarak %0,3 artması GBP/USD'yi 1,280'e taşıdı.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "tr",
-      "data_as_of": "2026-12-18",
-      "reference_rate": "200.531900",
-      "generated_at": "2026-12-17T23:36:27+00:00",
+      "data_as_of": "2026-12-19",
+      "reference_rate": "200.641052",
+      "generated_at": "2026-12-18T23:33:53+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "200.531900 KRW"
+          "text": "200.641052 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-18"
+          "text": "2026-12-19"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "CNY/KRW güçlü 6,7087 PBOC sabitlemesi ve won tepkisiyle 200,5'e geriledi",
-        "summary": "CNY/KRW 0,8 won düşüşle 200,5 KRW oldu (ECB 200,53). PBOC'nin beklenenden güçlü 6,7087 sabitlemesi yuanı 6,7071'e çekerken won güçlenmesi çaprazı düşürdü.",
+        "headline": "PBOC 6,7060 sabitlemesiyle yuan 6,704'te dengelendi; CNY/KRW 200,6",
+        "summary": "CNY/KRW 0,1 won artışla 200,6 KRW'ye çıktı (ECB 200,64). PBOC orta noktayı 27 bp güçlendirerek 6,7060 belirleyince yuan 6,704 civarında sakin kaldı.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "865.961157",
-      "data_as_of": "2026-12-18",
-      "headline": "Avustralya işsizliği %4,8'e geriledi; AUD 0,6445'e ve 866,0 KRW'ye yükseldi",
-      "brief": "Avustralya Kasım işsizliği beklentinin (%4,9) altında %4,8'e inip istihdam +18 bin artınca AUD/USD 0,6445'e, ECB AUD/KRW 0,9 won artışla 866,0'ya çıktı."
+      "rate_to_krw": "870.038675",
+      "data_as_of": "2026-12-19",
+      "headline": "İstihdam desteğiyle AUD 0,647'ye toparlandı; AUD/KRW 870,0'a çıktı",
+      "brief": "%4,8 işsizlik ve +17,9 bin istihdamın desteği sürerken AUD/USD 0,6468'e toparlandı ve ECB AUD/KRW 4,1 won artışla 870,0'a yükseldi."
     },
     "CAD": {
-      "rate_to_krw": "931.251212",
-      "data_as_of": "2026-12-18",
-      "headline": "Petrol 81 $'ı aştı ancak USD/CAD 1,445'te kaldı; güçlü won CAD/KRW'yi 931,3'e çekti",
-      "brief": "WTI petrol arz riskleriyle %2,3'ü aşan artışla 81 $'ı geçse de USD/CAD 1,445'te kaldı; Seul'de won artışı ECB CAD/KRW'yi 4,4 won düşüşle 931,3'e çekti."
+      "rate_to_krw": "931.689640",
+      "data_as_of": "2026-12-19",
+      "headline": "Kanada perakende satışları (-%1,0) beklentiyi aştı; WTI 81,3 $, CAD/KRW 931,7",
+      "brief": "Kanada Ekim perakende satışları -%1,5 tahmininden az gerilerken WTI haftalık %5 üzeri artışla 81,3 $'da kaldı ve CAD/KRW 931,7 oldu."
     },
     "CHF": {
-      "rate_to_krw": "1548.247689",
-      "data_as_of": "2026-12-18",
-      "headline": "ECB artışı ve yumuşayan DXY USD/CHF'yi 0,8687'ye çekti; CHF/KRW 1.548,2",
-      "brief": "ECB'nin 25 bp artırımı ve DXY'nin 106,07'ye gevşemesi USD/CHF'yi 0,8687'ye indirirken won tepkisi ECB CHF/KRW'yi 3,0 won düşüşle 1.548,2'ye çekti."
+      "rate_to_krw": "1549.273647",
+      "data_as_of": "2026-12-19",
+      "headline": "SNB sıfır faiz ve euro molası USD/CHF'yi 0,868'de tuttu; CHF/KRW 1.549,3",
+      "brief": "SNB'nin %0,00 faiz duruşu ve euronun yatay seyriyle USD/CHF 0,8682 civarında kalırken ECB CHF/KRW 1,0 won artışla 1.549,3 oldu."
     },
     "CNY": {
-      "rate_to_krw": "200.531900",
-      "data_as_of": "2026-12-18",
-      "headline": "Güçlü 6,7087 PBOC sabitlemesi yuanı 6,7071'e taşıdı; CNY/KRW 200,5'e indi",
-      "brief": "PBOC orta noktayı 6,7241 beklentisinden güçlü 6,7087 belirleyip yuanı 6,7071'e çekerken won yükselişi ECB CNY/KRW'yi 0,8 won düşüşle 200,5'e indirdi."
+      "rate_to_krw": "200.641052",
+      "data_as_of": "2026-12-19",
+      "headline": "PBOC 6,7060 (+27 bp) sabitlemesi yuanı 6,704'te tuttu; CNY/KRW 200,6",
+      "brief": "PBOC orta noktayı 27 bp güçlendirip 6,7060 belirleyerek yuanı 6,704'te dengelerken ECB CNY/KRW 0,1 won artışla 200,6 oldu."
     },
     "EUR": {
-      "rate_to_krw": "1440.180000",
-      "data_as_of": "2026-12-18",
-      "headline": "ECB 25 bp artırdı (mevduat %2,75), euro 1,073'e çıktı; EUR/KRW 1.440,2",
-      "brief": "ECB faizleri 25 bp artırıp (%2,75) 2027 enflasyon tahminini %3,1'e çıkarınca EUR/USD 1,073'e yükseldi ancak won rallisi EUR/KRW'yi 6,5 won düşüşle 1.440,2'ye çekti."
+      "rate_to_krw": "1439.740000",
+      "data_as_of": "2026-12-19",
+      "headline": "ECB artışı sonrası euro 1,0704'te soluklandı; EUR/KRW 1.439,7'ye indi",
+      "brief": "ECB'nin 25 bp artırımı (mevduat %2,75) sonrası hafta sonu öncesi EUR/USD hafif gevşeyerek 1,0704'e inerken EUR/KRW 0,4 won düşüşle 1.439,7 oldu."
     },
     "GBP": {
-      "rate_to_krw": "1717.608053",
-      "data_as_of": "2026-12-18",
-      "headline": "Sürpriz 5-4 BoE pası (%4,00) sterlini 1,279'da tuttu; GBP/KRW 1.717,6",
-      "brief": "BoE 5-4 oyla %4,00'te sabit kalıp şubatı açık bırakınca GBP/USD 1,279'da tutundu; won yükselişi ECB GBP/KRW'yi 7,0 won düşürerek 1.717,6'ya indirdi."
+      "rate_to_krw": "1721.188791",
+      "data_as_of": "2026-12-19",
+      "headline": "İngiltere +%0,3 perakende satış sürpriziyle sterlin 1,280 ve 1.721,2",
+      "brief": "Kasım İngiltere perakende satışlarının yakıt ve Kara Cuma talebiyle %0,3 artması (-%0,3 beklenti) GBP/USD'yi 1,2796'ya ve GBP/KRW'yi 1.721,2'ye (+3,6) taşıdı."
     },
     "HKD": {
-      "rate_to_krw": "171.646167",
-      "data_as_of": "2026-12-18",
-      "headline": "7,835 sabitinde istikrar; USD/KRW düşüşü HKD/KRW'yi 171,6'ya çekti",
-      "brief": "HKD 7,75-7,85 bandında 7,8349 civarında sakin kalırken ECB USD/KRW'deki 6,9 wonluk düşüş (1.344,6) HKD/KRW'yi 0,9 won azaltarak 171,6'ya indirdi."
+      "rate_to_krw": "171.667382",
+      "data_as_of": "2026-12-19",
+      "headline": "7,835 sabitinde istikrar USD/KRW hafif artışını yansıttı; HKD/KRW 171,7",
+      "brief": "HKD 7,75-7,85 bandında 7,8352 civarında sakin kalırken ECB USD/KRW'deki 0,5 wonluk artış (1.345,0) HKD/KRW'yi 171,7'de yatay tuttu."
     },
     "JPY": {
-      "rate_to_krw": "8.341616",
-      "data_as_of": "2026-12-18",
-      "headline": "Bugünkü BoJ (%1,50 beklentisi) öncesi USD/JPY 161,5'e indi; JPY/KRW 834,2 yatay",
-      "brief": "18 Ara BoJ kararı (+25 bp ile %1,50 beklentisi) öncesi zayıflayan dolar USD/JPY'yi 161,5'e çekti; won artışı eşliğinde ECB JPY/KRW 834,2'de yatay kaldı."
+      "rate_to_krw": "8.328455",
+      "data_as_of": "2026-12-19",
+      "headline": "BoJ 7-2 oyla faizi 31 yılın zirvesi %1,50'ye çıkardı; JPY/KRW 832,8",
+      "brief": "18 Ara'da BoJ faizi 25 bp artırıp %1,50'ye (1995'ten beri en yüksek) çıkarınca Tokyo'da USD/JPY 160,9'a, ECB JPY/KRW 832,8'e geriledi."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-18",
-      "headline": "KOSPI %2,26 sıçrayıp 5.153 oldu; Seul 1.344,8, NDF 1.339,1'e geriledi",
-      "brief": "Çip hisseleri KOSPI'yi %2,26 (5.153,66) yükseltirken ihracatçı satışları Seul'ü 5,2 won düşüşle 1.344,8'e, ardından 1M NDF'yi 1.339,1'e indirdi."
+      "data_as_of": "2026-12-19",
+      "headline": "BoJ ve ECB artışları Seul'ü 1.338,1'e (-6,7) çekti; NDF 1.339,1",
+      "brief": "ECB ve BoJ artırımlarıyla Seul 6,7 won düşüşle 1.338,1'den, KOSPI 11. gün yabancı satışıyla 5.150,48'den (-%0,06) kapandı; 1M NDF 1.339,1 oldu."
     },
     "USD": {
-      "rate_to_krw": "1344.580338",
-      "data_as_of": "2026-12-18",
-      "headline": "181 bin işsizlik başvurusunu Philly Fed ve ECB gölgeledi; DXY 106,1'e indi",
-      "brief": "Başvurular 1969 dibi olan 181 bine inse de Philly Fed'in 2,3'e düşmesi ve ECB artışı DXY'yi 106,07'ye, 1M NDF'yi ise 1.339,1'e geriletti."
+      "rate_to_krw": "1345.048580",
+      "data_as_of": "2026-12-19",
+      "headline": "%4,99 tahvil faizi ve 56,4 güven endeksi DXY'yi 106,1'de tuttu; NDF 1.339,1",
+      "brief": "Michigan tüketici güveni (56,4 vs 55,7 bek.) ve %4,99 10Y faizi DXY'yi 106,1'de destekledi; ECB USD/KRW 1.345,0 (+0,5) ve NDF 1.339,1 oldu."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261217T233627Z",
-    "source_input_digest": "66f2f68df88b36089548a99b38b29f94a6e27db03332dede2e88b1febb3b6a80",
-    "translated_at": "2026-12-17T23:36:27+00:00",
+    "source_batch_id": "20261218T233353Z",
+    "source_input_digest": "8429cb7f70d871450165e1b6cf360df43a58c6e840ca7456a4cbefc2db2f26a9",
+    "translated_at": "2026-12-18T23:33:53+00:00",
     "direction": "ltr"
   }
 }
