@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261221T233403Z",
-  "published_at": "2026-12-21T23:34:03+00:00",
-  "checked_at": "2026-12-21T23:34:03+00:00",
-  "valid_until": "2026-12-23T11:34:03+00:00",
+  "batch_id": "20261222T233612Z",
+  "published_at": "2026-12-22T23:36:12+00:00",
+  "checked_at": "2026-12-22T23:36:12+00:00",
+  "valid_until": "2026-12-24T11:36:12+00:00",
   "locale": "pl",
-  "input_digest": "8daeada31f7036d2a49a6351bc8d474fee4551b808f9f3ef704c2042ab1eba87",
+  "input_digest": "b18a1896ca0628de71d24a9ef99d686185d454cff3a071fb9be4a44035e7f2db",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "pl",
-      "data_as_of": "2026-12-22",
-      "reference_rate": "1333.258616",
-      "generated_at": "2026-12-21T23:34:03+00:00",
+      "data_as_of": "2026-12-23",
+      "reference_rate": "1338.877456",
+      "generated_at": "2026-12-22T23:36:12+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1333.258616 KRW"
+          "text": "1338.877456 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-22"
+          "text": "2026-12-23"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "Podaż eksporterów i KOSPI +2,72% spychają Seul na 1.332,4; NDF 1.343,2",
-        "summary": "Sprzedaż dolarów przez eksporterów chipów i rajd KOSPI (+2,72% do 5.290,34) obniżyły Seul o 5,7 wona do 1.332,4; przy 5,02% w USA NDF zamknął na 1.343,2.",
+        "headline": "KOSPI -2,21% podnosi Seul do 1.339,3; nastroje USA zbijają NDF do 1.336,4",
+        "summary": "Restrykcje USA na chipy zbiły KOSPI o 2,21% (5.173,41) i podniosły Seul do 1.339,3 (+6,9), lecz spadek zaufania w USA do 92,2 cofnął 1M NDF do 1.336,4.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "pl",
-      "data_as_of": "2026-12-22",
-      "reference_rate": "1427.520000",
-      "generated_at": "2026-12-21T23:34:03+00:00",
+      "data_as_of": "2026-12-23",
+      "reference_rate": "1431.260000",
+      "generated_at": "2026-12-22T23:36:12+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1427.520000 KRW"
+          "text": "1431.260000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-22"
+          "text": "2026-12-23"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "Lepsze nastroje (-16,1) kontra 5% rentowności USA; EUR/KRW spada do 1.427,5",
-        "summary": "EUR/KRW stracił 12,2 wona do 1.427,5 KRW (EBC 1.427,52). Poprawa zaufania w strefie euro (-16,1) zderzyła się z 5% rentowności USA, blokując EUR/USD przy 1,0707.",
+        "headline": "Droga ropa i obawy fiskalne ciążą euro przy 1,069; EUR/KRW 1.431,3",
+        "summary": "EUR/KRW wzrósł o 3,7 wona do 1.431,3 KRW (EBC 1.431,26) przez słabość wona, podczas gdy WTI powyżej 84 USD i napięcia budżetowe spychały EUR/USD do 1,0690.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "pl",
-      "data_as_of": "2026-12-22",
-      "reference_rate": "8.249177",
-      "generated_at": "2026-12-21T23:34:03+00:00",
+      "data_as_of": "2026-12-23",
+      "reference_rate": "8.280838",
+      "generated_at": "2026-12-22T23:36:12+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.249177 KRW"
+          "text": "8.280838 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-22"
+          "text": "2026-12-23"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "Ostrożność BoJ przy wejściu 1,50% osłabia jena do 161,6; JPY/KRW 824,9",
-        "summary": "JPY/KRW spadł o 7,9 wona do 824,9 za 100 jenów (EBC 8,249). Podwyżka BoJ do 1,50% weszła w życie bez jasnej ścieżki kolejnych ruchów, popychając USD/JPY na 161,6.",
+        "headline": "Różnica stóp i ostrzeżenia z Tokio trzymają jena na 161,7; JPY/KRW 828,1",
+        "summary": "JPY/KRW wzrósł o 3,2 wona do 828,1 za 100 jenów (EBC 8,281). Ostrożność BoJ utrzymuje dysparytet stóp, pozostawiając USD/JPY blisko 161,7 pod czujnym okiem Tokio.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "pl",
-      "data_as_of": "2026-12-22",
-      "reference_rate": "1704.643970",
-      "generated_at": "2026-12-21T23:34:03+00:00",
+      "data_as_of": "2026-12-23",
+      "reference_rate": "1711.849203",
+      "generated_at": "2026-12-22T23:36:12+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1704.643970 KRW"
+          "text": "1711.849203 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-22"
+          "text": "2026-12-23"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "Świąteczny spokój po pauzie BoE trzyma funta na 1,2786; GBP/KRW 1.704,6",
-        "summary": "GBP/KRW zniżkował o 16,5 wona do 1.704,6 KRW (EBC 1.704,64). Po ubiegłotygodniowej pauzie BoE (5-4) niski obrót utrzymał GBP/USD wokół 1,2786.",
+        "headline": "Funt broni 1,2786 mimo rewizji PKB W. Brytanii do 0,6%; GBP/KRW 1.711,8",
+        "summary": "GBP/KRW poszedł w górę o 7,2 wona do 1.711,8 KRW (EBC 1.711,85). Mimo rewizji PKB W. Brytanii za III kw. do 0,6% kw/kw, GBP/USD utrzymał się stabilnie blisko 1,2786.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "pl",
-      "data_as_of": "2026-12-22",
-      "reference_rate": "198.868797",
-      "generated_at": "2026-12-21T23:34:03+00:00",
+      "data_as_of": "2026-12-23",
+      "reference_rate": "199.640127",
+      "generated_at": "2026-12-22T23:36:12+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "198.868797 KRW"
+          "text": "199.640127 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-22"
+          "text": "2026-12-23"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "Juan stabilny przy 6,704 po pauzie LPR i fixingu 6,7083; CNY/KRW 198,9",
-        "summary": "CNY/KRW spadł o 1,8 wona do 198,9 KRW (EBC 198,87). PBOC utrzymał stopy LPR (3,00%/3,50%) i ustalił fixing na 6,7083, trzymając juana przy 6,704.",
+        "headline": "Silniejszy fixing 6,7060 stabilizuje juana przy 6,707; CNY/KRW 199,6",
+        "summary": "CNY/KRW wzrósł o 0,8 wona do 199,6 KRW (EBC 199,64). PBOC umocnił fixing o 23 pb do 6,7060, utrzymując juana przy 6,707 mimo amerykańskich restrykcji na chipy.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "864.273173",
-      "data_as_of": "2026-12-22",
-      "headline": "Pauza LPR i nadzieje fiskalne Chin podnoszą AUD do 0,648; AUD/KRW 864,3",
-      "brief": "Utrzymane stopy LPR i nadzieje na stymulację w Chinach w 2027 r. podbiły AUD/USD do 0,6482, lecz silny won zbił EBC AUD/KRW o 5,8 wona do 864,3."
+      "rate_to_krw": "869.643942",
+      "data_as_of": "2026-12-23",
+      "headline": "Słabsze dane z USA podnoszą AUD do 0,650; AUD/KRW rośnie do 869,6",
+      "brief": "Spadek zaufania konsumentów w USA (92,2) osłabił dolara i podniósł AUD/USD do 0,650, a słabszy won wypchnął EBC AUD/KRW o 5,4 wona w górę do 869,6."
     },
     "CAD": {
-      "rate_to_krw": "925.098827",
-      "data_as_of": "2026-12-22",
-      "headline": "WTI przy 81 $ wspiera CAD na 1,441; CAD/KRW spada do 925,1",
-      "brief": "Ryzyka na Bliskim Wschodzie utrzymały ropę WTI przy 81 $/b i wspierały USD/CAD wokół 1,4412, lecz siła wona zepchnęła CAD/KRW do 925,1 (-6,6)."
+      "rate_to_krw": "932.720756",
+      "data_as_of": "2026-12-23",
+      "headline": "WTI powyżej 84 USD wspiera CAD przy 1,435; CAD/KRW na 932,7",
+      "brief": "Ryzyka żeglugowe na Bliskim Wschodzie podbiły WTI o ponad 3% powyżej 84 USD/b, obniżając USD/CAD do 1,435; EBC CAD/KRW wzrósł o 7,6 wona do 932,7."
     },
     "CHF": {
-      "rate_to_krw": "1538.773310",
-      "data_as_of": "2026-12-22",
-      "headline": "Pauza dolara i zero SNB utrzymują USD/CHF przy 0,866; CHF/KRW 1.538,8",
-      "brief": "Mimo różnicy stóp USA 5,02% vs SNB 0,00%, krótka pauza dolara zbiła USD/CHF do 0,8664, a EBC CHF/KRW spadł o 10,5 wona do 1.538,8."
+      "rate_to_krw": "1547.810101",
+      "data_as_of": "2026-12-23",
+      "headline": "Bezpieczne aktywa i dane USA wzmacniają franka do 0,865; 1.547,8",
+      "brief": "Wyprzedaż akcji chipowych i słabsze nastroje w USA (92,2) wzmocniły bezpieczne przystanie, spychając USD/CHF do 0,865; EBC CHF/KRW skoczył o 9,0 wona do 1.547,8."
     },
     "CNY": {
-      "rate_to_krw": "198.868797",
-      "data_as_of": "2026-12-22",
-      "headline": "PBOC trzyma LPR na 3,00%/3,50% i fixuje 6,7083; juan 6,704, CNY/KRW 198,9",
-      "brief": "21 gru. PBOC pozostawił stopy LPR bez zmian i ustalił fixing o 23 pb słabiej na 6,7083; juan utrzymał 6,704, a EBC CNY/KRW spadł do 198,9 (-1,8)."
+      "rate_to_krw": "199.640127",
+      "data_as_of": "2026-12-23",
+      "headline": "Mocniejszy fixing PBOC 6,7060 utrzymuje juana przy 6,707; 199,6",
+      "brief": "22 grudnia PBOC wzmocnił fixing o 23 pb do 6,7060, co utrzymało juana stabilnie przy 6,707 mimo restrykcji chipowych; EBC CNY/KRW wzrósł do 199,6 (+0,8)."
     },
     "EUR": {
-      "rate_to_krw": "1427.520000",
-      "data_as_of": "2026-12-22",
-      "headline": "Lepsze nastroje (-16,1) kontra 5% rentowności w USA; EUR/KRW 1.427,5",
-      "brief": "Zaufanie konsumentów (-16,1) i nowe bufory EBC przebiły prognozy, lecz 5%+ rentowności w USA zatrzymały EUR/USD na 1,0707; EUR/KRW 1.427,5 (-12,2)."
+      "rate_to_krw": "1431.260000",
+      "data_as_of": "2026-12-23",
+      "headline": "Ropa powyżej 84 USD i obawy fiskalne ciążą euro na 1,069; 1.431,3",
+      "brief": "WTI powyżej 84 USD oraz europejskie obawy budżetowe ograniczały EUR/USD przy 1,0690, ale słabość wona podniosła EBC EUR/KRW o 3,7 wona do 1.431,3."
     },
     "GBP": {
-      "rate_to_krw": "1704.643970",
-      "data_as_of": "2026-12-22",
-      "headline": "Świąteczny zastój po pauzie BoE trzyma funta na 1,2786; GBP/KRW 1.704,6",
-      "brief": "Niska płynność końcówki roku po głosowaniu BoE 5-4 (4,00%) i protokole rynku pieniężnego utrzymała GBP/USD przy 1,2786 i GBP/KRW na 1.704,6 (-16,5)."
+      "rate_to_krw": "1711.849203",
+      "data_as_of": "2026-12-23",
+      "headline": "Funt broni 1,2786 mimo cięcia PKB W. Brytanii do 0,6%; 1.711,8",
+      "brief": "Choć finalny PKB W. Brytanii za III kw. obniżono 22 grudnia do 0,6% kw/kw (prog. 0,7%), GBP/USD obronił 1,2786; EBC GBP/KRW wzrósł o 7,2 wona do 1.711,8."
     },
     "HKD": {
-      "rate_to_krw": "170.267176",
-      "data_as_of": "2026-12-22",
-      "headline": "Sztywny kurs na 7,830 odbija spadek USD/KRW (-11,8); HKD/KRW 170,3",
-      "brief": "HKD pozostał spokojny przy 7,8304 w paśmie 7,75-7,85, wprost odzwierciedlając spadek EBC USD/KRW (-11,8 do 1.333,3) w kursie HKD/KRW 170,3 (-1,4)."
+      "rate_to_krw": "170.898757",
+      "data_as_of": "2026-12-23",
+      "headline": "Kurs 7,834 odzwierciedla wzrost USD/KRW (+5,6); HKD/KRW 170,9",
+      "brief": "HKD pozostał stabilny przy 7,8343 w paśmie 7,75-7,85, wprost odzwierciedlając wzrost EBC USD/KRW (+5,6 wona do 1.338,9) na HKD/KRW 170,9 (+0,6)."
     },
     "JPY": {
-      "rate_to_krw": "8.249177",
-      "data_as_of": "2026-12-22",
-      "headline": "Start 1,50% BoJ bez jasnego planu podwyżek pcha USD/JPY na 161,6; 824,9",
-      "brief": "21 gru. weszła w życie podwyżka do 1,50%, lecz brak harmonogramu dalszych kroków utrzymał carry trade przy 161,62; EBC JPY/KRW spadł do 824,9 (-7,9)."
+      "rate_to_krw": "8.280838",
+      "data_as_of": "2026-12-23",
+      "headline": "Różnica stóp i ostrzeżenia z Tokio trzymają jena na 161,7; 828,1",
+      "brief": "Ostrożność BoJ po podwyżce do 1,50% podtrzymała dysparytet stóp USA-Japonia przy USD/JPY 161,7 mimo ostrzeżeń z Tokio; JPY/KRW wzrósł do 828,1 (+3,2)."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-22",
-      "headline": "Podaż eksporterów i KOSPI +2,72% spychają Seul na 1.332,4 (-5,7); NDF 1.343,2",
-      "brief": "Sprzedaż walut eksporterów chipów i zakupy instytucji za 1,3 bln wonów (KOSPI 5.290,34, +2,72%, 12. dzień odpływu) zbiły Seul do 1.332,4; NDF 1.343,2."
+      "data_as_of": "2026-12-23",
+      "headline": "Restrykcje chipów i KOSPI -2,21% podnoszą Seul na 1.339,3; NDF 1.336,4",
+      "brief": "Amerykański projekt kontroli eksportu chipów zbił KOSPI o 2,21% (5.173,41, 13. sesja odpływów) i wyniósł Seul na 1.339,3 (+6,9), a NDF spadł do 1.336,4."
     },
     "USD": {
-      "rate_to_krw": "1333.258616",
-      "data_as_of": "2026-12-22",
-      "headline": "Rentowność 10Y ponad 5,02% przed PCE przy pauzie DXY na 106,1; NDF 1.343,2",
-      "brief": "Ostrożność przed PCE podbiła rentowność 10Y do 5,02% przy wzroście S&P500 (+0,66%) i pauzie DXY na 106,1; EBC USD/KRW 1.333,3 (-11,8), NDF 1.343,2."
+      "rate_to_krw": "1338.877456",
+      "data_as_of": "2026-12-23",
+      "headline": "Spadek zaufania w USA do 92,2 hamuje DXY na 106,2; NDF 1.336,4",
+      "brief": "Gwałtowny spadek zaufania konsumentów USA do 92,2 wyhamował DXY przy 106,2 i obniżył S&P500 (-0,44%) mimo rentowności 10Y >5,0%; EBC 1.338,9, NDF 1.336,4."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261221T233403Z",
-    "source_input_digest": "8daeada31f7036d2a49a6351bc8d474fee4551b808f9f3ef704c2042ab1eba87",
-    "translated_at": "2026-12-21T23:34:03+00:00",
+    "source_batch_id": "20261222T233612Z",
+    "source_input_digest": "b18a1896ca0628de71d24a9ef99d686185d454cff3a071fb9be4a44035e7f2db",
+    "translated_at": "2026-12-22T23:36:12+00:00",
     "direction": "ltr"
   }
 }
