@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261222T233612Z",
-  "published_at": "2026-12-22T23:36:12+00:00",
-  "checked_at": "2026-12-22T23:36:12+00:00",
-  "valid_until": "2026-12-24T11:36:12+00:00",
+  "batch_id": "20261223T233323Z",
+  "published_at": "2026-12-23T23:33:23+00:00",
+  "checked_at": "2026-12-23T23:33:23+00:00",
+  "valid_until": "2026-12-25T11:33:23+00:00",
   "locale": "zh-Hans",
-  "input_digest": "b18a1896ca0628de71d24a9ef99d686185d454cff3a071fb9be4a44035e7f2db",
+  "input_digest": "714aded08da64b3aeaf03fe3c8d852b8c856de7eddc12e109f14ee227e387e2a",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "zh-Hans",
-      "data_as_of": "2026-12-23",
-      "reference_rate": "1338.877456",
-      "generated_at": "2026-12-22T23:36:12+00:00",
+      "data_as_of": "2026-12-24",
+      "reference_rate": "1338.696385",
+      "generated_at": "2026-12-23T23:33:23+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1338.877456 KRW"
+          "text": "1338.696385 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-23"
+          "text": "2026-12-24"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "KOSPI跌2.21%推高首尔至1,339.3；美信心骤降令NDF回落至1,336.4",
-        "summary": "美芯片出口管制拖累KOSPI跌2.21%（5,173.41）并推高首尔6.9韩元至1,339.3，但美消费者信心跌至92.2使1M NDF回落至1,336.4。",
+        "headline": "KOSPI重返5,223带动首尔收于1,338.9；NDF回落至1,336.3",
+        "summary": "外资恢复净买入助KOSPI涨0.97%（5,223.44），首尔汇价微跌0.4韩元至1,338.9；油价大跌及贸易休战消息带动1M NDF回落至1,336.3。",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "zh-Hans",
-      "data_as_of": "2026-12-23",
-      "reference_rate": "1431.260000",
-      "generated_at": "2026-12-22T23:36:12+00:00",
+      "data_as_of": "2026-12-24",
+      "reference_rate": "1429.460000",
+      "generated_at": "2026-12-23T23:33:23+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1431.260000 KRW"
+          "text": "1429.460000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-23"
+          "text": "2026-12-24"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "油价跳涨与财政忧虑压低欧元至1.069；EUR/KRW升至1,431.3",
-        "summary": "受韩元走弱带动，EUR/KRW升3.7韩元至1,431.3（ECB 1,431.26），但WTI原油突破84美元及财政忧虑令EUR/USD承压至1.0690。",
+        "headline": "美PCE通胀与美元走强压低欧元至1.0678；EUR/KRW 1,429.5",
+        "summary": "EUR/KRW跌1.8韩元至1,429.5（ECB 1,429.46）。尽管WTI原油急跌至81美元附近，美国核心PCE通胀黏性与美元强势仍将EUR/USD压低至1.0678。",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "zh-Hans",
-      "data_as_of": "2026-12-23",
-      "reference_rate": "8.280838",
-      "generated_at": "2026-12-22T23:36:12+00:00",
+      "data_as_of": "2026-12-24",
+      "reference_rate": "8.275690",
+      "generated_at": "2026-12-23T23:33:23+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.280838 KRW"
+          "text": "8.275690 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-23"
+          "text": "2026-12-24"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "利差支撑与东京警戒令日元停驻161.7；JPY/KRW报828.1",
-        "summary": "JPY/KRW涨3.2韩元至每百日元828.1（ECB 8.281）。日央行后续加息谨慎维系美日利差，令USD/JPY在口头干预警戒下守在161.7附近。",
+        "headline": "美债10年期守稳5%上方令日元维持161.76；JPY/KRW 827.6",
+        "summary": "JPY/KRW跌0.5韩元至每百日元827.6（ECB 8.276）。10年期美债收益率守在5.0%上方令美日利差凸显，USD/JPY在东京干预警戒下停驻161.76附近。",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "zh-Hans",
-      "data_as_of": "2026-12-23",
-      "reference_rate": "1711.849203",
-      "generated_at": "2026-12-22T23:36:12+00:00",
+      "data_as_of": "2026-12-24",
+      "reference_rate": "1708.449863",
+      "generated_at": "2026-12-23T23:33:23+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1711.849203 KRW"
+          "text": "1708.449863 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-23"
+          "text": "2026-12-24"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "英三季度GDP下修至0.6%仍无碍英镑守稳1.2786；GBP/KRW 1,711.8",
-        "summary": "GBP/KRW涨7.2韩元至1,711.8（ECB 1,711.85）。尽管英国三季度GDP终值环比下修至0.6%（预期0.7%），英镑仍在1.2786附近保持稳健。",
+        "headline": "美元走强与英国央行谨慎基调令英镑跌至1.276；1,708.4",
+        "summary": "GBP/KRW跌3.4韩元至1,708.4（ECB 1,708.45）。英国央行的谨慎政策立场叠加美国通胀支撑的美元买盘，拖累GBP/USD回落至1.2762。",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "zh-Hans",
-      "data_as_of": "2026-12-23",
-      "reference_rate": "199.640127",
-      "generated_at": "2026-12-22T23:36:12+00:00",
+      "data_as_of": "2026-12-24",
+      "reference_rate": "199.714984",
+      "generated_at": "2026-12-23T23:33:23+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "199.640127 KRW"
+          "text": "199.714984 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-23"
+          "text": "2026-12-24"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "PBOC中间价调强至6.7060稳住人民币于6.707；CNY/KRW 199.6",
-        "summary": "CNY/KRW涨0.8韩元至199.6（ECB 199.64）。中国央行将中间价调强23基点至6.7060，使人民币在美芯片出口管制担忧中仍稳守6.707附近。",
+        "headline": "中美贸易休战预期稳住人民币于6.703；CNY/KRW 199.7",
+        "summary": "CNY/KRW微涨0.1韩元至199.7（ECB 199.71）。尽管中国央行将中间价略微调弱至6.7081，中美贸易休战延长预期仍令人民币在6.703附近保持坚挺。",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "869.643942",
-      "data_as_of": "2026-12-23",
-      "headline": "美消费信心骤降提振澳元至0.650；AUD/KRW升至869.6",
-      "brief": "美国12月消费者信心骤降至92.2令美元放缓、AUD/USD升向0.650，叠加韩元走弱推动ECB AUD/KRW涨5.4韩元至869.6。"
+      "rate_to_krw": "869.659914",
+      "data_as_of": "2026-12-24",
+      "headline": "风险偏好回暖与休战预期托住澳元于0.650；869.7",
+      "brief": "中美贸易休战延长预期与美股反弹（S&P500 +0.82%）抵消美元强势，澳元守稳0.650附近，ECB澳元/韩元报869.7与前日持平。"
     },
     "CAD": {
-      "rate_to_krw": "932.720756",
-      "data_as_of": "2026-12-23",
-      "headline": "WTI突破84美元支撑加元至1.435；CAD/KRW升至932.7",
-      "brief": "中东航运风险推高WTI原油涨逾3%突破84美元/桶，令USD/CAD跌至1.435；韩元走弱带动ECB CAD/KRW涨7.6韩元至932.7。"
+      "rate_to_krw": "930.880438",
+      "data_as_of": "2026-12-24",
+      "headline": "WTI跌至81美元拖累加元至1.438；CAD/KRW 930.9",
+      "brief": "中东局势降温及美原油库存增加令WTI跌超3%至81美元附近，USD/CAD升至1.438，ECB加元/韩元下跌1.8韩元至930.9。"
     },
     "CHF": {
-      "rate_to_krw": "1547.810101",
-      "data_as_of": "2026-12-23",
-      "headline": "避险买盘与美数据疲弱推高瑞郎至0.865；CHF/KRW 1,547.8",
-      "brief": "美芯片股下跌及消费者信心疲软（92.2）激发避险需求令USD/CHF回落至0.865，ECB CHF/KRW大涨9.0韩元至1,547.8。"
+      "rate_to_krw": "1545.529246",
+      "data_as_of": "2026-12-24",
+      "headline": "芯片股反弹与原油降温令瑞郎走软至0.866；1,545.5",
+      "brief": "美芯片股强力反弹及中东供应忧虑缓和削弱避险需求，USD/CHF升至0.866，ECB瑞郎/韩元下跌2.3韩元至1,545.5。"
     },
     "CNY": {
-      "rate_to_krw": "199.640127",
-      "data_as_of": "2026-12-23",
-      "headline": "PBOC中间价调升至6.7060稳住人民币于6.707；CNY/KRW 199.6",
-      "brief": "22日中国央行将中间价调强23基点至6.7060，在美芯片出口管制担忧下仍守稳6.707附近，ECB CNY/KRW升至199.6（+0.8）。"
+      "rate_to_krw": "199.714984",
+      "data_as_of": "2026-12-24",
+      "headline": "贸易休战预期稳住人民币于6.703；CNY/KRW 199.7",
+      "brief": "23日中国央行将中间价略微调弱至6.7081，但中美贸易休战延长预期稳住人民币于6.703附近，ECB人民币/韩元升0.1韩元至199.7。"
     },
     "EUR": {
-      "rate_to_krw": "1431.260000",
-      "data_as_of": "2026-12-23",
-      "headline": "油价破84美元与财政忧虑压制欧元于1.069；EUR/KRW 1,431.3",
-      "brief": "WTI突破84美元加重能源进口压力且财政担忧未消，压制EUR/USD于1.0690，但韩元走弱推高ECB EUR/KRW 3.7韩元至1,431.3。"
+      "rate_to_krw": "1429.460000",
+      "data_as_of": "2026-12-24",
+      "headline": "美PCE通胀与美元走强压低欧元至1.0678；1,429.5",
+      "brief": "尽管油价下跌，美国核心PCE（3.4%）黏性与欧洲增长忧虑仍令EUR/USD跌至1.0678，ECB欧元/韩元跌1.8韩元至1,429.5。"
     },
     "GBP": {
-      "rate_to_krw": "1711.849203",
-      "data_as_of": "2026-12-23",
-      "headline": "英三季度GDP下修至0.6%无碍英镑守住1.2786；GBP/KRW 1,711.8",
-      "brief": "22日英国三季度GDP终值环比下修至0.6%（预期0.7%），但GBP/USD仍稳守1.2786附近，ECB GBP/KRW涨7.2韩元至1,711.8。"
+      "rate_to_krw": "1708.449863",
+      "data_as_of": "2026-12-24",
+      "headline": "美元走强与BoE谨慎基调拖累英镑至1.276；1,708.4",
+      "brief": "英国央行延续谨慎政策基调叠加年底美元买盘，拖累GBP/USD跌至1.2762，ECB英镑/韩元下跌3.4韩元至1,708.4。"
     },
     "HKD": {
-      "rate_to_krw": "170.898757",
-      "data_as_of": "2026-12-23",
-      "headline": "港元稳守7.834映射USD/KRW上涨（+5.6）；HKD/KRW 170.9",
-      "brief": "港元在7.75-7.85区间内7.8343附近平稳交投，直接映射ECB USD/KRW上涨5.6韩元（1,338.9），带动HKD/KRW升至170.9（+0.6）。"
+      "rate_to_krw": "170.814363",
+      "data_as_of": "2026-12-24",
+      "headline": "港元稳守7.837映射USD/KRW（-0.2）；HKD/KRW 170.8",
+      "brief": "港元在联系汇率区间（7.75-7.85）内7.8371附近平稳交投，直接反映ECB美元/韩元微跌0.2韩元（1,338.7），港元/韩元报170.8。"
     },
     "JPY": {
-      "rate_to_krw": "8.280838",
-      "data_as_of": "2026-12-23",
-      "headline": "利差与干预警戒令日元停驻161.7；JPY/KRW报828.1",
-      "brief": "日央行1.50%加息后对后续紧缩保持谨慎，美日利差令USD/JPY在口头干预警戒下维持161.7附近，ECB JPY/KRW涨3.2韩元至828.1。"
+      "rate_to_krw": "8.275690",
+      "data_as_of": "2026-12-24",
+      "headline": "美债10年期守稳5%上方令日元维持161.76；827.6",
+      "brief": "10年期美债收益率稳居5.0%上方维持美日利差，令USD/JPY在东京当局口头干预警戒下维持161.76附近，JPY/KRW跌0.5韩元至827.6。"
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-23",
-      "headline": "芯片管制与KOSPI跌2.21%推高首尔至1,339.3；NDF 1,336.4",
-      "brief": "美芯片出口管制法案拖累KOSPI跌2.21%（5,173.41，外资连13日净卖出）并推高首尔至1,339.3（+6.9），随后NDF回落至1,336.4。"
+      "data_as_of": "2026-12-24",
+      "headline": "KOSPI重返5,223带动首尔收于1,338.9；NDF 1,336.3",
+      "brief": "外资结束连续13个交易日净卖出并带动KOSPI涨0.97%（5,223.44），首尔收于1,338.9（-0.4），油价大跌带动NDF回落至1,336.3。"
     },
     "USD": {
-      "rate_to_krw": "1338.877456",
-      "data_as_of": "2026-12-23",
-      "headline": "美消费信心跌至92.2令DXY止步106.2；NDF收报1,336.4",
-      "brief": "美12月消费者信心跌至92.2令DXY在106.2附近驻足并拖累标普500（-0.44%），尽管10年期美债守在5.0%上方；ECB 1,338.9，NDF 1,336.4。"
+      "rate_to_krw": "1338.696385",
+      "data_as_of": "2026-12-24",
+      "headline": "美PCE通胀推高DXY至106.35；NDF 1,336.3",
+      "brief": "核心PCE（3.4%）与三季度GDP（4.3%）支撑10年期美债稳居5.0%上方及DXY升至106.35（标普500 +0.82%）；ECB 1,338.7，NDF 1,336.3。"
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261222T233612Z",
-    "source_input_digest": "b18a1896ca0628de71d24a9ef99d686185d454cff3a071fb9be4a44035e7f2db",
-    "translated_at": "2026-12-22T23:36:12+00:00",
+    "source_batch_id": "20261223T233323Z",
+    "source_input_digest": "714aded08da64b3aeaf03fe3c8d852b8c856de7eddc12e109f14ee227e387e2a",
+    "translated_at": "2026-12-23T23:33:23+00:00",
     "direction": "ltr"
   }
 }
