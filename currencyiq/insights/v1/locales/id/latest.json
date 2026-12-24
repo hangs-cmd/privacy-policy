@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261223T233323Z",
-  "published_at": "2026-12-23T23:33:23+00:00",
-  "checked_at": "2026-12-23T23:33:23+00:00",
-  "valid_until": "2026-12-25T11:33:23+00:00",
+  "batch_id": "20261224T233343Z",
+  "published_at": "2026-12-24T23:33:43+00:00",
+  "checked_at": "2026-12-24T23:33:43+00:00",
+  "valid_until": "2026-12-26T11:33:43+00:00",
   "locale": "id",
-  "input_digest": "714aded08da64b3aeaf03fe3c8d852b8c856de7eddc12e109f14ee227e387e2a",
+  "input_digest": "03f82580a7255e38db1badcb9b9754ba80711e771bfaa02162785aa962ea8c06",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "id",
-      "data_as_of": "2026-12-24",
-      "reference_rate": "1338.696385",
-      "generated_at": "2026-12-23T23:33:23+00:00",
+      "data_as_of": "2026-12-25",
+      "reference_rate": "1334.754558",
+      "generated_at": "2026-12-24T23:33:43+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1338.696385 KRW"
+          "text": "1334.754558 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-24"
+          "text": "2026-12-25"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "KOSPI tembus 5.223 bawa Seoul ke 1.338,9; NDF turun ke 1.336,3",
-        "summary": "Aksi beli bersih asing mengangkat KOSPI 0,97% (5.223,44) dan menekan spot Seoul 0,4 won ke 1.338,9; anjloknya minyak serta kabar gencatan dagang menurunkan NDF 1M ke 1.336,3.",
+        "headline": "Jual eksportir & gencatan dagang tekan Seoul ke 1.335,4; KOSPI 5.246",
+        "summary": "Penjualan dolar akhir tahun eksportir dan perpanjangan gencatan AS-China 6 bulan menekan Seoul 3,5 won ke 1.335,4; beli institusi (+1,54T) angkat KOSPI ke 5.246,43 (+0,44%).",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "id",
-      "data_as_of": "2026-12-24",
-      "reference_rate": "1429.460000",
-      "generated_at": "2026-12-23T23:33:23+00:00",
+      "data_as_of": "2026-12-25",
+      "reference_rate": "1427.520000",
+      "generated_at": "2026-12-24T23:33:43+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1429.460000 KRW"
+          "text": "1427.520000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-24"
+          "text": "2026-12-25"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "Inflasi PCE AS & penguatan dolar tekan euro ke 1,0678; 1.429,5",
-        "summary": "EUR/KRW turun 1,8 won ke 1.429,5 KRW (ECB 1.429,46). Meski WTI anjlok ke $81/barel, inflasi PCE inti AS yang tinggi dan penguatan dolar menekan EUR/USD ke 1,0678.",
+        "headline": "Euro pulih ke 1,0695 namun penguatan won tekan EUR/KRW ke 1.427,5",
+        "summary": "EUR/KRW turun 1,9 won ke 1.427,5 (ECB 1.427,52). Dolar yang sedikit melandai saat malam Natal mengangkat EUR/USD ke 1,0695, namun reli won menekan kurs silang.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "id",
-      "data_as_of": "2026-12-24",
-      "reference_rate": "8.275690",
-      "generated_at": "2026-12-23T23:33:23+00:00",
+      "data_as_of": "2026-12-25",
+      "reference_rate": "8.241556",
+      "generated_at": "2026-12-24T23:33:43+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.275690 KRW"
+          "text": "8.241556 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-24"
+          "text": "2026-12-25"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "Imbal hasil AS di atas 5% tahan yen di 161,76; JPY/KRW 827,6",
-        "summary": "JPY/KRW turun 0,5 won ke 827,6 per 100 yen (ECB 8,276). Imbal hasil obligasi AS 10 tahun di atas 5,0% mempertahankan selisih suku bunga dan menjaga USD/JPY di 161,76.",
+        "headline": "Imbal hasil AS 5,03% tahan yen di 161,95; JPY/KRW 824,2",
+        "summary": "JPY/KRW turun 3,4 won ke 824,2 per 100 yen (ECB 8,242). Imbal hasil AS 10 tahun di 5,03% menjaga USD/JPY dekat 161,95 di bawah pengawasan otoritas Tokyo.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "id",
-      "data_as_of": "2026-12-24",
-      "reference_rate": "1708.449863",
-      "generated_at": "2026-12-23T23:33:23+00:00",
+      "data_as_of": "2026-12-25",
+      "reference_rate": "1705.153014",
+      "generated_at": "2026-12-24T23:33:43+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1708.449863 KRW"
+          "text": "1705.153014 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-24"
+          "text": "2026-12-25"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "Dolar kuat & sikap hati-hati BoE tekan pound ke 1,276; 1.708,4",
-        "summary": "GBP/KRW melemah 3,4 won ke 1.708,4 KRW (ECB 1.708,45). Nada hati-hati Bank of England dan aksi beli dolar akibat inflasi AS menekan GBP/USD turun ke 1,2762.",
+        "headline": "Pound naik ke 1,2775 namun reli won turunkan GBP/KRW ke 1.705,2",
+        "summary": "GBP/KRW turun 3,3 won ke 1.705,2 (ECB 1.705,15). Meredanya beli dolar jelang libur mendorong GBP/USD ke 1,2775, tetapi penguatan won di Seoul (-3,5) mendominasi.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "id",
-      "data_as_of": "2026-12-24",
-      "reference_rate": "199.714984",
-      "generated_at": "2026-12-23T23:33:23+00:00",
+      "data_as_of": "2026-12-25",
+      "reference_rate": "199.840410",
+      "generated_at": "2026-12-24T23:33:43+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "199.714984 KRW"
+          "text": "199.840410 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-24"
+          "text": "2026-12-25"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "Harapan gencatan dagang AS-China topang yuan 6,703; CNY/KRW 199,7",
-        "summary": "CNY/KRW naik 0,1 won ke 199,7 KRW (ECB 199,71). Meski PBOC menetapkan midpoint sedikit melemah di 6,7081, harapan gencatan dagang AS-China menjaga yuan stabil di 6,703.",
+        "headline": "Kurs tengah PBOC 6,7040 & gencatan dagang angkat yuan ke 6,68; 199,8",
+        "summary": "CNY/KRW naik 0,1 won ke 199,8 (ECB 199,84). Penetapan PBOC 24 Des yang lebih kuat di 6,7040 dan perpanjangan gencatan dagang AS-China 6 bulan mengangkat yuan ke 6,68.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "869.659914",
-      "data_as_of": "2026-12-24",
-      "headline": "Sentimen risiko & harapan gencatan jaga AUD di 0,650; 869,7",
-      "brief": "Harapan perpanjangan gencatan dagang AS-China dan rebound saham AS (S&P500 +0,82%) meredam tekanan dolar sehingga AUD/USD bertahan di 0,650 dan AUD/KRW stabil di 869,7."
+      "rate_to_krw": "869.802583",
+      "data_as_of": "2026-12-25",
+      "headline": "Gencatan dagang & bursa AS dorong AUD ke 0,651; 869,8",
+      "brief": "Perpanjangan gencatan dagang AS-China 6 bulan dan reli S&P 500 (+0,71%) memicu selera risiko, mengangkat AUD/USD ke 0,651 dan AUD/KRW ke 869,8 (+0,1)."
     },
     "CAD": {
-      "rate_to_krw": "930.880438",
-      "data_as_of": "2026-12-24",
-      "headline": "Minyak WTI jatuh ke $81 tekan dolar Kanada ke 1,438; 930,9",
-      "brief": "Redanya ketegangan Timur Tengah dan naiknya stok minyak AS menjatuhkan WTI lebih dari 3% ke $81, mendorong USD/CAD ke 1,438 dan menekan CAD/KRW 1,8 won ke 930,9."
+      "rate_to_krw": "929.254003",
+      "data_as_of": "2026-12-25",
+      "headline": "WTI turun ke $80,6 tapi DXY melandai tekan USD/CAD ke 1,436; 929,3",
+      "brief": "Walau WTI turun ke $80,6, DXY yang melemah (106,2) di malam Natal menekan USD/CAD ke 1,436; penguatan won menurunkan ECB CAD/KRW 1,6 won ke 929,3."
     },
     "CHF": {
-      "rate_to_krw": "1545.529246",
-      "data_as_of": "2026-12-24",
-      "headline": "Reli saham chip & redanya minyak tekan franc ke 0,866; 1.545,5",
-      "brief": "Rebound saham semikonduktor AS dan meredanya risiko pasokan Timur Tengah mengurangi minat aset aman; USD/CHF naik ke 0,866 dan CHF/KRW turun 2,3 won ke 1.545,5."
+      "rate_to_krw": "1543.431722",
+      "data_as_of": "2026-12-25",
+      "headline": "Reli won turunkan CHF/KRW sebesar 2,1 won ke 1.543,4",
+      "brief": "Dalam transaksi sepi jelang Natal, USD/CHF melandai ke 0,865, namun reli won di Seoul (-3,5) mendominasi dan menekan ECB CHF/KRW ke 1.543,4."
     },
     "CNY": {
-      "rate_to_krw": "199.714984",
-      "data_as_of": "2026-12-24",
-      "headline": "Harapan gencatan dagang topang yuan di 6,703; CNY/KRW 199,7",
-      "brief": "Pada 23 Des, PBOC menetapkan kurs tengah di 6,7081, namun harapan perpanjangan gencatan dagang menjaga yuan kuat di 6,703 dan mengangkat CNY/KRW 0,1 won ke 199,7."
+      "rate_to_krw": "199.840410",
+      "data_as_of": "2026-12-25",
+      "headline": "Kurs tengah PBOC 6,7040 & gencatan angkat yuan ke 6,68; 199,8",
+      "brief": "Pada 24 Des PBOC menguatkan kurs tengah ke 6,7040 dan perpanjangan gencatan dagang 6 bulan mengangkat yuan lepas pantai ke 6,68 serta CNY/KRW ke 199,8 (+0,1)."
     },
     "EUR": {
-      "rate_to_krw": "1429.460000",
-      "data_as_of": "2026-12-24",
-      "headline": "Inflasi PCE & dolar kuat tekan euro ke 1,0678; EUR/KRW 1.429,5",
-      "brief": "Meski minyak turun, inflasi PCE inti AS (3,4%) dan kecemasan pertumbuhan Eropa menekan EUR/USD ke 1,0678; ECB EUR/KRW melemah 1,8 won ke 1.429,5."
+      "rate_to_krw": "1427.520000",
+      "data_as_of": "2026-12-25",
+      "headline": "Euro pulih ke 1,0695 namun penguatan won tekan EUR/KRW ke 1.427,5",
+      "brief": "Perdagangan tipis libur dan dolar yang sedikit melemah mengangkat EUR/USD ke 1,0695, namun penguatan won menekan ECB EUR/KRW 1,9 won ke 1.427,5."
     },
     "GBP": {
-      "rate_to_krw": "1708.449863",
-      "data_as_of": "2026-12-24",
-      "headline": "Dolar kuat & kehati-hatian BoE tekan pound ke 1,276; 1.708,4",
-      "brief": "Sikap hati-hati Bank of England dan pembelian dolar akhir tahun menekan GBP/USD turun ke 1,2762, sehingga ECB GBP/KRW turun 3,4 won ke 1.708,4."
+      "rate_to_krw": "1705.153014",
+      "data_as_of": "2026-12-25",
+      "headline": "Pound naik ke 1,2775 namun reli won tekan GBP/KRW ke 1.705,2",
+      "brief": "Meredanya beli dolar jelang libur mendorong GBP/USD ke 1,2775, tetapi penguatan won di Seoul (-3,5) menurunkan ECB GBP/KRW 3,3 won ke 1.705,2."
     },
     "HKD": {
-      "rate_to_krw": "170.814363",
-      "data_as_of": "2026-12-24",
-      "headline": "Peg stabil di 7,837 cerminkan USD/KRW (-0,2); HKD/KRW 170,8",
-      "brief": "HKD tetap tenang di 7,8371 dalam kisaran patokannya (7,75–7,85), meneruskan pelemahan tipis ECB USD/KRW (-0,2 won ke 1.338,7) ke HKD/KRW 170,8."
+      "rate_to_krw": "170.297644",
+      "data_as_of": "2026-12-25",
+      "headline": "Tambatan stabil di 7,838; reli won turunkan HKD/KRW ke 170,3",
+      "brief": "HKD stabil di sekitar 7,838 dalam rentang tambatan 7,75-7,85, sehingga penurunan ECB USD/KRW (-3,9 ke 1.334,8) langsung membawa HKD/KRW ke 170,3."
     },
     "JPY": {
-      "rate_to_krw": "8.275690",
-      "data_as_of": "2026-12-24",
-      "headline": "Imbal hasil AS di atas 5% tahan yen di 161,76; JPY/KRW 827,6",
-      "brief": "Imbal hasil obligasi AS 10 tahun di atas 5,0% menjaga lebarnya selisih bunga sehingga USD/JPY bertahan di 161,76 di bawah pantauan Tokyo; JPY/KRW turun 0,5 won ke 827,6."
+      "rate_to_krw": "8.241556",
+      "data_as_of": "2026-12-25",
+      "headline": "Imbal hasil AS 5,03% tahan yen di 161,95; JPY/KRW 824,2",
+      "brief": "Imbal hasil AS 10 tahun di 5,03% menjaga USD/JPY dekat 161,95 di bawah pantauan Tokyo, sementara penguatan won menekan JPY/KRW 3,4 won ke 824,2 per 100 yen."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-24",
-      "headline": "KOSPI tembus 5.223 bawa Seoul ke 1.338,9; NDF 1.336,3",
-      "brief": "Investor asing berbalik beli bersih setelah 13 hari jual, mengangkat KOSPI 0,97% (5.223,44) dan Seoul turun 0,4 won ke 1.338,9; jatuhnya minyak menurunkan NDF ke 1.336,3."
+      "data_as_of": "2026-12-25",
+      "headline": "Jual eksportir & gencatan tekan Seoul ke 1.335,4; KOSPI 5.246",
+      "brief": "Jual dolar eksportir akhir tahun dan gencatan AS-China 6 bulan menekan Seoul 3,5 won ke 1.335,4; beli institusi (+1,54T) angkat KOSPI ke 5.246,43 (+0,44%)."
     },
     "USD": {
-      "rate_to_krw": "1338.696385",
-      "data_as_of": "2026-12-24",
-      "headline": "Inflasi PCE dorong DXY ke 106,35; NDF 1.336,3",
-      "brief": "PCE inti (3,4%) dan PDB Q3 (4,3%) menjaga imbal hasil 10Y di atas 5,0% dan menguatkan DXY ke 106,35 di tengah reli S&P500 (+0,82%); ECB 1.338,7, NDF 1.336,3."
+      "rate_to_krw": "1334.754558",
+      "data_as_of": "2026-12-25",
+      "headline": "Sesi pendek malam Natal: DXY melandai ke 106,2; ECB 1.334,8",
+      "brief": "Pada sesi singkat malam Natal, imbal hasil 10Y AS 5,03% dan S&P 500 +0,71% (7.430,93), sementara DXY melemah ke 106,2 dan ECB USD/KRW ke 1.334,8."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261223T233323Z",
-    "source_input_digest": "714aded08da64b3aeaf03fe3c8d852b8c856de7eddc12e109f14ee227e387e2a",
-    "translated_at": "2026-12-23T23:33:23+00:00",
+    "source_batch_id": "20261224T233343Z",
+    "source_input_digest": "03f82580a7255e38db1badcb9b9754ba80711e771bfaa02162785aa962ea8c06",
+    "translated_at": "2026-12-24T23:33:43+00:00",
     "direction": "ltr"
   }
 }

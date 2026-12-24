@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261223T233323Z",
-  "published_at": "2026-12-23T23:33:23+00:00",
-  "checked_at": "2026-12-23T23:33:23+00:00",
-  "valid_until": "2026-12-25T11:33:23+00:00",
+  "batch_id": "20261224T233343Z",
+  "published_at": "2026-12-24T23:33:43+00:00",
+  "checked_at": "2026-12-24T23:33:43+00:00",
+  "valid_until": "2026-12-26T11:33:43+00:00",
   "locale": "zh-Hant",
-  "input_digest": "714aded08da64b3aeaf03fe3c8d852b8c856de7eddc12e109f14ee227e387e2a",
+  "input_digest": "03f82580a7255e38db1badcb9b9754ba80711e771bfaa02162785aa962ea8c06",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "zh-Hant",
-      "data_as_of": "2026-12-24",
-      "reference_rate": "1338.696385",
-      "generated_at": "2026-12-23T23:33:23+00:00",
+      "data_as_of": "2026-12-25",
+      "reference_rate": "1334.754558",
+      "generated_at": "2026-12-24T23:33:43+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1338.696385 KRW"
+          "text": "1334.754558 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-24"
+          "text": "2026-12-25"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "KOSPI重返5,223帶動首爾收於1,338.9；NDF回落至1,336.3",
-        "summary": "外資恢復淨買超助KOSPI漲0.97%（5,223.44），首爾匯價微跌0.4韓元至1,338.9；油價大跌及貿易休戰消息帶動1M NDF回落至1,336.3。",
+        "headline": "年底結匯與休戰延長拉低首爾至1,335.4（-3.5）；KOSPI 5,246",
+        "summary": "美中貿易休戰延長6個月及年底出口商結匯賣盤壓低首爾USD/KRW跌3.5韓元至1,335.4；機構淨買超（+1.54兆）帶動KOSPI漲0.44%至5,246.43。",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "zh-Hant",
-      "data_as_of": "2026-12-24",
-      "reference_rate": "1429.460000",
-      "generated_at": "2026-12-23T23:33:23+00:00",
+      "data_as_of": "2026-12-25",
+      "reference_rate": "1427.520000",
+      "generated_at": "2026-12-24T23:33:43+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1429.460000 KRW"
+          "text": "1427.520000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-24"
+          "text": "2026-12-25"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "美PCE通膨與美元走強壓低歐元至1.0678；EUR/KRW 1,429.5",
-        "summary": "EUR/KRW跌1.8韓元至1,429.5（ECB 1,429.46）。儘管WTI原油急跌至81美元附近，美國核心PCE通膨黏性與美元強勢仍將EUR/USD壓低至1.0678。",
+        "headline": "歐元反彈至1.0695，但韓元走強拖累EUR/KRW降至1,427.5",
+        "summary": "EUR/KRW下跌1.9韓元至1,427.5（ECB 1,427.52）。平安夜美元指數小幅回落帶動EUR/USD反彈至1.0695，但韓元漲幅更大令交叉匯率走低。",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "zh-Hant",
-      "data_as_of": "2026-12-24",
-      "reference_rate": "8.275690",
-      "generated_at": "2026-12-23T23:33:23+00:00",
+      "data_as_of": "2026-12-25",
+      "reference_rate": "8.241556",
+      "generated_at": "2026-12-24T23:33:43+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.275690 KRW"
+          "text": "8.241556 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-24"
+          "text": "2026-12-25"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "美債10年期守穩5%上方令日圓維持161.76；JPY/KRW 827.6",
-        "summary": "JPY/KRW跌0.5韓元至每百日圓827.6（ECB 8.276）。10年期美債殖利率守在5.0%上方令美日利差凸顯，USD/JPY在東京干預警戒下停駐161.76附近。",
+        "headline": "美債10年期守5.03%令日圓偏弱報161.95；JPY/KRW 824.2",
+        "summary": "JPY/KRW每百日圓下跌3.4韓元至824.2（ECB 8.242）。美債10年期殖利率維持5.03%支撐利差，USD/JPY在東京干預警戒下維持161.95附近。",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "zh-Hant",
-      "data_as_of": "2026-12-24",
-      "reference_rate": "1708.449863",
-      "generated_at": "2026-12-23T23:33:23+00:00",
+      "data_as_of": "2026-12-25",
+      "reference_rate": "1705.153014",
+      "generated_at": "2026-12-24T23:33:43+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1708.449863 KRW"
+          "text": "1705.153014 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-24"
+          "text": "2026-12-25"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "美元走強與英國央行謹慎基調令英鎊跌至1.276；1,708.4",
-        "summary": "GBP/KRW跌3.4韓元至1,708.4（ECB 1,708.45）。英國央行的謹慎政策立場疊加美國通膨支撐的美元買盤，拖累GBP/USD回落至1.2762。",
+        "headline": "英鎊回升至1.2775，仍受韓元走強影響跌至1,705.2",
+        "summary": "GBP/KRW下跌3.3韓元至1,705.2（ECB 1,705.15）。節前美元買盤趨緩推動GBP/USD回升至1.2775，但首爾韓元走強（-3.5韓元）拉低交叉匯率。",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "zh-Hant",
-      "data_as_of": "2026-12-24",
-      "reference_rate": "199.714984",
-      "generated_at": "2026-12-23T23:33:23+00:00",
+      "data_as_of": "2026-12-25",
+      "reference_rate": "199.840410",
+      "generated_at": "2026-12-24T23:33:43+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "199.714984 KRW"
+          "text": "199.840410 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-24"
+          "text": "2026-12-25"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "美中貿易休戰預期穩住人民幣於6.703；CNY/KRW 199.7",
-        "summary": "CNY/KRW微漲0.1韓元至199.7（ECB 199.71）。儘管中國人行將中間價略微調弱至6.7081，美中貿易休戰延長預期仍令人民幣在6.703附近保持堅挺。",
+        "headline": "PBOC中間價調升至6.7040且休戰延長，離岸人民幣升至6.68；199.8",
+        "summary": "CNY/KRW微升0.1韓元至199.8（ECB 199.84）。24日PBOC將中間價調強至6.7040，疊加美中貿易休戰延長6個月，離岸人民幣走強至6.68附近。",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "869.659914",
-      "data_as_of": "2026-12-24",
-      "headline": "風險偏好回暖與休戰預期托住澳幣於0.650；869.7",
-      "brief": "美中貿易休戰延長預期與美股反彈（S&P500 +0.82%）抵消美元強勢，澳幣守穩0.650附近，ECB澳幣/韓元報869.7與前日持平。"
+      "rate_to_krw": "869.802583",
+      "data_as_of": "2026-12-25",
+      "headline": "貿易休戰延長與美股上漲助澳幣升至0.651；869.8",
+      "brief": "美中貿易休戰延長6個月及標普500上漲（+0.71%）提振風險偏好，AUD/USD升至0.651，ECB澳幣/韓元微升0.1韓元至869.8。"
     },
     "CAD": {
-      "rate_to_krw": "930.880438",
-      "data_as_of": "2026-12-24",
-      "headline": "WTI跌至81美元拖累加幣至1.438；CAD/KRW 930.9",
-      "brief": "中東局勢降溫及美原油庫存增加令WTI跌逾3%至81美元附近，USD/CAD升至1.438，ECB加幣/韓元下跌1.8韓元至930.9。"
+      "rate_to_krw": "929.254003",
+      "data_as_of": "2026-12-25",
+      "headline": "WTI跌至80.6美元但美元偏弱令加幣回穩至1.436；929.3",
+      "brief": "儘管WTI油價跌至80.6美元，平安夜美元指數（106.2）偏弱推動USD/CAD回落至1.436，受韓元走強影響ECB加幣/韓元跌1.6韓元至929.3。"
     },
     "CHF": {
-      "rate_to_krw": "1545.529246",
-      "data_as_of": "2026-12-24",
-      "headline": "晶片股反彈與原油降溫令瑞郎走軟至0.866；1,545.5",
-      "brief": "美晶片股強力反彈及中東供應憂慮緩和削弱避險需求，USD/CHF升至0.866，ECB瑞郎/韓元下跌2.3韓元至1,545.5。"
+      "rate_to_krw": "1543.431722",
+      "data_as_of": "2026-12-25",
+      "headline": "韓元走強帶動瑞郎/韓元下跌2.1韓元至1,543.4",
+      "brief": "聖誕前交投清淡令USD/CHF小幅回落至0.865附近，但首爾韓元上漲（-3.5韓元）占主導，ECB瑞郎/韓元跌2.1韓元至1,543.4。"
     },
     "CNY": {
-      "rate_to_krw": "199.714984",
-      "data_as_of": "2026-12-24",
-      "headline": "貿易休戰預期穩住人民幣於6.703；CNY/KRW 199.7",
-      "brief": "23日中國人行將中間價略微調弱至6.7081，但美中貿易休戰延長預期穩住人民幣於6.703附近，ECB人民幣/韓元升0.1韓元至199.7。"
+      "rate_to_krw": "199.840410",
+      "data_as_of": "2026-12-25",
+      "headline": "PBOC中間價調升至6.7040，離岸人民幣走強至6.68；199.8",
+      "brief": "24日PBOC將中間價調強至6.7040，疊加美中貿易休戰延長6個月，離岸人民幣走強至6.68附近，ECB人民幣/韓元升0.1韓元至199.8。"
     },
     "EUR": {
-      "rate_to_krw": "1429.460000",
-      "data_as_of": "2026-12-24",
-      "headline": "美PCE通膨與美元走強壓低歐元至1.0678；1,429.5",
-      "brief": "儘管油價下跌，美國核心PCE（3.4%）黏性與歐洲成長憂慮仍令EUR/USD跌至1.0678，ECB歐元/韓元跌1.8韓元至1,429.5。"
+      "rate_to_krw": "1427.520000",
+      "data_as_of": "2026-12-25",
+      "headline": "歐元反彈至1.0695，但韓元走強拖累EUR/KRW降至1,427.5",
+      "brief": "清淡交投中美元小幅回落助力EUR/USD反彈至1.0695，但韓元漲幅更大壓低ECB歐元/韓元1.9韓元至1,427.5。"
     },
     "GBP": {
-      "rate_to_krw": "1708.449863",
-      "data_as_of": "2026-12-24",
-      "headline": "美元走強與BoE謹慎基調拖累英鎊至1.276；1,708.4",
-      "brief": "英國央行延續謹慎政策基調疊加年底美元買盤，拖累GBP/USD跌至1.2762，ECB英鎊/韓元下跌3.4韓元至1,708.4。"
+      "rate_to_krw": "1705.153014",
+      "data_as_of": "2026-12-25",
+      "headline": "英鎊回升至1.2775，仍受韓元走強拖累跌至1,705.2",
+      "brief": "節前美元買盤趨緩帶動GBP/USD回升至1.2775，但首爾韓元走強（-3.5韓元）使ECB英鎊/韓元下跌3.3韓元至1,705.2。"
     },
     "HKD": {
-      "rate_to_krw": "170.814363",
-      "data_as_of": "2026-12-24",
-      "headline": "港元穩守7.837映射USD/KRW（-0.2）；HKD/KRW 170.8",
-      "brief": "港元在聯繫匯率區間（7.75-7.85）內7.8371附近平穩交投，直接反映ECB美元/韓元微跌0.2韓元（1,338.7），港元/韓元報170.8。"
+      "rate_to_krw": "170.297644",
+      "data_as_of": "2026-12-25",
+      "headline": "港元穩守7.838，映射韓元走強至170.3",
+      "brief": "港元在聯繫匯率區間（7.75-7.85）內7.838附近平穩交投，直接反映ECB美元/韓元大跌3.9韓元（1,334.8），港元/韓元報170.3。"
     },
     "JPY": {
-      "rate_to_krw": "8.275690",
-      "data_as_of": "2026-12-24",
-      "headline": "美債10年期守穩5%上方令日圓維持161.76；827.6",
-      "brief": "10年期美債殖利率穩居5.0%上方維持美日利差，令USD/JPY在東京當局口頭干預警戒下維持161.76附近，JPY/KRW跌0.5韓元至827.6。"
+      "rate_to_krw": "8.241556",
+      "data_as_of": "2026-12-25",
+      "headline": "美債10年期守5.03%令日圓偏弱報161.95；JPY/KRW 824.2",
+      "brief": "10年期美債殖利率維持5.03%令USD/JPY在東京警戒下持穩於161.95附近，疊加韓元走強，ECB日圓/韓元每百日圓跌3.4韓元至824.2。"
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-24",
-      "headline": "KOSPI重返5,223帶動首爾收於1,338.9；NDF 1,336.3",
-      "brief": "外資結束連續13個交易日賣超並帶動KOSPI漲0.97%（5,223.44），首爾收於1,338.9（-0.4），油價大跌帶動NDF回落至1,336.3。"
+      "data_as_of": "2026-12-25",
+      "headline": "年底結匯與休戰延長拉低首爾至1,335.4（-3.5）；KOSPI 5,246",
+      "brief": "美中貿易休戰延長6個月及年底出口商結匯拉低首爾收於1,335.4（-3.5）；機構買超（+1.54兆）助KOSPI漲0.44%至5,246.43。"
     },
     "USD": {
-      "rate_to_krw": "1338.696385",
-      "data_as_of": "2026-12-24",
-      "headline": "美PCE通膨推高DXY至106.35；NDF 1,336.3",
-      "brief": "核心PCE（3.4%）與第3季GDP（4.3%）支撐10年期美債穩居5.0%上方及DXY升至106.35（標普500 +0.82%）；ECB 1,338.7，NDF 1,336.3。"
+      "rate_to_krw": "1334.754558",
+      "data_as_of": "2026-12-25",
+      "headline": "平安夜縮短交易DXY微落至106.2；ECB 1,334.8",
+      "brief": "平安夜縮短交易時段10年期美債報5.03%、標普500漲0.71%（7,430.93），DXY微落至106.2，ECB美元/韓元跌3.9韓元至1,334.8。"
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261223T233323Z",
-    "source_input_digest": "714aded08da64b3aeaf03fe3c8d852b8c856de7eddc12e109f14ee227e387e2a",
-    "translated_at": "2026-12-23T23:33:23+00:00",
+    "source_batch_id": "20261224T233343Z",
+    "source_input_digest": "03f82580a7255e38db1badcb9b9754ba80711e771bfaa02162785aa962ea8c06",
+    "translated_at": "2026-12-24T23:33:43+00:00",
     "direction": "ltr"
   }
 }
