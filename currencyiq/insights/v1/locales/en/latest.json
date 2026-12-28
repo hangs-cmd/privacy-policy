@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261227T233020Z",
-  "published_at": "2026-12-27T23:30:20+00:00",
-  "checked_at": "2026-12-27T23:30:20+00:00",
-  "valid_until": "2026-12-29T11:30:20+00:00",
+  "batch_id": "20261228T233336Z",
+  "published_at": "2026-12-28T23:33:36+00:00",
+  "checked_at": "2026-12-28T23:33:36+00:00",
+  "valid_until": "2026-12-30T11:33:36+00:00",
   "locale": "en",
-  "input_digest": "d1a139f42790c98545f87903290fe04e0c068f3b8cb081445509863eefef355d",
+  "input_digest": "0045cd8233dc24e52192a0ebbc16ccfe327d7c1e7cc17972de5627369fd266a3",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "en",
-      "data_as_of": "2026-12-28",
-      "reference_rate": "1334.754558",
-      "generated_at": "2026-12-27T23:30:20+00:00",
+      "data_as_of": "2026-12-29",
+      "reference_rate": "1339.402454",
+      "generated_at": "2026-12-28T23:33:36+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1334.754558 KRW"
+          "text": "1339.402454 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-28"
+          "text": "2026-12-29"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "Global Christmas closures leave Seoul flat at 1,334.1 won",
-        "summary": "With US, European, and KOSPI markets closed on Dec 25, Seoul saw near-zero volume and closed flat around 1,334.1 won; ECB USD/KRW stayed at 1,334.8 (DXY 106.1).",
+        "headline": "NPS swap extension caps won drop at 1,335.8",
+        "summary": "Seoul USD/KRW hit 1,339 on Dec 28 as KOSPI fell 2.05%, but exporter dollar sales and a $65B NPS FX swap extension through 2027 pared gains to close at 1,335.8 won (ECB 1,339.4).",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "en",
-      "data_as_of": "2026-12-28",
-      "reference_rate": "1427.520000",
-      "generated_at": "2026-12-27T23:30:20+00:00",
+      "data_as_of": "2026-12-29",
+      "reference_rate": "1430.080000",
+      "generated_at": "2026-12-28T23:33:36+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1427.520000 KRW"
+          "text": "1430.080000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-28"
+          "text": "2026-12-29"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "Christmas market closure keeps EUR/KRW flat at 1,427.5",
-        "summary": "With European markets and the ECB closed on Dec 25 for Christmas Day, EUR/KRW held steady at 1,427.5 won (ECB 1,427.52) while EUR/USD idled near 1.070.",
+        "headline": "Fed minutes caution keeps EUR/KRW at 1,430.1",
+        "summary": "EUR/KRW reached 1,430.1 won (ECB 1,430.08) on Dec 28. EUR/USD edged down to around 1.068 (ECB 1.0677) in light holiday liquidity as traders awaited the Dec 30 Fed minutes.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "en",
-      "data_as_of": "2026-12-28",
-      "reference_rate": "8.241556",
-      "generated_at": "2026-12-27T23:30:20+00:00",
+      "data_as_of": "2026-12-29",
+      "reference_rate": "8.238737",
+      "generated_at": "2026-12-28T23:33:36+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.241556 KRW"
+          "text": "8.238737 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-28"
+          "text": "2026-12-29"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "Quiet Tokyo trade keeps yen near 161.9; JPY/KRW at 824.2",
-        "summary": "JPY/KRW held at 824.2 won per 100 yen (ECB 8.242) due to the ECB holiday. In open Tokyo trading on Dec 25, USD/JPY moved narrowly between 161.85 and 161.95.",
+        "headline": "Yen weakens past 162 amid intervention watch; 823.9",
+        "summary": "JPY/KRW printed 823.9 won per 100 yen (ECB 8.239) on Dec 28. USD/JPY climbed toward 162.2 (ECB 162.6) on US-Japan yield gaps, keeping 160+ intervention risks alive while Nikkei slipped 0.49%.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "en",
-      "data_as_of": "2026-12-28",
-      "reference_rate": "1705.153014",
-      "generated_at": "2026-12-27T23:30:20+00:00",
+      "data_as_of": "2026-12-29",
+      "reference_rate": "1711.891594",
+      "generated_at": "2026-12-28T23:33:36+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1705.153014 KRW"
+          "text": "1711.891594 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-28"
+          "text": "2026-12-29"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "London & Seoul holiday closures hold GBP/KRW at 1,705.2",
-        "summary": "With London and major Western FX hubs closed for Christmas on Dec 25, GBP/KRW stayed unchanged at 1,705.2 won (ECB 1,705.15) as GBP/USD hovered near 1.2775.",
+        "headline": "Pound capped below 1.2800; GBP/KRW at 1,711.9",
+        "summary": "GBP/KRW stood at 1,711.9 won (ECB 1,711.89) on Dec 28. GBP/USD traded defensively in a tight 1.277-1.280 range (ECB 1.2781) below key 1.2800 resistance amid quiet year-end flows.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "en",
-      "data_as_of": "2026-12-28",
-      "reference_rate": "199.840410",
-      "generated_at": "2026-12-27T23:30:20+00:00",
+      "data_as_of": "2026-12-29",
+      "reference_rate": "200.417630",
+      "generated_at": "2026-12-28T23:33:36+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "199.840410 KRW"
+          "text": "200.417630 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-28"
+          "text": "2026-12-29"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "PBOC 6.7004 fixing supports yuan on Christmas; CNY/KRW 199.8",
-        "summary": "With the ECB closed for Christmas, CNY/KRW held at 199.8 won (ECB 199.84). In open mainland trade on Dec 25, the PBOC strengthened its fixing 0.05% to 6.7004.",
+        "headline": "PBOC 6.7017 fixing guides yuan; CNY/KRW at 200.4",
+        "summary": "CNY/KRW stood at 200.4 won (ECB 200.42) on Dec 28. With the PBOC setting the USD/CNY central parity at 6.7017, the Shanghai Composite (-0.11%) finished slightly lower in thin year-end trade.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "869.802583",
-      "data_as_of": "2026-12-28",
-      "headline": "Sydney Christmas closure holds AUD at 0.651; 869.8",
-      "brief": "With Australian, US, and European markets closed on Dec 25 for Christmas, AUD/USD stayed paused near 0.651 and ECB AUD/KRW held at 869.8."
+      "rate_to_krw": "870.725767",
+      "data_as_of": "2026-12-29",
+      "headline": "Year-end profit-taking keeps AUD near 0.650; 870.7",
+      "brief": "On Dec 28, AUD/USD saw mild year-end profit-taking after its December bounce, consolidating near 0.650 (ECB 0.6501) while ECB AUD/KRW stood at 870.7 won."
     },
     "CAD": {
-      "rate_to_krw": "929.254003",
-      "data_as_of": "2026-12-28",
-      "headline": "North American Christmas holiday holds USD/CAD at 1.436; 929.3",
-      "brief": "With US and Canadian FX and commodity markets shut on Dec 25 for Christmas, USD/CAD stayed idle at 1.436 and ECB CAD/KRW remained at 929.3."
+      "rate_to_krw": "933.411657",
+      "data_as_of": "2026-12-29",
+      "headline": "Oil near $80.6 and thin liquidity leave CAD at 1.435; 933.4",
+      "brief": "With WTI crude holding near $80.64 on Dec 28, USD/CAD drifted quietly around 1.435 in light year-end trading, putting ECB CAD/KRW at 933.4 won."
     },
     "CHF": {
-      "rate_to_krw": "1543.431722",
-      "data_as_of": "2026-12-28",
-      "headline": "European Christmas closure keeps CHF/KRW flat at 1,543.4",
-      "brief": "As Swiss, Eurozone, and US markets closed on Dec 25 for Christmas, USD/CHF stayed quiet around 0.865 and ECB CHF/KRW held at 1,543.4."
+      "rate_to_krw": "1548.208293",
+      "data_as_of": "2026-12-29",
+      "headline": "Quiet European year-end trade holds CHF/KRW at 1,548.2",
+      "brief": "In subdued Dec 28 holiday liquidity, USD/CHF traded sideways near 0.865 while firmer dollar tone left ECB CHF/KRW at 1,548.2 won."
     },
     "CNY": {
-      "rate_to_krw": "199.840410",
-      "data_as_of": "2026-12-28",
-      "headline": "PBOC 6.7004 fixing supports yuan on Christmas; 199.8",
-      "brief": "In open mainland trade on Dec 25, PBOC strengthened its fixing 0.05% to 6.7004; Shanghai (-0.72%) dipped on chip worries and ECB CNY/KRW held at 199.8."
+      "rate_to_krw": "200.417630",
+      "data_as_of": "2026-12-29",
+      "headline": "PBOC 6.7017 fixing guides yuan; CNY/KRW at 200.4",
+      "brief": "On Dec 28, the PBOC set its USD/CNY fixing at 6.7017 while the Shanghai Composite (3,553.67, -0.11%) eased slightly; ECB CNY/KRW stood at 200.4 won."
     },
     "EUR": {
-      "rate_to_krw": "1427.520000",
-      "data_as_of": "2026-12-28",
-      "headline": "Christmas ECB & Europe closure keeps EUR/KRW at 1,427.5",
-      "brief": "With European markets and the ECB closed on Dec 25 for Christmas Day, EUR/USD idled near 1.070 and EUR/KRW held steady at 1,427.5 (1,427.52)."
+      "rate_to_krw": "1430.080000",
+      "data_as_of": "2026-12-29",
+      "headline": "Fed minutes wait nudges EUR to 1.068; EUR/KRW 1,430.1",
+      "brief": "On Dec 28, EUR/USD slipped modestly to ~1.068 (ECB 1.0677) in thin year-end trade ahead of the Dec 30 Fed minutes, with ECB EUR/KRW at 1,430.1 won."
     },
     "GBP": {
-      "rate_to_krw": "1705.153014",
-      "data_as_of": "2026-12-28",
-      "headline": "London Christmas closure leaves GBP/KRW flat at 1,705.2",
-      "brief": "With UK and Western markets closed on Dec 25 for Christmas, global FX trade stalled with GBP/USD near 1.2775 and ECB GBP/KRW at 1,705.2."
+      "rate_to_krw": "1711.891594",
+      "data_as_of": "2026-12-29",
+      "headline": "Cable capped under 1.2800; GBP/KRW at 1,711.9",
+      "brief": "On Dec 28, GBP/USD stayed defensive in a tight 1.277-1.280 range (ECB 1.2781) below 1.2800 resistance, placing ECB GBP/KRW at 1,711.9 won."
     },
     "HKD": {
-      "rate_to_krw": "170.297644",
-      "data_as_of": "2026-12-28",
-      "headline": "Hong Kong Christmas closure keeps peg near 7.838; 170.3",
-      "brief": "With Hong Kong equities closed on Dec 25 (Hang Seng 22,697.41), HKD held steady around 7.838 inside 7.75-7.85 and ECB HKD/KRW stayed at 170.3."
+      "rate_to_krw": "170.859867",
+      "data_as_of": "2026-12-29",
+      "headline": "Hang Seng drops 1.4% as HKD peg holds at 7.839; 170.9",
+      "brief": "Despite a 1.40% drop in the Hang Seng (22,383.55) on Dec 28, HKD stayed steady near 7.839 inside its 7.75-7.85 peg band, with ECB HKD/KRW at 170.9 won."
     },
     "JPY": {
-      "rate_to_krw": "8.241556",
-      "data_as_of": "2026-12-28",
-      "headline": "Quiet Tokyo trade keeps yen near 161.9; JPY/KRW 824.2",
-      "brief": "In open Tokyo trade on Dec 25, USD/JPY stayed in a narrow 161.85-161.95 range without fresh cues; Nikkei eased 0.6% and ECB JPY/KRW held at 824.2."
+      "rate_to_krw": "8.238737",
+      "data_as_of": "2026-12-29",
+      "headline": "Yen past 162 keeps intervention risk live; 823.9",
+      "brief": "On Dec 28, USD/JPY rose toward 162.2 (ECB 162.6) on yield gaps, keeping intervention risks above 160 in focus as Nikkei (-0.49%, 59,947.27) dipped; ECB JPY/KRW 823.9."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-28",
-      "headline": "Christmas global closures leave Seoul flat at 1,334.1 won",
-      "brief": "With KOSPI, US, and European markets shut on Dec 25, Seoul saw near-zero volume and closed flat at 1,334.1 won ahead of post-holiday reopening."
+      "data_as_of": "2026-12-29",
+      "headline": "NPS swap extension caps Seoul close at 1,335.8; KOSPI -2.05%",
+      "brief": "Seoul USD/KRW hit 1,339 on Dec 28 as KOSPI fell 2.05% (5,139.09), but exporter dollar sales and a $65B NPS swap extension through 2027 limited the close to 1,335.8 won (+1.7)."
     },
     "USD": {
-      "rate_to_krw": "1334.754558",
-      "data_as_of": "2026-12-28",
-      "headline": "US & Europe Christmas closures keep DXY at 106.1; 1,334.8",
-      "brief": "With US and European financial markets closed on Dec 25 for Christmas Day, FX trading stalled as DXY hovered near 106.1 and ECB USD/KRW stayed at 1,334.8."
+      "rate_to_krw": "1339.402454",
+      "data_as_of": "2026-12-29",
+      "headline": "Sticky inflation keeps DXY firm near 106.3; ECB 1,339.4",
+      "brief": "On Dec 28, sticky US core PCE inflation and caution ahead of Fed minutes kept DXY supported around 106.3, lifting ECB USD/KRW to 1,339.4 won."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261227T233020Z",
-    "source_input_digest": "d1a139f42790c98545f87903290fe04e0c068f3b8cb081445509863eefef355d",
-    "translated_at": "2026-12-27T23:30:20+00:00",
+    "source_batch_id": "20261228T233336Z",
+    "source_input_digest": "0045cd8233dc24e52192a0ebbc16ccfe327d7c1e7cc17972de5627369fd266a3",
+    "translated_at": "2026-12-28T23:33:36+00:00",
     "direction": "ltr"
   }
 }
