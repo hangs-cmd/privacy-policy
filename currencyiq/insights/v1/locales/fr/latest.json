@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261228T233336Z",
-  "published_at": "2026-12-28T23:33:36+00:00",
-  "checked_at": "2026-12-28T23:33:36+00:00",
-  "valid_until": "2026-12-30T11:33:36+00:00",
+  "batch_id": "20261229T233328Z",
+  "published_at": "2026-12-29T23:33:28+00:00",
+  "checked_at": "2026-12-29T23:33:28+00:00",
+  "valid_until": "2026-12-31T11:33:28+00:00",
   "locale": "fr",
-  "input_digest": "0045cd8233dc24e52192a0ebbc16ccfe327d7c1e7cc17972de5627369fd266a3",
+  "input_digest": "2b95971c294481b3cdeb3579b19fc03a91f9ff58dd66fe8e7ab9c7a0b59f4619",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "fr",
-      "data_as_of": "2026-12-29",
-      "reference_rate": "1339.402454",
-      "generated_at": "2026-12-28T23:33:36+00:00",
+      "data_as_of": "2026-12-30",
+      "reference_rate": "1331.269931",
+      "generated_at": "2026-12-29T23:33:28+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1339.402454 KRW"
+          "text": "1331.269931 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-29"
+          "text": "2026-12-30"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "L'extension du swap NPS limite Séoul à 1 335,8 wons",
-        "summary": "Le 28 déc., USD/KRW a touché 1 339 à Séoul (KOSPI -2,05%), mais les ventes d'exportateurs et la prolongation jusqu'en 2027 du swap NPS de 65 Md$ l'ont ramené à 1 335,8 wons (BCE 1 339,4).",
+        "headline": "Exportateurs et KOSPI ramènent Séoul à 1 330,3 wons",
+        "summary": "Le 29 déc., USD/KRW a perdu 5,5 wons à Séoul pour clôturer à 1 330,3 malgré les tensions géopolitiques, soutenu par les exportateurs et le KOSPI +1,93% (BCE 1 331,3).",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "fr",
-      "data_as_of": "2026-12-29",
-      "reference_rate": "1430.080000",
-      "generated_at": "2026-12-28T23:33:36+00:00",
+      "data_as_of": "2026-12-30",
+      "reference_rate": "1419.400000",
+      "generated_at": "2026-12-29T23:33:28+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1430.080000 KRW"
+          "text": "1419.400000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-29"
+          "text": "2026-12-30"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "Attente des minutes de la Fed : EUR/KRW à 1 430,1",
-        "summary": "EUR/KRW a atteint 1 430,1 wons (BCE 1 430,08) le 28 déc. EUR/USD a cédé du terrain vers 1,068 (BCE 1,0677) dans de faibles volumes de fin d'année avant les minutes de la Fed du 30 déc.",
+        "headline": "Prudence avant la Fed : EUR/KRW à 1 419,4 wons",
+        "summary": "EUR/KRW a baissé à 1 419,4 wons (BCE) le 29 déc. Avant les minutes de la Fed du 30 déc., la vigueur du dollar a ramené EUR/USD vers 1,066 (BCE 1,0662).",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "fr",
-      "data_as_of": "2026-12-29",
-      "reference_rate": "8.238737",
-      "generated_at": "2026-12-28T23:33:36+00:00",
+      "data_as_of": "2026-12-30",
+      "reference_rate": "8.177680",
+      "generated_at": "2026-12-29T23:33:28+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.238737 KRW"
+          "text": "8.177680 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-29"
+          "text": "2026-12-30"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "Le yen cède au-delà de 162 ; JPY/KRW à 823,9",
-        "summary": "JPY/KRW valait 823,9 wons pour 100 yens (BCE 8,239) le 28 déc. Porté par l'écart de taux US-Japon, USD/JPY a progressé vers 162,2 (BCE 162,6) sous risque d'intervention ; le Nikkei cède 0,49%.",
+        "headline": "Yen vers 162,8 sous alerte ; JPY/KRW à 817,8",
+        "summary": "JPY/KRW a cédé à 817,8 wons pour 100 yens (BCE 8,178) le 29 déc. USD/JPY a grimpé vers 162,8 (BCE 162,79) sous risque d'intervention ; Nikkei +1,35%.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "fr",
-      "data_as_of": "2026-12-29",
-      "reference_rate": "1711.891594",
-      "generated_at": "2026-12-28T23:33:36+00:00",
+      "data_as_of": "2026-12-30",
+      "reference_rate": "1701.612420",
+      "generated_at": "2026-12-29T23:33:28+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1711.891594 KRW"
+          "text": "1701.612420 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-29"
+          "text": "2026-12-30"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "La livre plafonne sous 1,2800 ; GBP/KRW à 1 711,9",
-        "summary": "GBP/KRW s'affichait à 1 711,9 wons (BCE 1 711,89) le 28 déc. Sous la résistance de 1,2800, GBP/USD est resté défensif entre 1,277 et 1,280 (BCE 1,2781) faute de liquidité.",
+        "headline": "Livre contenue sous 1,2800 ; GBP/KRW à 1 701,6",
+        "summary": "GBP/KRW s'est établi à 1 701,6 wons (BCE 1 701,61) le 29 déc. Sous la résistance de 1,2800, GBP/USD est resté défensif vers 1,278-1,279 (BCE 1,2782).",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "fr",
-      "data_as_of": "2026-12-29",
-      "reference_rate": "200.417630",
-      "generated_at": "2026-12-28T23:33:36+00:00",
+      "data_as_of": "2026-12-30",
+      "reference_rate": "199.513656",
+      "generated_at": "2026-12-29T23:33:28+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "200.417630 KRW"
+          "text": "199.513656 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-29"
+          "text": "2026-12-30"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "Le fixing PBOC à 6,7017 guide le yuan ; CNY/KRW 200,4",
-        "summary": "CNY/KRW s'est établi à 200,4 wons (BCE 200,42) le 28 déc. La PBOC a fixé la parité USD/CNY à 6,7017 tandis que Shanghai (-0,11%) reculait légèrement dans un marché calme.",
+        "headline": "Fixing PBOC 6,7002 et rebond à Shanghai ; CNY/KRW 199,5",
+        "summary": "CNY/KRW a reculé à 199,5 wons (BCE 199,51) le 29 déc. La PBOC a fixé USD/CNY à 6,7002 tandis que Shanghai (+0,25%) rebondissait grâce aux valeurs tech.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "870.725767",
-      "data_as_of": "2026-12-29",
-      "headline": "Prises de bénéfices : AUD près de 0,650 ; 870,7 wons",
-      "brief": "Le 28 déc., AUD/USD a consolidé près de 0,650 (BCE 0,6501) sous de légères prises de bénéfices de fin d'année, avec BCE AUD/KRW à 870,7 wons."
+      "rate_to_krw": "866.280134",
+      "data_as_of": "2026-12-30",
+      "headline": "Rebond asiatique porte l'AUD à 0,651 ; 866,3 wons",
+      "brief": "Le 29 déc., AUD/USD est monté vers 0,651-0,652 (BCE 0,6507) grâce au rebond des bourses asiatiques, tandis que le won ferme ramenait BCE AUD/KRW à 866,3."
     },
     "CAD": {
-      "rate_to_krw": "933.411657",
-      "data_as_of": "2026-12-29",
-      "headline": "Pétrole vers 80,6 $ et calme plat : CAD à 1,435 ; 933,4",
-      "brief": "Avec un WTI soutenu près de 80,64 $ le 28 déc., USD/CAD a évolué calmement vers 1,435 dans une liquidité réduite, portant BCE CAD/KRW à 933,4 wons."
+      "rate_to_krw": "925.534690",
+      "data_as_of": "2026-12-30",
+      "headline": "Baisse du WTI à 78,9 $ laisse le CAD à 1,438 ; 925,5",
+      "brief": "Avec un WTI en repli de plus de 1% à 78,93 $ le 29 déc., USD/CAD a oscillé vers 1,438 (BCE 1,4384) dans un marché calme, fixant BCE CAD/KRW à 925,5 wons."
     },
     "CHF": {
-      "rate_to_krw": "1548.208293",
-      "data_as_of": "2026-12-29",
-      "headline": "Fin d'année calme en Europe : CHF/KRW à 1 548,2 wons",
-      "brief": "Dans des volumes réduits le 28 déc., USD/CHF a évolué latéralement près de 0,865 tandis que la fermeté du dollar portait BCE CHF/KRW à 1 548,2 wons."
+      "rate_to_krw": "1535.814759",
+      "data_as_of": "2026-12-30",
+      "headline": "Dollar ferme et calme européen : CHF/KRW à 1 535,8",
+      "brief": "Dans de faibles volumes le 29 déc., USD/CHF a avancé vers 0,867 (BCE 0,8668) face au dollar fort, tandis que le won abaissait BCE CHF/KRW à 1 535,8 wons."
     },
     "CNY": {
-      "rate_to_krw": "200.417630",
-      "data_as_of": "2026-12-29",
-      "headline": "Fixing PBOC à 6,7017 et Shanghai en léger repli ; 200,4",
-      "brief": "Le 28 déc., la PBOC a fixé USD/CNY à 6,7017 et Shanghai (3 553,67, -0,11%) a cédé du terrain, avec BCE CNY/KRW à 200,4 wons."
+      "rate_to_krw": "199.513656",
+      "data_as_of": "2026-12-30",
+      "headline": "Fixing PBOC à 6,7002 et Shanghai +0,25% ; 199,5 wons",
+      "brief": "Le 29 déc., la PBOC a fixé USD/CNY à 6,7002 et Shanghai (3 562,50, +0,25%) a rebondi grâce à la tech, ramenant BCE CNY/KRW à 199,5 wons."
     },
     "EUR": {
-      "rate_to_krw": "1430.080000",
-      "data_as_of": "2026-12-29",
-      "headline": "Attente de la Fed : l'euro glisse à 1,068 ; 1 430,1 wons",
-      "brief": "Le 28 déc., EUR/USD a cédé un peu de terrain vers 1,068 (BCE 1,0677) avant les minutes de la Fed du 30 déc., plaçant BCE EUR/KRW à 1 430,1 wons."
+      "rate_to_krw": "1419.400000",
+      "data_as_of": "2026-12-30",
+      "headline": "Attente de la Fed : l'euro recule à 1,066 ; 1 419,4",
+      "brief": "Le 29 déc., EUR/USD a glissé vers 1,066 (BCE 1,0662) sous la vigueur du dollar avant les minutes de la Fed du 30 déc., plaçant BCE EUR/KRW à 1 419,4 wons."
     },
     "GBP": {
-      "rate_to_krw": "1711.891594",
-      "data_as_of": "2026-12-29",
-      "headline": "La livre contenue sous 1,2800 ; GBP/KRW à 1 711,9",
-      "brief": "Le 28 déc., GBP/USD est resté défensif entre 1,277 et 1,280 (BCE 1,2781) sous la résistance de 1,2800, fixant BCE GBP/KRW à 1 711,9 wons."
+      "rate_to_krw": "1701.612420",
+      "data_as_of": "2026-12-30",
+      "headline": "Livre contenue sous 1,2800 ; GBP/KRW à 1 701,6",
+      "brief": "Le 29 déc., GBP/USD est resté défensif vers 1,278-1,279 (BCE 1,2782) sous la résistance de 1,2800, plaçant BCE GBP/KRW à 1 701,6 wons."
     },
     "HKD": {
-      "rate_to_krw": "170.859867",
-      "data_as_of": "2026-12-29",
-      "headline": "Hang Seng -1,4% mais ancrage HKD stable à 7,839 ; 170,9",
-      "brief": "Malgré le repli de 1,40% du Hang Seng (22 383,55) le 28 déc., le HKD est resté stable vers 7,839 dans sa bande 7,75-7,85, avec BCE HKD/KRW à 170,9 wons."
+      "rate_to_krw": "169.853768",
+      "data_as_of": "2026-12-30",
+      "headline": "Hang Seng +0,5% et ancrage HKD stable à 7,838 ; 169,9",
+      "brief": "Le 29 déc., le Hang Seng a gagné 0,50% (22 496,09) et le HKD est resté stable vers 7,838 (BCE 7,8377) dans sa bande 7,75-7,85 ; BCE HKD/KRW 169,9 wons."
     },
     "JPY": {
-      "rate_to_krw": "8.238737",
-      "data_as_of": "2026-12-29",
-      "headline": "Yen au-delà de 162, risque d'intervention ; 823,9",
-      "brief": "Le 28 déc., USD/JPY a monté vers 162,2 (BCE 162,6) sur les écarts de taux, ravivant le risque d'intervention au-dessus de 160 ; Nikkei -0,49% (59 947,27), BCE JPY/KRW 823,9."
+      "rate_to_krw": "8.177680",
+      "data_as_of": "2026-12-30",
+      "headline": "Yen vers 162,8 et Nikkei +1,35% ; JPY/KRW 817,8",
+      "brief": "Le 29 déc., USD/JPY a monté vers 162,8 (BCE 162,79) sous risque d'intervention ; Nikkei +1,35% (60 755,81), BCE JPY/KRW 817,8 wons."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-29",
-      "headline": "Extension du swap NPS à Séoul : 1 335,8 wons ; KOSPI -2,05%",
-      "brief": "Le 28 déc., USD/KRW a touché 1 339 à Séoul (KOSPI -2,05% à 5 139,09), mais ventes d'exportateurs et extension du swap NPS de 65 Md$ jusqu'en 2027 l'ont ramené à 1 335,8 (+1,7)."
+      "data_as_of": "2026-12-30",
+      "headline": "Exportateurs et KOSPI +1,93% clôturent Séoul à 1 330,3",
+      "brief": "Malgré les tensions géopolitiques le 29 déc., USD/KRW a reculé de 5,5 wons à 1 330,3 à Séoul grâce aux exportateurs et au KOSPI (5 238,44, +1,93%) ; BCE 1 331,3."
     },
     "USD": {
-      "rate_to_krw": "1339.402454",
-      "data_as_of": "2026-12-29",
-      "headline": "Inflation tenace : DXY ferme près de 106,3 ; BCE 1 339,4",
-      "brief": "Le 28 déc., une inflation PCE américaine tenace et la prudence avant les minutes de la Fed ont maintenu le DXY près de 106,3, portant BCE USD/KRW à 1 339,4 wons."
+      "rate_to_krw": "1331.269931",
+      "data_as_of": "2026-12-30",
+      "headline": "Taux US >5% portent le DXY à 106,8 ; BCE 1 331,3 wons",
+      "brief": "Le 29 déc., des taux US à 10 ans au-dessus de 5,06% et l'attente de la Fed ont porté le DXY vers 106,8, tandis que le won ramenait BCE USD/KRW à 1 331,3 wons."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261228T233336Z",
-    "source_input_digest": "0045cd8233dc24e52192a0ebbc16ccfe327d7c1e7cc17972de5627369fd266a3",
-    "translated_at": "2026-12-28T23:33:36+00:00",
+    "source_batch_id": "20261229T233328Z",
+    "source_input_digest": "2b95971c294481b3cdeb3579b19fc03a91f9ff58dd66fe8e7ab9c7a0b59f4619",
+    "translated_at": "2026-12-29T23:33:28+00:00",
     "direction": "ltr"
   }
 }
