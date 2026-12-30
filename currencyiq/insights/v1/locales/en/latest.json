@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261229T233328Z",
-  "published_at": "2026-12-29T23:33:28+00:00",
-  "checked_at": "2026-12-29T23:33:28+00:00",
-  "valid_until": "2026-12-31T11:33:28+00:00",
+  "batch_id": "20261230T233317Z",
+  "published_at": "2026-12-30T23:33:17+00:00",
+  "checked_at": "2026-12-30T23:33:17+00:00",
+  "valid_until": "2027-01-01T11:33:17+00:00",
   "locale": "en",
-  "input_digest": "2b95971c294481b3cdeb3579b19fc03a91f9ff58dd66fe8e7ab9c7a0b59f4619",
+  "input_digest": "eaa85330201a1433604e56abc71d1b9e697fcf2520cd65eae91ed536320e3234",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "en",
-      "data_as_of": "2026-12-30",
-      "reference_rate": "1331.269931",
-      "generated_at": "2026-12-29T23:33:28+00:00",
+      "data_as_of": "2026-12-31",
+      "reference_rate": "1333.396244",
+      "generated_at": "2026-12-30T23:33:17+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1331.269931 KRW"
+          "text": "1333.396244 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-30"
+          "text": "2026-12-31"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "Exporter sales & KOSPI rally cut Seoul to 1,330.3",
-        "summary": "Seoul USD/KRW fell 5.5 won to close at 1,330.3 on Dec 29 despite geopolitical noise, aided by month-end exporter sales and KOSPI +1.93% (ECB 1,331.3).",
+        "headline": "Chip drag & KOSPI dip lift Seoul year-end to 1,333.0",
+        "summary": "In Seoul's final 2026 session on Dec 30, USD/KRW rose 2.7 won to close at 1,333.0 amid US chip weakness and KOSPI -1.16% (ECB 1,333.4).",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "en",
-      "data_as_of": "2026-12-30",
-      "reference_rate": "1419.400000",
-      "generated_at": "2026-12-29T23:33:28+00:00",
+      "data_as_of": "2026-12-31",
+      "reference_rate": "1413.000000",
+      "generated_at": "2026-12-30T23:33:17+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1419.400000 KRW"
+          "text": "1413.000000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-30"
+          "text": "2026-12-31"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "Fed minutes caution pulls EUR/KRW to 1,419.4",
-        "summary": "EUR/KRW dropped to 1,419.4 won (ECB) on Dec 29. Ahead of the Dec 30 Fed minutes, broad dollar strength pushed EUR/USD down toward 1.066 (ECB 1.0662).",
+        "headline": "Hawkish Fed minutes pull EUR/KRW down to 1,413.0",
+        "summary": "EUR/KRW fell to 1,413.0 won (ECB) on Dec 30. Hawkish FOMC minutes signaling likely 2027 rate hikes lifted the dollar and pushed EUR/USD down to 1.060 (ECB 1.0597).",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "en",
-      "data_as_of": "2026-12-30",
-      "reference_rate": "8.177680",
-      "generated_at": "2026-12-29T23:33:28+00:00",
+      "data_as_of": "2026-12-31",
+      "reference_rate": "8.204146",
+      "generated_at": "2026-12-30T23:33:17+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.177680 KRW"
+          "text": "8.204146 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-30"
+          "text": "2026-12-31"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "Yen weakens toward 162.8; JPY/KRW at 817.8",
-        "summary": "JPY/KRW fell to 817.8 won per 100 yen (ECB 8.178) on Dec 29. USD/JPY climbed toward 162.8 (ECB 162.79) on rate gaps, keeping intervention risks live as Nikkei rose 1.35%.",
+        "headline": "Intervention caution lifts yen to 162.5; JPY/KRW 820.4",
+        "summary": "JPY/KRW climbed to 820.4 won per 100 yen (ECB 8.204) on Dec 30. Tokyo intervention caution spurred yen buying, easing USD/JPY to 162.5 (ECB 162.53) as Nikkei rose 0.50%.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "en",
-      "data_as_of": "2026-12-30",
-      "reference_rate": "1701.612420",
-      "generated_at": "2026-12-29T23:33:28+00:00",
+      "data_as_of": "2026-12-31",
+      "reference_rate": "1693.270060",
+      "generated_at": "2026-12-30T23:33:17+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1701.612420 KRW"
+          "text": "1693.270060 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-30"
+          "text": "2026-12-31"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "Pound capped under 1.2800; GBP/KRW at 1,701.6",
-        "summary": "GBP/KRW stood at 1,701.6 won (ECB 1,701.61) on Dec 29. GBP/USD stayed defensive near 1.278-1.279 (ECB 1.2782) below 1.2800 resistance in quiet year-end trade.",
+        "headline": "Firm US yields & dollar weigh; GBP/KRW at 1,693.3",
+        "summary": "GBP/KRW dropped to 1,693.3 won (ECB 1,693.27) on Dec 30. Elevated US yields and dollar strength in thin year-end trade pulled GBP/USD down near 1.270 (ECB 1.2699).",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "en",
-      "data_as_of": "2026-12-30",
-      "reference_rate": "199.513656",
-      "generated_at": "2026-12-29T23:33:28+00:00",
+      "data_as_of": "2026-12-31",
+      "reference_rate": "200.147313",
+      "generated_at": "2026-12-30T23:33:17+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "199.513656 KRW"
+          "text": "200.147313 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-30"
+          "text": "2026-12-31"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "PBOC 6.7002 fix & Shanghai rebound; CNY/KRW 199.5",
-        "summary": "CNY/KRW eased to 199.5 won (ECB 199.51) on Dec 29. The PBOC firmed its USD/CNY fixing to 6.7002 while the Shanghai Composite (+0.25%) rebounded on tech gains.",
+        "headline": "PBOC sub-6.7 fix & Shanghai +0.59%; CNY/KRW at 200.1",
+        "summary": "CNY/KRW rose to 200.1 won (ECB 200.15) on Dec 30. The PBOC set USD/CNY below 6.7 at 6.6998 for the first time since 2022 as Shanghai gained 0.59%.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "866.280134",
-      "data_as_of": "2026-12-30",
-      "headline": "Asian equity bounce lifts AUD to 0.651; 866.3 won",
-      "brief": "On Dec 29, AUD/USD edged up to 0.651-0.652 (ECB 0.6507) on firmer Asian equities in thin trade, while won strength lowered ECB AUD/KRW to 866.3 won."
+      "rate_to_krw": "863.164325",
+      "data_as_of": "2026-12-31",
+      "headline": "Firm dollar weighs on AUD near 0.647; 863.2 won",
+      "brief": "On Dec 30, AUD/USD slipped toward 0.647 (ECB 0.6473) under broad dollar strength in quiet year-end trade, pulling ECB AUD/KRW down to 863.2 won."
     },
     "CAD": {
-      "rate_to_krw": "925.534690",
-      "data_as_of": "2026-12-30",
-      "headline": "WTI drop to $78.9 keeps CAD near 1.438; 925.5 won",
-      "brief": "With WTI crude falling over 1% to $78.93 on Dec 29, USD/CAD drifted near 1.438 (ECB 1.4384) in quiet year-end flows, placing ECB CAD/KRW at 925.5 won."
+      "rate_to_krw": "923.348363",
+      "data_as_of": "2026-12-31",
+      "headline": "Oil slide lifts USD/CAD to 1.444; 923.3 won",
+      "brief": "With WTI crude falling to $77-78/bbl on surging US inventories on Dec 30, USD/CAD climbed to 1.444 (ECB 1.4441), leaving ECB CAD/KRW at 923.3 won."
     },
     "CHF": {
-      "rate_to_krw": "1535.814759",
-      "data_as_of": "2026-12-30",
-      "headline": "Firm dollar & quiet Europe put CHF/KRW at 1,535.8",
-      "brief": "In light Dec 29 volume, USD/CHF firmed toward 0.867 (ECB 0.8668) on broad dollar gains, while stronger won pushed ECB CHF/KRW down to 1,535.8 won."
+      "rate_to_krw": "1534.201954",
+      "data_as_of": "2026-12-31",
+      "headline": "Strong dollar keeps CHF/KRW at 1,534.2 won",
+      "brief": "In thin year-end trade on Dec 30, USD/CHF rose near 0.869 (ECB 0.8691) while EUR/CHF held near 0.9210, setting ECB CHF/KRW at 1,534.2 won."
     },
     "CNY": {
-      "rate_to_krw": "199.513656",
-      "data_as_of": "2026-12-30",
-      "headline": "PBOC 6.7002 fix & Shanghai +0.25%; CNY/KRW 199.5",
-      "brief": "On Dec 29, the PBOC set USD/CNY fixing at 6.7002 as the Shanghai Composite (3,562.50, +0.25%) rebounded on tech shares; ECB CNY/KRW eased to 199.5 won."
+      "rate_to_krw": "200.147313",
+      "data_as_of": "2026-12-31",
+      "headline": "PBOC sub-6.7 fix & Shanghai +0.59%; 200.1 won",
+      "brief": "On Dec 30, the PBOC set USD/CNY below 6.7 at 6.6998 for the first time since 2022 while Shanghai rose 0.59% (3,583.57), lifting ECB CNY/KRW to 200.1."
     },
     "EUR": {
-      "rate_to_krw": "1419.400000",
-      "data_as_of": "2026-12-30",
-      "headline": "Fed minutes wait drags EUR to 1.066; 1,419.4 won",
-      "brief": "On Dec 29, EUR/USD slid toward 1.066 (ECB 1.0662) under broad dollar strength and growth concerns ahead of Dec 30 Fed minutes, putting ECB EUR/KRW at 1,419.4."
+      "rate_to_krw": "1413.000000",
+      "data_as_of": "2026-12-31",
+      "headline": "Hawkish Fed minutes pull EUR to 1.060; 1,413.0 won",
+      "brief": "On Dec 30, EUR/USD dropped toward 1.060 (ECB 1.0597) on dollar strength after hawkish 2027 Fed minutes, bringing ECB EUR/KRW down to 1,413.0 won."
     },
     "GBP": {
-      "rate_to_krw": "1701.612420",
-      "data_as_of": "2026-12-30",
-      "headline": "Cable capped under 1.2800; GBP/KRW at 1,701.6",
-      "brief": "On Dec 29, GBP/USD stayed defensive around 1.278-1.279 (ECB 1.2782) below 1.2800 resistance in thin year-end trade, bringing ECB GBP/KRW to 1,701.6 won."
+      "rate_to_krw": "1693.270060",
+      "data_as_of": "2026-12-31",
+      "headline": "US yields & dollar weigh on GBP at 1.270; 1,693.3 won",
+      "brief": "On Dec 30, GBP/USD fell near 1.270 (ECB 1.2699) amid elevated US yields and thin year-end liquidity, lowering ECB GBP/KRW to 1,693.3 won."
     },
     "HKD": {
-      "rate_to_krw": "169.853768",
-      "data_as_of": "2026-12-30",
-      "headline": "Hang Seng up 0.5% as HKD peg holds 7.838; 169.9 won",
-      "brief": "On Dec 29, the Hang Seng rose 0.50% (22,496.09) while HKD held steady near 7.838 (ECB 7.8377) inside its 7.75-7.85 band, with ECB HKD/KRW at 169.9 won."
+      "rate_to_krw": "170.042240",
+      "data_as_of": "2026-12-31",
+      "headline": "Hang Seng +1.01% & HKD peg steady at 7.842; 170.0",
+      "brief": "On Dec 30, Hang Seng gained 1.01% (22,723.81) while HKD held steady near 7.842 (ECB 7.8416) within its 7.75-7.85 band; ECB HKD/KRW was 170.0."
     },
     "JPY": {
-      "rate_to_krw": "8.177680",
-      "data_as_of": "2026-12-30",
-      "headline": "Yen near 162.8 & Nikkei +1.35%; JPY/KRW 817.8",
-      "brief": "On Dec 29, USD/JPY climbed toward 162.8 (ECB 162.79) on rate gaps, keeping intervention watch alive; Nikkei jumped 1.35% (60,755.81) and ECB JPY/KRW hit 817.8."
+      "rate_to_krw": "8.204146",
+      "data_as_of": "2026-12-31",
+      "headline": "Intervention caution lifts yen to 162.5 & Nikkei +0.5%; 820.4",
+      "brief": "On Dec 30, Tokyo intervention caution sparked yen buying, pulling USD/JPY down to 162.5 (ECB 162.53) as Nikkei rose 0.50% (61,060.46); ECB JPY/KRW 820.4."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-30",
-      "headline": "Exporter sales & KOSPI +1.93% close Seoul at 1,330.3",
-      "brief": "Despite geopolitical noise on Dec 29, Seoul USD/KRW fell 5.5 won to 1,330.3 on month-end exporter sales and KOSPI +1.93% (5,238.44); ECB rate 1,331.3."
+      "data_as_of": "2026-12-31",
+      "headline": "Chip drag & KOSPI -1.16% close Seoul year-end at 1,333.0",
+      "brief": "In Seoul's final 2026 session on Dec 30, USD/KRW rose 2.7 won to close at 1,333.0 on US chip weakness and KOSPI (5,177.80, -1.16%); ECB 1,333.4."
     },
     "USD": {
-      "rate_to_krw": "1331.269931",
-      "data_as_of": "2026-12-30",
-      "headline": "5%+ yields lift DXY to 106.8; ECB rate 1,331.3 won",
-      "brief": "On Dec 29, 10-year US yields above 5.06% and Fed minutes caution lifted DXY toward 106.8, while won gains lowered ECB USD/KRW to 1,331.3 won."
+      "rate_to_krw": "1333.396244",
+      "data_as_of": "2026-12-31",
+      "headline": "Hawkish Fed minutes lift DXY to 106.9; ECB 1,333.4",
+      "brief": "Dec 30 FOMC minutes signaled likely 2027 rate hikes, keeping 10-year US yields near 5.06% and DXY at 106.9, lifting ECB USD/KRW to 1,333.4 won."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261229T233328Z",
-    "source_input_digest": "2b95971c294481b3cdeb3579b19fc03a91f9ff58dd66fe8e7ab9c7a0b59f4619",
-    "translated_at": "2026-12-29T23:33:28+00:00",
+    "source_batch_id": "20261230T233317Z",
+    "source_input_digest": "eaa85330201a1433604e56abc71d1b9e697fcf2520cd65eae91ed536320e3234",
+    "translated_at": "2026-12-30T23:33:17+00:00",
     "direction": "ltr"
   }
 }

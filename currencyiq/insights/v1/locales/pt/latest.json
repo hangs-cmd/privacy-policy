@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261229T233328Z",
-  "published_at": "2026-12-29T23:33:28+00:00",
-  "checked_at": "2026-12-29T23:33:28+00:00",
-  "valid_until": "2026-12-31T11:33:28+00:00",
+  "batch_id": "20261230T233317Z",
+  "published_at": "2026-12-30T23:33:17+00:00",
+  "checked_at": "2026-12-30T23:33:17+00:00",
+  "valid_until": "2027-01-01T11:33:17+00:00",
   "locale": "pt",
-  "input_digest": "2b95971c294481b3cdeb3579b19fc03a91f9ff58dd66fe8e7ab9c7a0b59f4619",
+  "input_digest": "eaa85330201a1433604e56abc71d1b9e697fcf2520cd65eae91ed536320e3234",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "pt",
-      "data_as_of": "2026-12-30",
-      "reference_rate": "1331.269931",
-      "generated_at": "2026-12-29T23:33:28+00:00",
+      "data_as_of": "2026-12-31",
+      "reference_rate": "1333.396244",
+      "generated_at": "2026-12-30T23:33:17+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1331.269931 KRW"
+          "text": "1333.396244 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-30"
+          "text": "2026-12-31"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "Vendas exportadoras e KOSPI levam Seul a 1.330,3 wons",
-        "summary": "Em 29 dez., USD/KRW caiu 5,5 wons em Seul, fechando em 1.330,3 apesar das tensões geopolíticas, com vendas de exportadores e KOSPI +1,93% (BCE 1.331,3).",
+        "headline": "Queda em chips e KOSPI fecham ano em Seul a 1.333,0",
+        "summary": "Em 30 dez., último pregão de 2026 em Seul, USD/KRW subiu 2,7 wons para 1.333,0 pressionado por ações de chips dos EUA e KOSPI -1,16% (BCE 1.333,4).",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "pt",
-      "data_as_of": "2026-12-30",
-      "reference_rate": "1419.400000",
-      "generated_at": "2026-12-29T23:33:28+00:00",
+      "data_as_of": "2026-12-31",
+      "reference_rate": "1413.000000",
+      "generated_at": "2026-12-30T23:33:17+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1419.400000 KRW"
+          "text": "1413.000000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-30"
+          "text": "2026-12-31"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "Cautela com ata do Fed leva EUR/KRW a 1.419,4",
-        "summary": "Em 29 dez., EUR/KRW recuou para 1.419,4 wons (BCE). Antes da ata do Fed de 30 dez., a força do dólar empurrou EUR/USD para perto de 1,066 (BCE 1,0662).",
+        "headline": "Ata dura do Fed puxa EUR/KRW para 1.413,0 wons",
+        "summary": "Em 30 dez., EUR/KRW caiu para 1.413,0 wons (BCE). A ata do FOMC indicando novas altas em 2027 fortaleceu o dólar e levou EUR/USD a 1,060 (BCE 1,0597).",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "pt",
-      "data_as_of": "2026-12-30",
-      "reference_rate": "8.177680",
-      "generated_at": "2026-12-29T23:33:28+00:00",
+      "data_as_of": "2026-12-31",
+      "reference_rate": "8.204146",
+      "generated_at": "2026-12-30T23:33:17+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.177680 KRW"
+          "text": "8.204146 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-30"
+          "text": "2026-12-31"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "Iene cede rumo a 162,8 sob alerta; JPY/KRW 817,8",
-        "summary": "Em 29 dez., JPY/KRW caiu a 817,8 wons por 100 ienes (BCE 8,178). USD/JPY subiu rumo a 162,8 (BCE 162,79) mantendo risco de intervenção; Nikkei +1,35%.",
+        "headline": "Alerta de intervenção leva iene a 162,5; JPY/KRW 820,4",
+        "summary": "Em 30 dez., JPY/KRW subiu para 820,4 wons por 100 ienes (BCE 8,204). Compras de iene por temor de intervenção levaram USD/JPY a ~162,5 (BCE 162,53); Nikkei +0,50%.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "pt",
-      "data_as_of": "2026-12-30",
-      "reference_rate": "1701.612420",
-      "generated_at": "2026-12-29T23:33:28+00:00",
+      "data_as_of": "2026-12-31",
+      "reference_rate": "1693.270060",
+      "generated_at": "2026-12-30T23:33:17+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1701.612420 KRW"
+          "text": "1693.270060 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-30"
+          "text": "2026-12-31"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "Libra contida abaixo de 1,2800; GBP/KRW em 1.701,6",
-        "summary": "Em 29 dez., GBP/KRW marcou 1.701,6 wons (BCE 1.701,61). GBP/USD seguiu defensivo perto de 1,278-1,279 (BCE 1,2782) abaixo da resistência de 1,2800.",
+        "headline": "Juros dos EUA e dólar firme levam GBP/KRW a 1.693,3",
+        "summary": "Em 30 dez., GBP/KRW recuou para 1.693,3 wons (BCE 1.693,27). Com baixa liquidez de fim de ano, os yields americanos elevados empurraram GBP/USD a ~1,270 (BCE 1,2699).",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "pt",
-      "data_as_of": "2026-12-30",
-      "reference_rate": "199.513656",
-      "generated_at": "2026-12-29T23:33:28+00:00",
+      "data_as_of": "2026-12-31",
+      "reference_rate": "200.147313",
+      "generated_at": "2026-12-30T23:33:17+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "199.513656 KRW"
+          "text": "200.147313 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-30"
+          "text": "2026-12-31"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "Fixing do PBOC 6,7002 e alta em Xangai; CNY/KRW 199,5",
-        "summary": "Em 29 dez., CNY/KRW caiu para 199,5 wons (BCE 199,51). O PBOC fixou USD/CNY em 6,7002 enquanto Xangai (+0,25%) se recuperou puxada por tecnologia.",
+        "headline": "Fixação PBOC abaixo de 6,7 e Xangai +0,59%; 200,1",
+        "summary": "Em 30 dez., CNY/KRW subiu para 200,1 wons (BCE 200,15). O PBOC fixou USD/CNY abaixo de 6,7 pela primeira vez desde 2022 em 6,6998 e Xangai avançou 0,59%.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "866.280134",
-      "data_as_of": "2026-12-30",
-      "headline": "Repique asiático sustenta AUD em 0,651; 866,3 wons",
-      "brief": "Em 29 dez., AUD/USD subiu para 0,651-0,652 (BCE 0,6507) apoiado pelas bolsas asiáticas, enquanto a força do won levou BCE AUD/KRW a 866,3 wons."
+      "rate_to_krw": "863.164325",
+      "data_as_of": "2026-12-31",
+      "headline": "Dólar forte pressiona AUD a 0,647; 863,2 wons",
+      "brief": "Em 30 dez., AUD/USD recuou para perto de 0,647 (BCE 0,6473) com o dólar firme em baixa liquidez, levando BCE AUD/KRW para 863,2 wons."
     },
     "CAD": {
-      "rate_to_krw": "925.534690",
-      "data_as_of": "2026-12-30",
-      "headline": "WTI cai a US$ 78,9 e deixa CAD em 1,438; 925,5 wons",
-      "brief": "Com o WTI recuando mais de 1% a US$ 78,93 em 29 dez., USD/CAD seguiu calmo perto de 1,438 (BCE 1,4384), deixando BCE CAD/KRW em 925,5 wons."
+      "rate_to_krw": "923.348363",
+      "data_as_of": "2026-12-31",
+      "headline": "Queda do petróleo eleva USD/CAD a 1,444; 923,3 wons",
+      "brief": "Com o WTI caindo para US$ 77-78 após alta dos estoques nos EUA em 30 dez., USD/CAD subiu a 1,444 (BCE 1,4441), deixando BCE CAD/KRW em 923,3 wons."
     },
     "CHF": {
-      "rate_to_krw": "1535.814759",
-      "data_as_of": "2026-12-30",
-      "headline": "Dólar firme e Europa calma põem CHF/KRW em 1.535,8",
-      "brief": "Com baixo volume em 29 dez., USD/CHF avançou para perto de 0,867 (BCE 0,8668), enquanto a alta do won levou BCE CHF/KRW a 1.535,8 wons."
+      "rate_to_krw": "1534.201954",
+      "data_as_of": "2026-12-31",
+      "headline": "Dólar firme mantém CHF/KRW em 1.534,2 wons",
+      "brief": "Com liquidez reduzida em 30 dez., USD/CHF avançou perto de 0,869 (BCE 0,8691) com EUR/CHF em 0,9210; BCE CHF/KRW ficou em 1.534,2 wons."
     },
     "CNY": {
-      "rate_to_krw": "199.513656",
-      "data_as_of": "2026-12-30",
-      "headline": "Fixing do PBOC 6,7002 e Xangai +0,25%; CNY/KRW 199,5",
-      "brief": "Em 29 dez., o PBOC fixou USD/CNY em 6,7002 enquanto Xangai (3.562,50, +0,25%) subiu com tecnologia; BCE CNY/KRW caiu a 199,5 wons."
+      "rate_to_krw": "200.147313",
+      "data_as_of": "2026-12-31",
+      "headline": "Fixação PBOC abaixo de 6,7 e Xangai +0,59%; 200,1",
+      "brief": "Em 30 dez., o PBOC fixou USD/CNY abaixo de 6,7 (6,6998) pela 1ª vez desde 2022 enquanto Xangai subiu 0,59% (3.583,57); BCE CNY/KRW 200,1."
     },
     "EUR": {
-      "rate_to_krw": "1419.400000",
-      "data_as_of": "2026-12-30",
-      "headline": "Espera por ata do Fed leva EUR a 1,066; 1.419,4 wons",
-      "brief": "Em 29 dez., EUR/USD recuou para perto de 1,066 (BCE 1,0662) com dólar forte antes da ata do Fed de 30 dez., levando BCE EUR/KRW a 1.419,4 wons."
+      "rate_to_krw": "1413.000000",
+      "data_as_of": "2026-12-31",
+      "headline": "Ata do Fed leva euro a 1,060; 1.413,0 wons",
+      "brief": "Em 30 dez., EUR/USD recuou para 1,060 (BCE 1,0597) pressionado pelo dólar após ata dura do Fed para 2027, levando BCE EUR/KRW para 1.413,0 wons."
     },
     "GBP": {
-      "rate_to_krw": "1701.612420",
-      "data_as_of": "2026-12-30",
-      "headline": "Libra contida abaixo de 1,2800; GBP/KRW em 1.701,6",
-      "brief": "Em 29 dez., GBP/USD seguiu defensivo em 1,278-1,279 (BCE 1,2782) sob a resistência de 1,2800, deixando BCE GBP/KRW em 1.701,6 wons."
+      "rate_to_krw": "1693.270060",
+      "data_as_of": "2026-12-31",
+      "headline": "Yields dos EUA e dólar levam libra a 1,270; 1.693,3",
+      "brief": "Em 30 dez., GBP/USD caiu perto de 1,270 (BCE 1,2699) com juros altos nos EUA e baixa liquidez de fim de ano; BCE GBP/KRW recuou para 1.693,3 wons."
     },
     "HKD": {
-      "rate_to_krw": "169.853768",
-      "data_as_of": "2026-12-30",
-      "headline": "Hang Seng sobe 0,5% com banda HKD firme em 7,838; 169,9",
-      "brief": "Em 29 dez., o Hang Seng subiu 0,50% (22.496,09) e o HKD seguiu estável perto de 7,838 (BCE 7,8377) na banda 7,75-7,85; BCE HKD/KRW 169,9."
+      "rate_to_krw": "170.042240",
+      "data_as_of": "2026-12-31",
+      "headline": "Hang Seng +1,01% e banda HKD estável em 7,842; 170,0",
+      "brief": "Em 30 dez., o Hang Seng subiu 1,01% (22.723,81) e o HKD ficou estável perto de 7,842 (BCE 7,8416) na banda 7,75-7,85; BCE HKD/KRW 170,0."
     },
     "JPY": {
-      "rate_to_krw": "8.177680",
-      "data_as_of": "2026-12-30",
-      "headline": "Iene perto de 162,8 e Nikkei +1,35%; JPY/KRW 817,8",
-      "brief": "Em 29 dez., USD/JPY subiu a 162,8 (BCE 162,79) mantendo o risco de intervenção; Nikkei +1,35% (60.755,81), BCE JPY/KRW 817,8 wons."
+      "rate_to_krw": "8.204146",
+      "data_as_of": "2026-12-31",
+      "headline": "Alerta de intervenção leva iene a 162,5 e Nikkei +0,5%; 820,4",
+      "brief": "Em 30 dez., compras de iene por temor de intervenção baixaram USD/JPY a ~162,5 (BCE 162,53); Nikkei +0,50% (61.060,46), BCE JPY/KRW 820,4."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-30",
-      "headline": "Vendas exportadoras e KOSPI +1,93% fecham Seul em 1.330,3",
-      "brief": "Apesar do ruído geopolítico em 29 dez., USD/KRW caiu 5,5 wons para 1.330,3 com vendas exportadoras e KOSPI (5.238,44, +1,93%); BCE 1.331,3."
+      "data_as_of": "2026-12-31",
+      "headline": "Queda em chips e KOSPI -1,16% fecham ano em 1.333,0",
+      "brief": "No último pregão de 2026 em Seul em 30 dez., USD/KRW subiu 2,7 wons a 1.333,0 com baixa de chips dos EUA e KOSPI (5.177,80, -1,16%); BCE 1.333,4."
     },
     "USD": {
-      "rate_to_krw": "1331.269931",
-      "data_as_of": "2026-12-30",
-      "headline": "Juros >5% elevam DXY a 106,8; BCE em 1.331,3 wons",
-      "brief": "Em 29 dez., Treasuries de 10 anos acima de 5,06% e cautela antes da ata do Fed levaram o DXY a 106,8; alta do won baixou BCE USD/KRW a 1.331,3."
+      "rate_to_krw": "1333.396244",
+      "data_as_of": "2026-12-31",
+      "headline": "Ata do Fed impulsiona DXY a 106,9; BCE 1.333,4 wons",
+      "brief": "A ata do FOMC de 30 dez. sinalizou mais altas em 2027, mantendo o juro de 10 anos em 5,06% e o DXY em 106,9; BCE USD/KRW subiu para 1.333,4 wons."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261229T233328Z",
-    "source_input_digest": "2b95971c294481b3cdeb3579b19fc03a91f9ff58dd66fe8e7ab9c7a0b59f4619",
-    "translated_at": "2026-12-29T23:33:28+00:00",
+    "source_batch_id": "20261230T233317Z",
+    "source_input_digest": "eaa85330201a1433604e56abc71d1b9e697fcf2520cd65eae91ed536320e3234",
+    "translated_at": "2026-12-30T23:33:17+00:00",
     "direction": "ltr"
   }
 }
