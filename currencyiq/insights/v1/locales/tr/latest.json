@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261230T233317Z",
-  "published_at": "2026-12-30T23:33:17+00:00",
-  "checked_at": "2026-12-30T23:33:17+00:00",
-  "valid_until": "2027-01-01T11:33:17+00:00",
+  "batch_id": "20261231T233308Z",
+  "published_at": "2026-12-31T23:33:08+00:00",
+  "checked_at": "2026-12-31T23:33:08+00:00",
+  "valid_until": "2027-01-02T11:33:08+00:00",
   "locale": "tr",
-  "input_digest": "eaa85330201a1433604e56abc71d1b9e697fcf2520cd65eae91ed536320e3234",
+  "input_digest": "822740870c2d2811f923b54141b83906e17cad36452e5e3904b2e81cac4a1bda",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "tr",
-      "data_as_of": "2026-12-31",
-      "reference_rate": "1333.396244",
-      "generated_at": "2026-12-30T23:33:17+00:00",
+      "data_as_of": "2027-01-01",
+      "reference_rate": "1328.351441",
+      "generated_at": "2026-12-31T23:33:08+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1333.396244 KRW"
+          "text": "1328.351441 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-31"
+          "text": "2027-01-01"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "Çip zayıflığı ve KOSPI düşüşü Seul'ü 1.333,0'da kapattı",
-        "summary": "30 Ara'da Seul'de yılın son işlem gününde USD/KRW, ABD çip hisselerindeki düşüş ve KOSPI -%1,16 ile 2,7 won artarak 1.333,0'da kapandı (ECB 1.333,4).",
+        "headline": "İhracatçı satışları Seul'de yılı 7,1 won düşüşle 1.325,9'da kapattı",
+        "summary": "31 Ara'da Seul'de yılın son döviz seansında ihracatçı dolar satışlarıyla USD/KRW 7,1 won düşerek 1.325,9'da kapandı (ECB 1.328,4).",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "tr",
-      "data_as_of": "2026-12-31",
-      "reference_rate": "1413.000000",
-      "generated_at": "2026-12-30T23:33:17+00:00",
+      "data_as_of": "2027-01-01",
+      "reference_rate": "1406.060000",
+      "generated_at": "2026-12-31T23:33:08+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1413.000000 KRW"
+          "text": "1406.060000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-31"
+          "text": "2027-01-01"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "Şahin Fed tutanakları EUR/KRW'yi 1.413,0'e çekti",
-        "summary": "30 Ara'da EUR/KRW 1.413,0 won'a (ECB) geriledi. 2027'de ek faiz artışı sinyali veren FOMC tutanakları doları güçlendirip EUR/USD'yi 1,060'a (ECB 1,0597) çekti.",
+        "headline": "Sıçrayan ABD getirileri EUR/KRW'yi 1.406,1'e çekti",
+        "summary": "31 Ara'da EUR/KRW 1.406,1 won'a (ECB 1.406,06) düştü. 10 yıllık ABD tahvil faizinin %5,21'e fırlaması ve güçlü dolar EUR/USD'yi 1,0585'e itti.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "tr",
-      "data_as_of": "2026-12-31",
-      "reference_rate": "8.204146",
-      "generated_at": "2026-12-30T23:33:17+00:00",
+      "data_as_of": "2027-01-01",
+      "reference_rate": "8.169543",
+      "generated_at": "2026-12-31T23:33:08+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.204146 KRW"
+          "text": "8.169543 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-31"
+          "text": "2027-01-01"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "Müdahale uyarısıyla yen 162,5'e toparlandı; 820,4",
-        "summary": "30 Ara'da JPY/KRW 100 yen başına 820,4 won'a (ECB 8,204) yükseldi. Tokyo'da müdahale endişesiyle gelen yen alımları USD/JPY'yi 162,5'e (ECB 162,53) çekti; Nikkei +%0,50.",
+        "headline": "Tokyo tatilinde ABD faizleri USD/JPY'yi 162,6'ya taşıdı; 817,0",
+        "summary": "31 Ara'da JPY/KRW 100 yen başına 817,0 won'a (ECB 8,170) geriledi. Tokyo kapalıyken yükselen ABD getirileri USD/JPY'yi 162,6'ya (ECB 162,60) taşıdı.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "tr",
-      "data_as_of": "2026-12-31",
-      "reference_rate": "1693.270060",
-      "generated_at": "2026-12-30T23:33:17+00:00",
+      "data_as_of": "2027-01-01",
+      "reference_rate": "1687.947179",
+      "generated_at": "2026-12-31T23:33:08+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1693.270060 KRW"
+          "text": "1687.947179 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-31"
+          "text": "2027-01-01"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "ABD tahvil faizi ve güçlü dolarla GBP/KRW 1.693,3",
-        "summary": "30 Ara'da GBP/KRW 1.693,3 won'a (ECB 1.693,27) indi. Yıl sonu düşük likiditesinde yüksek ABD getirileri GBP/USD'yi 1,270 yakınına (ECB 1,2699) baskıladı.",
+        "headline": "1,271'de tutunan sterlin ve güçlü wonla GBP/KRW 1.687,9",
+        "summary": "31 Ara'da GBP/KRW 1.687,9 won'a (ECB 1.687,95) indi. GBP/USD 1,271 yakınında (ECB 1,2707) tutunsa da won'daki yükseliş çaprazı aşağı çekti.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "tr",
-      "data_as_of": "2026-12-31",
-      "reference_rate": "200.147313",
-      "generated_at": "2026-12-30T23:33:17+00:00",
+      "data_as_of": "2027-01-01",
+      "reference_rate": "199.257422",
+      "generated_at": "2026-12-31T23:33:08+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "200.147313 KRW"
+          "text": "199.257422 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-31"
+          "text": "2027-01-01"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "PBOC 6,7 altı sabitleme ve Şanghay +%0,59; CNY/KRW 200,1",
-        "summary": "30 Ara'da CNY/KRW 200,1 won'a (ECB 200,15) yükseldi. PBOC 2022'den beri ilk kez USD/CNY'yi 6,7 altında 6,6998 belirlerken Şanghay %0,59 arttı.",
+        "headline": "PBOC 6,6988 sabitleme ve Şanghay +%0,76; CNY/KRW 199,3",
+        "summary": "31 Ara'da CNY/KRW 199,3 won'a (ECB 199,26) geriledi. PBOC USD/CNY'yi Temmuz 2022'den beri en güçlü seviye olan 6,6988 belirlerken Şanghay %0,76 yükseldi.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "863.164325",
-      "data_as_of": "2026-12-31",
-      "headline": "Güçlü dolar AUD'yi 0,647'ye çekti; 863,2 won",
-      "brief": "30 Ara'da zayıf yıl sonu işlemlerinde güçlü dolar baskısıyla AUD/USD 0,647'ye (ECB 0,6473) geriledi ve ECB AUD/KRW 863,2 won'a indi."
+      "rate_to_krw": "861.028781",
+      "data_as_of": "2027-01-01",
+      "headline": "AUD 0,648'i korudu; güçlü won 861,0'a çekti",
+      "brief": "31 Ara'da sığ işlemlerde güçlü dolara rağmen AUD/USD 0,648'de (ECB 0,6482) tutundu ancak won rallisi ECB AUD/KRW'yi 861,0 won'a indirdi."
     },
     "CAD": {
-      "rate_to_krw": "923.348363",
-      "data_as_of": "2026-12-31",
-      "headline": "Petrol düşüşü USD/CAD'yi 1,444'e taşıdı; 923,3 won",
-      "brief": "30 Ara'da ABD stok artışıyla WTI petrol 77-78 $ bandına gerilerken USD/CAD 1,444'e (ECB 1,4441) çıktı ve ECB CAD/KRW 923,3 won oldu."
+      "rate_to_krw": "920.316795",
+      "data_as_of": "2027-01-01",
+      "headline": "Petrol +%5 sıçradı, USD/CAD 1,443'te; 920,3 won",
+      "brief": "31 Ara'da Orta Doğu gerilimiyle WTI petrol %5'ten fazla artarak 80,6 $'a çıkarken USD/CAD 1,443'te (ECB 1,4434) kaldı; ECB CAD/KRW 920,3 won."
     },
     "CHF": {
-      "rate_to_krw": "1534.201954",
-      "data_as_of": "2026-12-31",
-      "headline": "Güçlü dolar CHF/KRW'yi 1.534,2 won'da tuttu",
-      "brief": "30 Ara'da düşük yıl sonu likiditesinde USD/CHF 0,869'a (ECB 0,8691) yükselirken EUR/CHF 0,9210'da kaldı; ECB CHF/KRW 1.534,2 won oldu."
+      "rate_to_krw": "1526.832447",
+      "data_as_of": "2027-01-01",
+      "headline": "Güçlü dolar USD/CHF'yi 0,870'e taşıdı; 1.526,8 won",
+      "brief": "31 Ara'da sakin yıl sonu işlemlerinde USD/CHF 0,870'e (ECB 0,8700) çıkarken EUR/CHF 0,9209'da kaldı; ECB CHF/KRW 1.526,8 won oldu."
     },
     "CNY": {
-      "rate_to_krw": "200.147313",
-      "data_as_of": "2026-12-31",
-      "headline": "PBOC 6,7 altı sabitleme ve Şanghay +%0,59; 200,1",
-      "brief": "30 Ara'da PBOC 2022'den beri ilk kez USD/CNY'yi 6,7 altında 6,6998 belirledi; Şanghay %0,59 (3.583,57) artarken ECB CNY/KRW 200,1 won oldu."
+      "rate_to_krw": "199.257422",
+      "data_as_of": "2027-01-01",
+      "headline": "PBOC 6,6988 sabitleme ve Şanghay +%0,76; 199,3 won",
+      "brief": "31 Ara'da PBOC USD/CNY'yi Temmuz 2022'den beri en güçlü 6,6988 seviyesinde belirledi; Şanghay %0,76 (3.610,97) yükseldi, ECB CNY/KRW 199,3."
     },
     "EUR": {
-      "rate_to_krw": "1413.000000",
-      "data_as_of": "2026-12-31",
-      "headline": "Şahin Fed tutanaklarıyla euro 1,060'a indi; 1.413,0",
-      "brief": "30 Ara'da 2027'de faiz artışı sinyali veren Fed tutanakları ve güçlü dolarla EUR/USD 1,060'a (ECB 1,0597) düştü; ECB EUR/KRW 1.413,0 won oldu."
+      "rate_to_krw": "1406.060000",
+      "data_as_of": "2027-01-01",
+      "headline": "Sıçrayan ABD faizleriyle euro 1,0585'e indi; 1.406,1",
+      "brief": "31 Ara'da ABD tahvil getirilerindeki sıçrama ve güçlü dolarla EUR/USD 1,0585'e (ECB 1,0585) düştü; ECB EUR/KRW 1.406,1 won oldu."
     },
     "GBP": {
-      "rate_to_krw": "1693.270060",
-      "data_as_of": "2026-12-31",
-      "headline": "ABD getirileri ve dolar sterlini 1,270'e çekti; 1.693,3",
-      "brief": "30 Ara'da yüksek ABD tahvil faizleri ve yıl sonu sığ piyasasında GBP/USD 1,270'e (ECB 1,2699) geriledi; ECB GBP/KRW 1.693,3 won oldu."
+      "rate_to_krw": "1687.947179",
+      "data_as_of": "2027-01-01",
+      "headline": "Sterlin 1,271'de tutundu; won güçlenince 1.687,9",
+      "brief": "31 Ara'da düşük likiditede GBP/USD 1,271 (ECB 1,2707) yakınında sakin kaldı ancak won'daki yükseliş ECB GBP/KRW'yi 1.687,9 won'a indirdi."
     },
     "HKD": {
-      "rate_to_krw": "170.042240",
-      "data_as_of": "2026-12-31",
-      "headline": "Hang Seng +%1,01 ve HKD bandı 7,842'de sabit; 170,0",
-      "brief": "30 Ara'da Hang Seng %1,01 (22.723,81) yükselirken HKD 7,75-7,85 bandında 7,842 (ECB 7,8416) yakınında sakin kaldı; ECB HKD/KRW 170,0 won."
+      "rate_to_krw": "169.364009",
+      "data_as_of": "2027-01-01",
+      "headline": "Hang Seng +%0,22 ve HKD bandı 7,843'te sabit; 169,4",
+      "brief": "31 Ara'da yarım günlük seansta Hang Seng %0,22 (22.773,48) artarken HKD 7,843 (ECB 7,8432) yakınında sakin kaldı; ECB HKD/KRW 169,4 won."
     },
     "JPY": {
-      "rate_to_krw": "8.204146",
-      "data_as_of": "2026-12-31",
-      "headline": "Müdahale uyarısıyla yen 162,5 ve Nikkei +%0,5; 820,4",
-      "brief": "30 Ara'da Tokyo'da müdahale endişesiyle gelen yen alımları USD/JPY'yi 162,5'e (ECB 162,53) çekti; Nikkei +%0,50 (61.060,46), ECB JPY/KRW 820,4."
+      "rate_to_krw": "8.169543",
+      "data_as_of": "2027-01-01",
+      "headline": "Tokyo tatili ve ABD faizleriyle yen 162,6; 817,0 won",
+      "brief": "31 Ara'da Tokyo kapalıyken ABD getirilerindeki artış USD/JPY'yi 162,6'ya (ECB 162,60) çıkardı; ECB JPY/KRW 100 yen başına 817,0 won'a indi."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-31",
-      "headline": "Çip zayıflığı ve KOSPI -%1,16 Seul'ü 1.333,0'da kapattı",
-      "brief": "30 Ara'da Seul'de yılın son gününde ABD çip hisseleri ve KOSPI (5.177,80, -%1,16) düşüşüyle USD/KRW 2,7 won artıp 1.333,0'da kapandı; ECB 1.333,4."
+      "data_as_of": "2027-01-01",
+      "headline": "İhracatçı satışlarıyla Seul 1.325,9'da (-7,1 won) kapandı",
+      "brief": "31 Ara'da Seul'de yılın son döviz seansında ihracatçı dolar satışlarıyla USD/KRW 7,1 won düşerek 1.325,9'da kapandı; ECB 1.328,4."
     },
     "USD": {
-      "rate_to_krw": "1333.396244",
-      "data_as_of": "2026-12-31",
-      "headline": "Fed tutanakları DXY'yi 106,9'a taşıdı; ECB 1.333,4",
-      "brief": "30 Ara FOMC tutanakları 2027'de ek artış sinyali verince 10 yıllık ABD faizi %5,06'da, DXY 106,9'da kaldı; ECB USD/KRW 1.333,4 won'a çıktı."
+      "rate_to_krw": "1328.351441",
+      "data_as_of": "2027-01-01",
+      "headline": "ABD 10Y faizi %5,21 & DXY 107,47; ECB 1.328,4 won",
+      "brief": "31 Ara'da 10 yıllık ABD tahvil faizi %5,21'e, DXY 107,47'ye sıçrarken S&P 500 %0,90 geriledi; won rallisi ECB USD/KRW'yi 1.328,4'te tuttu."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261230T233317Z",
-    "source_input_digest": "eaa85330201a1433604e56abc71d1b9e697fcf2520cd65eae91ed536320e3234",
-    "translated_at": "2026-12-30T23:33:17+00:00",
+    "source_batch_id": "20261231T233308Z",
+    "source_input_digest": "822740870c2d2811f923b54141b83906e17cad36452e5e3904b2e81cac4a1bda",
+    "translated_at": "2026-12-31T23:33:08+00:00",
     "direction": "ltr"
   }
 }

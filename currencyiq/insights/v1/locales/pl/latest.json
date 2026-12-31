@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261230T233317Z",
-  "published_at": "2026-12-30T23:33:17+00:00",
-  "checked_at": "2026-12-30T23:33:17+00:00",
-  "valid_until": "2027-01-01T11:33:17+00:00",
+  "batch_id": "20261231T233308Z",
+  "published_at": "2026-12-31T23:33:08+00:00",
+  "checked_at": "2026-12-31T23:33:08+00:00",
+  "valid_until": "2027-01-02T11:33:08+00:00",
   "locale": "pl",
-  "input_digest": "eaa85330201a1433604e56abc71d1b9e697fcf2520cd65eae91ed536320e3234",
+  "input_digest": "822740870c2d2811f923b54141b83906e17cad36452e5e3904b2e81cac4a1bda",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "pl",
-      "data_as_of": "2026-12-31",
-      "reference_rate": "1333.396244",
-      "generated_at": "2026-12-30T23:33:17+00:00",
+      "data_as_of": "2027-01-01",
+      "reference_rate": "1328.351441",
+      "generated_at": "2026-12-31T23:33:08+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1333.396244 KRW"
+          "text": "1328.351441 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-31"
+          "text": "2027-01-01"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "Słabość półprzewodników i KOSPI podnoszą Seul na 1.333,0",
-        "summary": "30 gru., na zamknięciu roku w Seulu, USD/KRW wzrósł o 2,7 wona do 1.333,0 przez spadki spółek chipowych z USA i KOSPI -1,16% (EBC 1.333,4).",
+        "headline": "Podaż eksporterów obniża zamknięcie w Seulu o 7,1 wona do 1.325,9",
+        "summary": "31 gru., na koniec roku w seulskim handlu FX, sprzedaż dolarów przez eksporterów obniżyła USD/KRW o 7,1 wona do 1.325,9 (EBC 1.328,4).",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "pl",
-      "data_as_of": "2026-12-31",
-      "reference_rate": "1413.000000",
-      "generated_at": "2026-12-30T23:33:17+00:00",
+      "data_as_of": "2027-01-01",
+      "reference_rate": "1406.060000",
+      "generated_at": "2026-12-31T23:33:08+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1413.000000 KRW"
+          "text": "1406.060000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-31"
+          "text": "2027-01-01"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "Jastrzębi protokół Fed spycha EUR/KRW na 1.413,0",
-        "summary": "30 gru. EUR/KRW spadł do 1.413,0 wona (EBC). Protokół FOMC sygnalizujący kolejne podwyżki w 2027 r. umocnił dolara i zepchnął EUR/USD w okolice 1,060 (EBC 1,0597).",
+        "headline": "Skok rentowności w USA spycha EUR/KRW na 1.406,1",
+        "summary": "31 gru. EUR/KRW spadł do 1.406,1 wona (EBC 1.406,06). Skok rentowności 10-latek USA do 5,21% oraz mocny dolar zepchnęły EUR/USD do 1,0585.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "pl",
-      "data_as_of": "2026-12-31",
-      "reference_rate": "8.204146",
-      "generated_at": "2026-12-30T23:33:17+00:00",
+      "data_as_of": "2027-01-01",
+      "reference_rate": "8.169543",
+      "generated_at": "2026-12-31T23:33:08+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.204146 KRW"
+          "text": "8.169543 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-31"
+          "text": "2027-01-01"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "Ryzyko interwencji wspiera jena na 162,5; JPY/KRW 820,4",
-        "summary": "30 gru. JPY/KRW wzrósł do 820,4 wona za 100 jenów (EBC 8,204). Zakupy jena z obawy przed interwencją cofnęły USD/JPY do ~162,5 (EBC 162,53); Nikkei +0,50%.",
+        "headline": "Rentowności USA podnoszą USD/JPY do 162,6 w przerwie w Tokio; 817,0",
+        "summary": "31 gru. JPY/KRW spadł do 817,0 wona za 100 jenów (EBC 8,170). Gdy Tokio było zamknięte, wyższe rentowności USA podniosły USD/JPY do ~162,6 (EBC 162,60).",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "pl",
-      "data_as_of": "2026-12-31",
-      "reference_rate": "1693.270060",
-      "generated_at": "2026-12-30T23:33:17+00:00",
+      "data_as_of": "2027-01-01",
+      "reference_rate": "1687.947179",
+      "generated_at": "2026-12-31T23:33:08+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1693.270060 KRW"
+          "text": "1687.947179 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-31"
+          "text": "2027-01-01"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "Rentowności w USA i mocny dolar obniżają GBP/KRW do 1.693,3",
-        "summary": "30 gru. GBP/KRW obniżył się do 1.693,3 wona (EBC 1.693,27). Przy płytkiej płynności końca roku wysokie rentowności w USA zepchnęły GBP/USD ku 1,270 (EBC 1,2699).",
+        "headline": "Funt stabilny przy 1,271 i silniejszy won obniżają GBP/KRW do 1.687,9",
+        "summary": "31 gru. GBP/KRW obniżył się do 1.687,9 wona (EBC 1.687,95). Mimo utrzymania GBP/USD przy 1,271 (EBC 1,2707), umocnienie wona obniżyło kurs.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "pl",
-      "data_as_of": "2026-12-31",
-      "reference_rate": "200.147313",
-      "generated_at": "2026-12-30T23:33:17+00:00",
+      "data_as_of": "2027-01-01",
+      "reference_rate": "199.257422",
+      "generated_at": "2026-12-31T23:33:08+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "200.147313 KRW"
+          "text": "199.257422 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-31"
+          "text": "2027-01-01"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "Fixing PBOC poniżej 6,7 i Szanghaj +0,59%; CNY/KRW 200,1",
-        "summary": "30 gru. CNY/KRW wzrósł do 200,1 wona (EBC 200,15). PBOC pierwszy raz od 2022 r. ustalił USD/CNY poniżej 6,7 na 6,6998, a Szanghaj zyskał 0,59%.",
+        "headline": "Fixing PBOC 6,6988 i Szanghaj +0,76%; CNY/KRW 199,3",
+        "summary": "31 gru. CNY/KRW obniżył się do 199,3 wona (EBC 199,26). PBOC ustalił USD/CNY na 6,6988 – najniżej od lipca 2022 r. – a Szanghaj wzrósł o 0,76%.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "863.164325",
-      "data_as_of": "2026-12-31",
-      "headline": "Mocny dolar spycha AUD ku 0,647; 863,2 wona",
-      "brief": "30 gru. AUD/USD osunął się w okolice 0,647 (EBC 0,6473) pod presją silnego dolara w spokojnym handlu, obniżając EBC AUD/KRW do 863,2 wona."
+      "rate_to_krw": "861.028781",
+      "data_as_of": "2027-01-01",
+      "headline": "AUD broni 0,648, ale silny won obniża go do 861,0",
+      "brief": "31 gru. AUD/USD utrzymał się blisko 0,648 (EBC 0,6482) mimo mocnego dolara, lecz umocnienie wona obniżyło EBC AUD/KRW do 861,0 wona."
     },
     "CAD": {
-      "rate_to_krw": "923.348363",
-      "data_as_of": "2026-12-31",
-      "headline": "Spadek ropy podnosi USD/CAD do 1,444; 923,3 wona",
-      "brief": "30 gru. ropa WTI spadła do 77-78 $ po skoku zapasów w USA, co podniosło USD/CAD do 1,444 (EBC 1,4441), dając EBC CAD/KRW na 923,3 wona."
+      "rate_to_krw": "920.316795",
+      "data_as_of": "2027-01-01",
+      "headline": "Skok ropy +5% utrzymuje USD/CAD przy 1,443; 920,3 wona",
+      "brief": "31 gru. ropa WTI podskoczyła o ponad 5% do ~80,6 $ przez napięcia na Bliskim Wschodzie, utrzymując USD/CAD na 1,443 (EBC 1,4434); EBC CAD/KRW 920,3."
     },
     "CHF": {
-      "rate_to_krw": "1534.201954",
-      "data_as_of": "2026-12-31",
-      "headline": "Mocny dolar utrzymuje CHF/KRW na 1.534,2 wona",
-      "brief": "Przy niskiej płynności 30 gru. USD/CHF wzrósł w okolice 0,869 (EBC 0,8691) przy EUR/CHF 0,9210, ustalając EBC CHF/KRW na 1.534,2 wona."
+      "rate_to_krw": "1526.832447",
+      "data_as_of": "2027-01-01",
+      "headline": "Mocny dolar podnosi USD/CHF do 0,870; 1.526,8 wona",
+      "brief": "W spokojnym handlu 31 gru. USD/CHF wzrósł do 0,870 (EBC 0,8700) przy EUR/CHF 0,9209, ustalając EBC CHF/KRW na 1.526,8 wona."
     },
     "CNY": {
-      "rate_to_krw": "200.147313",
-      "data_as_of": "2026-12-31",
-      "headline": "Fixing PBOC poniżej 6,7 i Szanghaj +0,59%; 200,1 wona",
-      "brief": "30 gru. PBOC pierwszy raz od 2022 r. ustalił USD/CNY poniżej 6,7 na 6,6998, a Szanghaj wzrósł o 0,59% (3.583,57); EBC CNY/KRW 200,1."
+      "rate_to_krw": "199.257422",
+      "data_as_of": "2027-01-01",
+      "headline": "Fixing PBOC 6,6988 i Szanghaj +0,76%; 199,3 wona",
+      "brief": "31 gru. PBOC ustalił USD/CNY na 6,6988 – najmocniej dla juana od lipca 2022 r. – a Szanghaj zyskał 0,76% (3.610,97); EBC CNY/KRW 199,3."
     },
     "EUR": {
-      "rate_to_krw": "1413.000000",
-      "data_as_of": "2026-12-31",
-      "headline": "Protokół Fed spycha euro do 1,060; 1.413,0 wona",
-      "brief": "30 gru. EUR/USD obniżył się ku 1,060 (EBC 1,0597) pod wpływem jastrzębiego protokołu Fed na 2027 r., spychając EBC EUR/KRW do 1.413,0 wona."
+      "rate_to_krw": "1406.060000",
+      "data_as_of": "2027-01-01",
+      "headline": "Skok rentowności w USA spycha euro do 1,0585; 1.406,1",
+      "brief": "31 gru. EUR/USD obniżył się do 1,0585 (EBC 1,0585) pod presją skoku rentowności w USA i silnego dolara, spychając EBC EUR/KRW do 1.406,1 wona."
     },
     "GBP": {
-      "rate_to_krw": "1693.270060",
-      "data_as_of": "2026-12-31",
-      "headline": "Rentowności USA i dolar ciągną funta na 1,270; 1.693,3",
-      "brief": "30 gru. GBP/USD spadł w okolice 1,270 (EBC 1,2699) przy wysokich rentownościach w USA i niskiej płynności, obniżając EBC GBP/KRW do 1.693,3 wona."
+      "rate_to_krw": "1687.947179",
+      "data_as_of": "2027-01-01",
+      "headline": "Funt broni 1,271; silny won obniża kurs do 1.687,9",
+      "brief": "31 gru. GBP/USD utrzymał się blisko 1,271 (EBC 1,2707) przy niskiej płynności, ale umocnienie wona obniżyło EBC GBP/KRW do 1.687,9 wona."
     },
     "HKD": {
-      "rate_to_krw": "170.042240",
-      "data_as_of": "2026-12-31",
-      "headline": "Hang Seng +1,01% i pasmo HKD stabilne na 7,842; 170,0",
-      "brief": "30 gru. Hang Seng zyskał 1,01% (22.723,81), a HKD utrzymał się przy 7,842 (EBC 7,8416) w paśmie 7,75-7,85; EBC HKD/KRW wyniósł 170,0 wona."
+      "rate_to_krw": "169.364009",
+      "data_as_of": "2027-01-01",
+      "headline": "Hang Seng +0,22% i pasmo HKD stabilne na 7,843; 169,4",
+      "brief": "31 gru. Hang Seng zyskał 0,22% (22.773,48) w skróconej sesji, a HKD pozostał stabilny przy 7,843 (EBC 7,8432); EBC HKD/KRW wyniósł 169,4 wona."
     },
     "JPY": {
-      "rate_to_krw": "8.204146",
-      "data_as_of": "2026-12-31",
-      "headline": "Obawy o interwencję wspierają jena na 162,5 i Nikkei +0,5%; 820,4",
-      "brief": "30 gru. zakupy jena przed możliwą interwencją cofnęły USD/JPY do ~162,5 (EBC 162,53); Nikkei +0,50% (61.060,46), EBC JPY/KRW 820,4 wona."
+      "rate_to_krw": "8.169543",
+      "data_as_of": "2027-01-01",
+      "headline": "Wolne w Tokio i rentowności USA podnoszą jena do 162,6; 817,0",
+      "brief": "Gdy Tokio było zamknięte 31 gru., wyższe rentowności USA podniosły USD/JPY do ~162,6 (EBC 162,60), a EBC JPY/KRW spadł do 817,0 wona za 100 jenów."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-31",
-      "headline": "Słabe chipy i KOSPI -1,16% zamykają rok w Seulu na 1.333,0",
-      "brief": "W ostatniej sesji 2026 r. w Seulu 30 gru. USD/KRW wzrósł o 2,7 wona do 1.333,0 przez spadki chipów w USA i KOSPI (5.177,80, -1,16%); EBC 1.333,4."
+      "data_as_of": "2027-01-01",
+      "headline": "Podaż eksporterów zamyka Seul na 1.325,9 (-7,1 wona)",
+      "brief": "W ostatniej sesji walutowej 2026 r. w Seulu 31 gru. sprzedaż dolarów przez eksporterów zbiła USD/KRW o 7,1 wona do 1.325,9; EBC 1.328,4."
     },
     "USD": {
-      "rate_to_krw": "1333.396244",
-      "data_as_of": "2026-12-31",
-      "headline": "Protokół Fed utrzymuje DXY na 106,9; EBC 1.333,4 wona",
-      "brief": "Protokół FOMC z 30 gru. wskazał na dalsze podwyżki w 2027 r., utrzymując rentowność 10Y USA na 5,06% i DXY przy 106,9; EBC USD/KRW 1.333,4."
+      "rate_to_krw": "1328.351441",
+      "data_as_of": "2027-01-01",
+      "headline": "Rentowność 10Y USA skacze na 5,21% i DXY 107,47; 1.328,4",
+      "brief": "31 gru. rentowność 10Y USA podskoczyła do 5,21% i DXY do 107,47 przy spadku S&P 500 (-0,90%); mocny won utrzymał EBC USD/KRW na 1.328,4."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261230T233317Z",
-    "source_input_digest": "eaa85330201a1433604e56abc71d1b9e697fcf2520cd65eae91ed536320e3234",
-    "translated_at": "2026-12-30T23:33:17+00:00",
+    "source_batch_id": "20261231T233308Z",
+    "source_input_digest": "822740870c2d2811f923b54141b83906e17cad36452e5e3904b2e81cac4a1bda",
+    "translated_at": "2026-12-31T23:33:08+00:00",
     "direction": "ltr"
   }
 }

@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261230T233317Z",
-  "published_at": "2026-12-30T23:33:17+00:00",
-  "checked_at": "2026-12-30T23:33:17+00:00",
-  "valid_until": "2027-01-01T11:33:17+00:00",
+  "batch_id": "20261231T233308Z",
+  "published_at": "2026-12-31T23:33:08+00:00",
+  "checked_at": "2026-12-31T23:33:08+00:00",
+  "valid_until": "2027-01-02T11:33:08+00:00",
   "locale": "id",
-  "input_digest": "eaa85330201a1433604e56abc71d1b9e697fcf2520cd65eae91ed536320e3234",
+  "input_digest": "822740870c2d2811f923b54141b83906e17cad36452e5e3904b2e81cac4a1bda",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "id",
-      "data_as_of": "2026-12-31",
-      "reference_rate": "1333.396244",
-      "generated_at": "2026-12-30T23:33:17+00:00",
+      "data_as_of": "2027-01-01",
+      "reference_rate": "1328.351441",
+      "generated_at": "2026-12-31T23:33:08+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -31,12 +31,12 @@
         {
           "id": "e1",
           "label": "1 USD",
-          "text": "1333.396244 KRW"
+          "text": "1328.351441 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-31"
+          "text": "2027-01-01"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "Tekanan chip & KOSPI turun tutup Seoul di 1.333,0",
-        "summary": "Di sesi penutup tahun Seoul pada 30 Des, USD/KRW naik 2,7 won ke 1.333,0 akibat pelemahan saham chip AS dan KOSPI -1,16% (ECB 1.333,4).",
+        "headline": "Jual eksportir dorong penutupan Seoul turun 7,1 won ke 1.325,9",
+        "summary": "Di sesi valas terakhir 2026 di Seoul pada 31 Des, aksi jual dolar eksportir menekan USD/KRW turun 7,1 won ke 1.325,9 (ECB 1.328,4).",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "id",
-      "data_as_of": "2026-12-31",
-      "reference_rate": "1413.000000",
-      "generated_at": "2026-12-30T23:33:17+00:00",
+      "data_as_of": "2027-01-01",
+      "reference_rate": "1406.060000",
+      "generated_at": "2026-12-31T23:33:08+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -77,12 +77,12 @@
         {
           "id": "e1",
           "label": "1 EUR",
-          "text": "1413.000000 KRW"
+          "text": "1406.060000 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-31"
+          "text": "2027-01-01"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "Risalah Fed hawkish seret EUR/KRW ke 1.413,0",
-        "summary": "Pada 30 Des, EUR/KRW turun ke 1.413,0 won (ECB). Risalah FOMC yang mengisyaratkan kenaikan suku bunga lagi di 2027 menguatkan dolar dan menekan EUR/USD ke 1,060 (ECB 1,0597).",
+        "headline": "Lonjakan yield AS & dolar seret EUR/KRW ke 1.406,1",
+        "summary": "Pada 31 Des, EUR/KRW melemah ke 1.406,1 won (ECB 1.406,06). Lonjakan yield AS 10-tahun ke 5,21% dan penguatan dolar menekan EUR/USD ke 1,0585.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "id",
-      "data_as_of": "2026-12-31",
-      "reference_rate": "8.204146",
-      "generated_at": "2026-12-30T23:33:17+00:00",
+      "data_as_of": "2027-01-01",
+      "reference_rate": "8.169543",
+      "generated_at": "2026-12-31T23:33:08+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -123,12 +123,12 @@
         {
           "id": "e1",
           "label": "1 JPY",
-          "text": "8.204146 KRW"
+          "text": "8.169543 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-31"
+          "text": "2027-01-01"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "Waspada intervensi dorong yen ke 162,5; JPY/KRW 820,4",
-        "summary": "Pada 30 Des, JPY/KRW naik ke 820,4 won per 100 yen (ECB 8,204). Aksi beli yen karena kewaspadaan intervensi Tokyo membawa USD/JPY ke 162,5 (ECB 162,53); Nikkei +0,50%.",
+        "headline": "Yield AS dorong USD/JPY ke 162,6 saat Tokyo libur; 817,0",
+        "summary": "Pada 31 Des, JPY/KRW turun ke 817,0 won per 100 yen (ECB 8,170). Saat Tokyo libur akhir tahun, naiknya yield AS mendorong USD/JPY ke ~162,6 (ECB 162,60).",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "id",
-      "data_as_of": "2026-12-31",
-      "reference_rate": "1693.270060",
-      "generated_at": "2026-12-30T23:33:17+00:00",
+      "data_as_of": "2027-01-01",
+      "reference_rate": "1687.947179",
+      "generated_at": "2026-12-31T23:33:08+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -169,12 +169,12 @@
         {
           "id": "e1",
           "label": "1 GBP",
-          "text": "1693.270060 KRW"
+          "text": "1687.947179 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-31"
+          "text": "2027-01-01"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "Imbal hasil AS & dolar kuat tekan GBP/KRW ke 1.693,3",
-        "summary": "Pada 30 Des, GBP/KRW turun ke 1.693,3 won (ECB 1.693,27). Imbal hasil AS yang tinggi di likuiditas tipis akhir tahun menekan GBP/USD mendekati 1,270 (ECB 1,2699).",
+        "headline": "Pound stabil di 1,271 & reli won tekan GBP/KRW ke 1.687,9",
+        "summary": "Pada 31 Des, GBP/KRW turun ke 1.687,9 won (ECB 1.687,95). Meski GBP/USD bertahan dekat 1,271 (ECB 1,2707), penguatan won menekan kurs silang.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "id",
-      "data_as_of": "2026-12-31",
-      "reference_rate": "200.147313",
-      "generated_at": "2026-12-30T23:33:17+00:00",
+      "data_as_of": "2027-01-01",
+      "reference_rate": "199.257422",
+      "generated_at": "2026-12-31T23:33:08+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -215,12 +215,12 @@
         {
           "id": "e1",
           "label": "1 CNY",
-          "text": "200.147313 KRW"
+          "text": "199.257422 KRW"
         },
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2026-12-31"
+          "text": "2027-01-01"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "Fixing PBOC <6,7 & Shanghai +0,59%; CNY/KRW 200,1",
-        "summary": "Pada 30 Des, CNY/KRW naik ke 200,1 won (ECB 200,15). PBOC menetapkan USD/CNY di bawah 6,7 untuk pertama kali sejak 2022 di 6,6998 saat Shanghai naik 0,59%.",
+        "headline": "Fixing PBOC 6,6988 & Shanghai +0,76%; CNY/KRW 199,3",
+        "summary": "Pada 31 Des, CNY/KRW turun ke 199,3 won (ECB 199,26). PBOC menetapkan USD/CNY di 6,6988, terkuat sejak Juli 2022, saat Shanghai naik 0,76%.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -246,71 +246,71 @@
   ],
   "currencies": {
     "AUD": {
-      "rate_to_krw": "863.164325",
-      "data_as_of": "2026-12-31",
-      "headline": "Dolar menguat tekan AUD ke 0,647; 863,2 won",
-      "brief": "Pada 30 Des, AUD/USD melemah ke sekitar 0,647 (ECB 0,6473) tertekan penguatan dolar di akhir tahun, menurunkan ECB AUD/KRW ke 863,2 won."
+      "rate_to_krw": "861.028781",
+      "data_as_of": "2027-01-01",
+      "headline": "AUD bertahan di 0,648 saat penguatan won tekan ke 861,0",
+      "brief": "Pada 31 Des, AUD/USD bertahan di ~0,648 (ECB 0,6482) meski dolar kuat, namun penguatan won menekan ECB AUD/KRW turun ke 861,0 won."
     },
     "CAD": {
-      "rate_to_krw": "923.348363",
-      "data_as_of": "2026-12-31",
-      "headline": "Minyak jatuh dorong USD/CAD ke 1,444; 923,3 won",
-      "brief": "Minyak WTI turun ke $77-78 akibat lonjakan stok AS pada 30 Des, mengangkat USD/CAD ke 1,444 (ECB 1,4441) dan ECB CAD/KRW di 923,3 won."
+      "rate_to_krw": "920.316795",
+      "data_as_of": "2027-01-01",
+      "headline": "Minyak lonjak +5% tahan USD/CAD di 1,443; 920,3 won",
+      "brief": "Minyak WTI melonjak >5% ke ~$80,6 akibat tensi Timur Tengah pada 31 Des, menahan USD/CAD di 1,443 (ECB 1,4434); ECB CAD/KRW di 920,3 won."
     },
     "CHF": {
-      "rate_to_krw": "1534.201954",
-      "data_as_of": "2026-12-31",
-      "headline": "Dolar kuat tempatkan CHF/KRW di 1.534,2 won",
-      "brief": "Dalam likuiditas tipis 30 Des, USD/CHF naik ke ~0,869 (ECB 0,8691) sementara EUR/CHF bertahan di 0,9210; ECB CHF/KRW 1.534,2 won."
+      "rate_to_krw": "1526.832447",
+      "data_as_of": "2027-01-01",
+      "headline": "Dolar kuat bawa USD/CHF ke 0,870; 1.526,8 won",
+      "brief": "Dalam perdagangan akhir tahun yang sepi pada 31 Des, USD/CHF naik ke 0,870 (ECB 0,8700) dengan EUR/CHF di 0,9209; ECB CHF/KRW 1.526,8 won."
     },
     "CNY": {
-      "rate_to_krw": "200.147313",
-      "data_as_of": "2026-12-31",
-      "headline": "Fixing PBOC <6,7 & Shanghai +0,59%; 200,1 won",
-      "brief": "Pada 30 Des, PBOC menetapkan USD/CNY di bawah 6,7 (6,6998) untuk pertama kali sejak 2022 dan Shanghai naik 0,59% (3.583,57); ECB CNY/KRW 200,1."
+      "rate_to_krw": "199.257422",
+      "data_as_of": "2027-01-01",
+      "headline": "Fixing PBOC 6,6988 & Shanghai +0,76%; 199,3 won",
+      "brief": "Pada 31 Des, PBOC menetapkan USD/CNY di 6,6988, terkuat sejak Juli 2022, dan Shanghai naik 0,76% (3.610,97); ECB CNY/KRW 199,3 won."
     },
     "EUR": {
-      "rate_to_krw": "1413.000000",
-      "data_as_of": "2026-12-31",
-      "headline": "Risalah Fed tekan euro ke 1,060; 1.413,0 won",
-      "brief": "Pada 30 Des, EUR/USD melemah ke 1,060 (ECB 1,0597) tertekan dolar usai risalah Fed hawkish untuk 2027, membawa ECB EUR/KRW turun ke 1.413,0 won."
+      "rate_to_krw": "1406.060000",
+      "data_as_of": "2027-01-01",
+      "headline": "Lonjakan yield AS tekan euro ke 1,0585; 1.406,1 won",
+      "brief": "Pada 31 Des, EUR/USD merosot ke 1,0585 (ECB 1,0585) tertekan lonjakan imbal hasil AS dan dolar kuat, membawa ECB EUR/KRW turun ke 1.406,1 won."
     },
     "GBP": {
-      "rate_to_krw": "1693.270060",
-      "data_as_of": "2026-12-31",
-      "headline": "Imbal hasil AS & dolar tekan pound ke 1,270; 1.693,3",
-      "brief": "Pada 30 Des, GBP/USD turun ke sekitar 1,270 (ECB 1,2699) akibat tingginya imbal hasil AS di akhir tahun, menekan ECB GBP/KRW ke 1.693,3 won."
+      "rate_to_krw": "1687.947179",
+      "data_as_of": "2027-01-01",
+      "headline": "Pound tahan di 1,271; reli won turunkan ke 1.687,9 won",
+      "brief": "Pada 31 Des, GBP/USD stabil dekat 1,271 (ECB 1,2707) di likuiditas tipis, tetapi penguatan won menekan ECB GBP/KRW ke 1.687,9 won."
     },
     "HKD": {
-      "rate_to_krw": "170.042240",
-      "data_as_of": "2026-12-31",
-      "headline": "Hang Seng +1,01% & patokan HKD di 7,842; 170,0 won",
-      "brief": "Pada 30 Des, Hang Seng menguat 1,01% (22.723,81) dan HKD stabil dekat 7,842 (ECB 7,8416) dalam koridor 7,75-7,85; ECB HKD/KRW 170,0 won."
+      "rate_to_krw": "169.364009",
+      "data_as_of": "2027-01-01",
+      "headline": "Hang Seng +0,22% & patokan HKD di 7,843; 169,4 won",
+      "brief": "Pada 31 Des, Hang Seng naik 0,22% (22.773,48) dalam sesi setengah hari dan HKD stabil di 7,843 (ECB 7,8432); ECB HKD/KRW 169,4 won."
     },
     "JPY": {
-      "rate_to_krw": "8.204146",
-      "data_as_of": "2026-12-31",
-      "headline": "Waspada intervensi dorong yen ke 162,5 & Nikkei +0,5%; 820,4",
-      "brief": "Pada 30 Des, kewaspadaan intervensi memicu beli yen sehingga USD/JPY turun ke 162,5 (ECB 162,53); Nikkei +0,50% (61.060,46), ECB JPY/KRW 820,4."
+      "rate_to_krw": "8.169543",
+      "data_as_of": "2027-01-01",
+      "headline": "Tokyo libur & yield AS dorong yen ke 162,6; 817,0 won",
+      "brief": "Saat Tokyo tutup pada 31 Des, naiknya yield AS mendorong USD/JPY ke ~162,6 (ECB 162,60), sementara penguatan won menekan ECB JPY/KRW ke 817,0."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2026-12-31",
-      "headline": "Chip lemah & KOSPI -1,16% tutup Seoul di 1.333,0",
-      "brief": "Pada sesi penutup 2026 di Seoul (30 Des), USD/KRW naik 2,7 won ke 1.333,0 dipicu pelemahan chip AS dan KOSPI (5.177,80, -1,16%); ECB 1.333,4."
+      "data_as_of": "2027-01-01",
+      "headline": "Jual eksportir tutup Seoul turun 7,1 won ke 1.325,9",
+      "brief": "Pada sesi valas terakhir 2026 di Seoul (31 Des), aksi jual dolar eksportir menekan USD/KRW turun 7,1 won ke 1.325,9; ECB 1.328,4 won."
     },
     "USD": {
-      "rate_to_krw": "1333.396244",
-      "data_as_of": "2026-12-31",
-      "headline": "Risalah Fed dorong DXY ke 106,9; ECB 1.333,4 won",
-      "brief": "Risalah FOMC 30 Des menyiratkan kenaikan bunga 2027, menjaga yield AS 10-tahun dekat 5,06% dan DXY di 106,9; ECB USD/KRW naik ke 1.333,4 won."
+      "rate_to_krw": "1328.351441",
+      "data_as_of": "2027-01-01",
+      "headline": "Yield AS 10T lonjak ke 5,21% & DXY 107,47; ECB 1.328,4",
+      "brief": "Pada 31 Des, yield AS 10-tahun melonjak ke 5,21% dan DXY ke 107,47 saat S&P 500 (-0,90%) turun; penguatan won menjaga ECB USD/KRW di 1.328,4."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261230T233317Z",
-    "source_input_digest": "eaa85330201a1433604e56abc71d1b9e697fcf2520cd65eae91ed536320e3234",
-    "translated_at": "2026-12-30T23:33:17+00:00",
+    "source_batch_id": "20261231T233308Z",
+    "source_input_digest": "822740870c2d2811f923b54141b83906e17cad36452e5e3904b2e81cac4a1bda",
+    "translated_at": "2026-12-31T23:33:08+00:00",
     "direction": "ltr"
   }
 }
