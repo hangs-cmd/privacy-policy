@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261231T233308Z",
-  "published_at": "2026-12-31T23:33:08+00:00",
-  "checked_at": "2026-12-31T23:33:08+00:00",
-  "valid_until": "2027-01-02T11:33:08+00:00",
+  "batch_id": "20270101T233338Z",
+  "published_at": "2027-01-01T23:33:38+00:00",
+  "checked_at": "2027-01-01T23:33:38+00:00",
+  "valid_until": "2027-01-03T11:33:38+00:00",
   "locale": "id",
-  "input_digest": "822740870c2d2811f923b54141b83906e17cad36452e5e3904b2e81cac4a1bda",
+  "input_digest": "f5cb2526c159de978dc7a639594b9970b4fd4119b25b4ff9cca28743f2de6ba4",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "id",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "1328.351441",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -36,7 +36,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "Jual eksportir dorong penutupan Seoul turun 7,1 won ke 1.325,9",
-        "summary": "Di sesi valas terakhir 2026 di Seoul pada 31 Des, aksi jual dolar eksportir menekan USD/KRW turun 7,1 won ke 1.325,9 (ECB 1.328,4).",
+        "headline": "Libur tahan 1.328,4; DXY 107,47 & bobot won CFETS 8,72%",
+        "summary": "Saat Seoul dan NY tutup pada 1 Jan, ECB USD/KRW bertahan di 1.328,4 won (Seoul 1.325,9). DXY mengawali 2027 kuat di 107,47 sementara bobot won CFETS naik ke 8,72%.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "id",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "1406.060000",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -82,7 +82,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "Lonjakan yield AS & dolar seret EUR/KRW ke 1.406,1",
-        "summary": "Pada 31 Des, EUR/KRW melemah ke 1.406,1 won (ECB 1.406,06). Lonjakan yield AS 10-tahun ke 5,21% dan penguatan dolar menekan EUR/USD ke 1,0585.",
+        "headline": "Euro #1 di keranjang CFETS (18,38%); EUR/KRW 1.406,1",
+        "summary": "Dengan ECB tutup pada 1 Jan, EUR/KRW bertahan di 1.406,1 won (1.406,06) dan EUR/USD di 1,0585. Namun euro untuk pertama kalinya menyalip dolar di keranjang CFETS (18,38%).",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "id",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "8.169543",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -128,7 +128,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "Yield AS dorong USD/JPY ke 162,6 saat Tokyo libur; 817,0",
-        "summary": "Pada 31 Des, JPY/KRW turun ke 817,0 won per 100 yen (ECB 8,170). Saat Tokyo libur akhir tahun, naiknya yield AS mendorong USD/JPY ke ~162,6 (ECB 162,60).",
+        "headline": "Tokyo libur & proyeksi tahan BOJ jaga JPY/KRW di 817,0",
+        "summary": "Saat pasar tutup 1 Jan, ECB JPY/KRW tetap di 817,0 won per 100 yen (8,170). Pasar menilai >90% peluang BOJ menahan bunga 1,5% pada 19 Jan, USD/JPY di ~162,6.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "id",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "1687.947179",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -174,7 +174,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "Pound stabil di 1,271 & reli won tekan GBP/KRW ke 1.687,9",
-        "summary": "Pada 31 Des, GBP/KRW turun ke 1.687,9 won (ECB 1.687,95). Meski GBP/USD bertahan dekat 1,271 (ECB 1,2707), penguatan won menekan kurs silang.",
+        "headline": "Libur London & Seoul jaga GBP/KRW di 1.687,9 won",
+        "summary": "Pada 1 Jan, penutupan Tahun Baru di London dan Seoul menahan ECB GBP/KRW di 1.687,9 won (1.687,95). GBP/USD bertahan dekat 1,271 (ECB 1,2707) menanti pembukaan 4 Jan.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "id",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "199.257422",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -220,7 +220,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "Fixing PBOC 6,6988 & Shanghai +0,76%; CNY/KRW 199,3",
-        "summary": "Pada 31 Des, CNY/KRW turun ke 199,3 won (ECB 199,26). PBOC menetapkan USD/CNY di 6,6988, terkuat sejak Juli 2022, saat Shanghai naik 0,76%.",
+        "headline": "Euro puncaki keranjang CFETS 2027; CNY/KRW di 199,3",
+        "summary": "Saat pasar tutup pada 1 Jan, ECB CNY/KRW bertahan di 199,3 won (199,26). Pembaruan keranjang CFETS 2027 menempatkan euro #1 (18,38%) dan menaikkan bobot won ke 8,72%.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -247,70 +247,70 @@
   "currencies": {
     "AUD": {
       "rate_to_krw": "861.028781",
-      "data_as_of": "2027-01-01",
-      "headline": "AUD bertahan di 0,648 saat penguatan won tekan ke 861,0",
-      "brief": "Pada 31 Des, AUD/USD bertahan di ~0,648 (ECB 0,6482) meski dolar kuat, namun penguatan won menekan ECB AUD/KRW turun ke 861,0 won."
+      "data_as_of": "2027-01-02",
+      "headline": "AUD tahan 0,648 di ketenangan Tahun Baru; 861,0 won",
+      "brief": "Saat pasar global tutup 1 Jan, AUD/USD bertahan di ~0,648 (ECB 0,6482). Tensi Timur Tengah dan dolar kuat menahan ECB AUD/KRW di 861,0 won."
     },
     "CAD": {
       "rate_to_krw": "920.316795",
-      "data_as_of": "2027-01-01",
-      "headline": "Minyak lonjak +5% tahan USD/CAD di 1,443; 920,3 won",
-      "brief": "Minyak WTI melonjak >5% ke ~$80,6 akibat tensi Timur Tengah pada 31 Des, menahan USD/CAD di 1,443 (ECB 1,4434); ECB CAD/KRW di 920,3 won."
+      "data_as_of": "2027-01-02",
+      "headline": "Brent tembus $90 topang CAD di 1,443; 920,3 won",
+      "brief": "Pada 1 Jan, Brent melonjak menembus $90/barel akibat tensi Timur Tengah, menopang dolar Kanada. Di libur tipis, USD/CAD di 1,443 (ECB 1,4434); ECB CAD/KRW 920,3."
     },
     "CHF": {
       "rate_to_krw": "1526.832447",
-      "data_as_of": "2027-01-01",
-      "headline": "Dolar kuat bawa USD/CHF ke 0,870; 1.526,8 won",
-      "brief": "Dalam perdagangan akhir tahun yang sepi pada 31 Des, USD/CHF naik ke 0,870 (ECB 0,8700) dengan EUR/CHF di 0,9209; ECB CHF/KRW 1.526,8 won."
+      "data_as_of": "2027-01-02",
+      "headline": "Risiko Timur Tengah & yield AS tahan CHF di 0,870; 1.526,8",
+      "brief": "Selama penutupan 1 Jan, USD/CHF berhenti di 0,870 (ECB 0,8700). Permintaan aset aman Timur Tengah dan suku bunga tinggi AS menjaga ECB CHF/KRW di 1.526,8 won."
     },
     "CNY": {
       "rate_to_krw": "199.257422",
-      "data_as_of": "2027-01-01",
-      "headline": "Fixing PBOC 6,6988 & Shanghai +0,76%; 199,3 won",
-      "brief": "Pada 31 Des, PBOC menetapkan USD/CNY di 6,6988, terkuat sejak Juli 2022, dan Shanghai naik 0,76% (3.610,97); ECB CNY/KRW 199,3 won."
+      "data_as_of": "2027-01-02",
+      "headline": "Euro #1 di keranjang CFETS 2027, bobot USD turun; 199,3",
+      "brief": "Dalam keranjang CFETS 2027 yang berlaku 1 Jan, euro (18,38%) untuk pertama kali menyalip dolar (15,95%). Saat libur, ECB CNY/KRW tetap di 199,3 won."
     },
     "EUR": {
       "rate_to_krw": "1406.060000",
-      "data_as_of": "2027-01-01",
-      "headline": "Lonjakan yield AS tekan euro ke 1,0585; 1.406,1 won",
-      "brief": "Pada 31 Des, EUR/USD merosot ke 1,0585 (ECB 1,0585) tertekan lonjakan imbal hasil AS dan dolar kuat, membawa ECB EUR/KRW turun ke 1.406,1 won."
+      "data_as_of": "2027-01-02",
+      "headline": "Euro rebut posisi #1 CFETS (18,38%); 1.406,1 won",
+      "brief": "Dengan ECB tutup pada 1 Jan, EUR/USD bertahan di 1,0585 dan ECB EUR/KRW di 1.406,1 won (1.406,06). Namun euro naik ke peringkat #1 CFETS sebesar 18,38%."
     },
     "GBP": {
       "rate_to_krw": "1687.947179",
-      "data_as_of": "2027-01-01",
-      "headline": "Pound tahan di 1,271; reli won turunkan ke 1.687,9 won",
-      "brief": "Pada 31 Des, GBP/USD stabil dekat 1,271 (ECB 1,2707) di likuiditas tipis, tetapi penguatan won menekan ECB GBP/KRW ke 1.687,9 won."
+      "data_as_of": "2027-01-02",
+      "headline": "Libur London tahan pound di 1,271; 1.687,9 won",
+      "brief": "Dengan London dan Seoul tutup 1 Jan, GBP/USD bertahan di ~1,271 (ECB 1,2707). Kewaspadaan lonjakan minyak dan dolar kuat menjaga ECB GBP/KRW di 1.687,9 won."
     },
     "HKD": {
       "rate_to_krw": "169.364009",
-      "data_as_of": "2027-01-01",
-      "headline": "Hang Seng +0,22% & patokan HKD di 7,843; 169,4 won",
-      "brief": "Pada 31 Des, Hang Seng naik 0,22% (22.773,48) dalam sesi setengah hari dan HKD stabil di 7,843 (ECB 7,8432); ECB HKD/KRW 169,4 won."
+      "data_as_of": "2027-01-02",
+      "headline": "Patokan HKD stabil di 7,843 & bobot CFETS naik; 169,4",
+      "brief": "Saat Hong Kong libur pada 1 Jan, HKD stabil dekat 7,843 (ECB 7,8432). Bobotnya di keranjang CFETS 2027 juga naik; ECB HKD/KRW berada di 169,4 won."
     },
     "JPY": {
       "rate_to_krw": "8.169543",
-      "data_as_of": "2027-01-01",
-      "headline": "Tokyo libur & yield AS dorong yen ke 162,6; 817,0 won",
-      "brief": "Saat Tokyo tutup pada 31 Des, naiknya yield AS mendorong USD/JPY ke ~162,6 (ECB 162,60), sementara penguatan won menekan ECB JPY/KRW ke 817,0."
+      "data_as_of": "2027-01-02",
+      "headline": "Tokyo libur & proyeksi tahan BOJ jaga yen 162,6; 817,0",
+      "brief": "Saat Tokyo tutup 1 Jan, USD/JPY tetap di ~162,6 (ECB 162,60). Pasar memperkirakan >90% peluang BOJ tahan bunga 1,5% pada 19 Jan; ECB JPY/KRW 817,0 won."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2027-01-01",
-      "headline": "Jual eksportir tutup Seoul turun 7,1 won ke 1.325,9",
-      "brief": "Pada sesi valas terakhir 2026 di Seoul (31 Des), aksi jual dolar eksportir menekan USD/KRW turun 7,1 won ke 1.325,9; ECB 1.328,4 won."
+      "data_as_of": "2027-01-02",
+      "headline": "Bobot won di CFETS naik ke 8,72%; ECB 1.328,4 won",
+      "brief": "Saat Seoul libur 1 Jan, USD/KRW mempertahankan penutupan 1.325,9 (ECB 1.328,4 won). Bobot won CFETS 2027 naik ke 8,72% menjelang pembukaan 4 Jan."
     },
     "USD": {
       "rate_to_krw": "1328.351441",
-      "data_as_of": "2027-01-01",
-      "headline": "Yield AS 10T lonjak ke 5,21% & DXY 107,47; ECB 1.328,4",
-      "brief": "Pada 31 Des, yield AS 10-tahun melonjak ke 5,21% dan DXY ke 107,47 saat S&P 500 (-0,90%) turun; penguatan won menjaga ECB USD/KRW di 1.328,4."
+      "data_as_of": "2027-01-02",
+      "headline": "DXY awali 2027 kuat di 107,47; bobot CFETS turun 15,95%",
+      "brief": "Selama libur 1 Jan, DXY membuka 2027 kuat dekat 107,47. Namun bobot dolar di keranjang CFETS 2027 dipangkas ke 15,95%; ECB USD/KRW di 1.328,4 won."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261231T233308Z",
-    "source_input_digest": "822740870c2d2811f923b54141b83906e17cad36452e5e3904b2e81cac4a1bda",
-    "translated_at": "2026-12-31T23:33:08+00:00",
+    "source_batch_id": "20270101T233338Z",
+    "source_input_digest": "f5cb2526c159de978dc7a639594b9970b4fd4119b25b4ff9cca28743f2de6ba4",
+    "translated_at": "2027-01-01T23:33:38+00:00",
     "direction": "ltr"
   }
 }

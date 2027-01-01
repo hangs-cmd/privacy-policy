@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261231T233308Z",
-  "published_at": "2026-12-31T23:33:08+00:00",
-  "checked_at": "2026-12-31T23:33:08+00:00",
-  "valid_until": "2027-01-02T11:33:08+00:00",
+  "batch_id": "20270101T233338Z",
+  "published_at": "2027-01-01T23:33:38+00:00",
+  "checked_at": "2027-01-01T23:33:38+00:00",
+  "valid_until": "2027-01-03T11:33:38+00:00",
   "locale": "tr",
-  "input_digest": "822740870c2d2811f923b54141b83906e17cad36452e5e3904b2e81cac4a1bda",
+  "input_digest": "f5cb2526c159de978dc7a639594b9970b4fd4119b25b4ff9cca28743f2de6ba4",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "tr",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "1328.351441",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -36,7 +36,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "İhracatçı satışları Seul'de yılı 7,1 won düşüşle 1.325,9'da kapattı",
-        "summary": "31 Ara'da Seul'de yılın son döviz seansında ihracatçı dolar satışlarıyla USD/KRW 7,1 won düşerek 1.325,9'da kapandı (ECB 1.328,4).",
+        "headline": "Tatilde 1.328,4 sabit; DXY 107,47 & CFETS won %8,72",
+        "summary": "1 Ocak'ta Seul ve NY kapalıyken ECB USD/KRW 1.328,4 won'da (Seul 1.325,9) kaldı. DXY 2027'ye 107,47 ile güçlü başlarken CFETS 2027 sepetinde won ağırlığı %8,72'ye çıktı.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "tr",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "1406.060000",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -82,7 +82,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "Sıçrayan ABD getirileri EUR/KRW'yi 1.406,1'e çekti",
-        "summary": "31 Ara'da EUR/KRW 1.406,1 won'a (ECB 1.406,06) düştü. 10 yıllık ABD tahvil faizinin %5,21'e fırlaması ve güçlü dolar EUR/USD'yi 1,0585'e itti.",
+        "headline": "Euro CFETS sepetinde 1. sırada (%18,38); EUR/KRW 1.406,1",
+        "summary": "1 Ocak'ta ECB kapalıyken EUR/KRW 1.406,1 won (1.406,06), EUR/USD 1,0585'te sabit kaldı. Buna karşın euro CFETS sepetinde %18,38 ile ilk kez doları geçti.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "tr",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "8.169543",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -128,7 +128,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "Tokyo tatilinde ABD faizleri USD/JPY'yi 162,6'ya taşıdı; 817,0",
-        "summary": "31 Ara'da JPY/KRW 100 yen başına 817,0 won'a (ECB 8,170) geriledi. Tokyo kapalıyken yükselen ABD getirileri USD/JPY'yi 162,6'ya (ECB 162,60) taşıdı.",
+        "headline": "Tokyo tatili ve BOJ beklentisiyle JPY/KRW 817,0 won",
+        "summary": "1 Ocak'ta piyasalar kapalıyken ECB JPY/KRW 100 yen başına 817,0 won (8,170) düzeyinde kaldı. 19 Ocak'ta BOJ'un %1,5'te sabit kalma olasılığı >%90 fiyatlanıyor, USD/JPY ~162,6.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "tr",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "1687.947179",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -174,7 +174,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "1,271'de tutunan sterlin ve güçlü wonla GBP/KRW 1.687,9",
-        "summary": "31 Ara'da GBP/KRW 1.687,9 won'a (ECB 1.687,95) indi. GBP/USD 1,271 yakınında (ECB 1,2707) tutunsa da won'daki yükseliş çaprazı aşağı çekti.",
+        "headline": "Londra ve Seul tatili GBP/KRW'yi 1.687,9 won'da tuttu",
+        "summary": "1 Ocak yılbaşı tatili nedeniyle Londra ve Seul kapalı kalınca ECB GBP/KRW 1.687,9 won'da (1.687,95) sabitlendi. GBP/USD 4 Ocak açılışı öncesi 1,271 (ECB 1,2707) yakınında.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "tr",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "199.257422",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -220,7 +220,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "PBOC 6,6988 sabitleme ve Şanghay +%0,76; CNY/KRW 199,3",
-        "summary": "31 Ara'da CNY/KRW 199,3 won'a (ECB 199,26) geriledi. PBOC USD/CNY'yi Temmuz 2022'den beri en güçlü seviye olan 6,6988 belirlerken Şanghay %0,76 yükseldi.",
+        "headline": "2027 CFETS sepetinde euro zirvede; CNY/KRW 199,3 won",
+        "summary": "1 Ocak tatilinde ECB CNY/KRW 199,3 won'da (199,26) kaldı. 1 Ocak'ta yürürlüğe giren 2027 CFETS sepetinde euro (%18,38) ilk kez liderliğe çıkarken won %8,72 oldu.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -247,70 +247,70 @@
   "currencies": {
     "AUD": {
       "rate_to_krw": "861.028781",
-      "data_as_of": "2027-01-01",
-      "headline": "AUD 0,648'i korudu; güçlü won 861,0'a çekti",
-      "brief": "31 Ara'da sığ işlemlerde güçlü dolara rağmen AUD/USD 0,648'de (ECB 0,6482) tutundu ancak won rallisi ECB AUD/KRW'yi 861,0 won'a indirdi."
+      "data_as_of": "2027-01-02",
+      "headline": "AUD yılbaşı sakinliğinde 0,648'i korudu; 861,0 won",
+      "brief": "1 Ocak tatilinde küresel piyasalar kapalıyken AUD/USD 0,648 (ECB 0,6482) yakınında kaldı. Orta Doğu gerilimi ve güçlü dolar ECB AUD/KRW'yi 861,0 won'da tuttu."
     },
     "CAD": {
       "rate_to_krw": "920.316795",
-      "data_as_of": "2027-01-01",
-      "headline": "Petrol +%5 sıçradı, USD/CAD 1,443'te; 920,3 won",
-      "brief": "31 Ara'da Orta Doğu gerilimiyle WTI petrol %5'ten fazla artarak 80,6 $'a çıkarken USD/CAD 1,443'te (ECB 1,4434) kaldı; ECB CAD/KRW 920,3 won."
+      "data_as_of": "2027-01-02",
+      "headline": "Brent 90 $'ı aştı, CAD 1,443'te desteklendi; 920,3 won",
+      "brief": "1 Ocak'ta Brent petrolün Orta Doğu gerilimiyle 90 $'ı aşması Kanada dolarını destekledi. Tatilde USD/CAD 1,443'te (ECB 1,4434) kaldı; ECB CAD/KRW 920,3 won."
     },
     "CHF": {
       "rate_to_krw": "1526.832447",
-      "data_as_of": "2027-01-01",
-      "headline": "Güçlü dolar USD/CHF'yi 0,870'e taşıdı; 1.526,8 won",
-      "brief": "31 Ara'da sakin yıl sonu işlemlerinde USD/CHF 0,870'e (ECB 0,8700) çıkarken EUR/CHF 0,9209'da kaldı; ECB CHF/KRW 1.526,8 won oldu."
+      "data_as_of": "2027-01-02",
+      "headline": "Orta Doğu riski ve ABD faizleriyle 0,870; 1.526,8 won",
+      "brief": "1 Ocak tatilinde USD/CHF 0,870 (ECB 0,8700) seviyesinde durdu. Orta Doğu güvenli liman talebi ve yüksek ABD faizleriyle ECB CHF/KRW 1.526,8 won oldu."
     },
     "CNY": {
       "rate_to_krw": "199.257422",
-      "data_as_of": "2027-01-01",
-      "headline": "PBOC 6,6988 sabitleme ve Şanghay +%0,76; 199,3 won",
-      "brief": "31 Ara'da PBOC USD/CNY'yi Temmuz 2022'den beri en güçlü 6,6988 seviyesinde belirledi; Şanghay %0,76 (3.610,97) yükseldi, ECB CNY/KRW 199,3."
+      "data_as_of": "2027-01-02",
+      "headline": "CFETS sepetinde euro 1., dolar ağırlığı düştü; 199,3 won",
+      "brief": "1 Ocak'ta yürürlüğe giren 2027 CFETS yuan sepetinde euro (%18,38) ilk kez doları (%15,95) geçti. Tatilde ECB CNY/KRW 199,3 won'da sabit kaldı."
     },
     "EUR": {
       "rate_to_krw": "1406.060000",
-      "data_as_of": "2027-01-01",
-      "headline": "Sıçrayan ABD faizleriyle euro 1,0585'e indi; 1.406,1",
-      "brief": "31 Ara'da ABD tahvil getirilerindeki sıçrama ve güçlü dolarla EUR/USD 1,0585'e (ECB 1,0585) düştü; ECB EUR/KRW 1.406,1 won oldu."
+      "data_as_of": "2027-01-02",
+      "headline": "Euro CFETS sepetinde 1. sırada (%18,38); 1.406,1 won",
+      "brief": "1 Ocak'ta ECB kapalıyken EUR/USD 1,0585, ECB EUR/KRW 1.406,1 won'da (1.406,06) kaldı. Buna karşın euro CFETS sepetinde %18,38 ile liderliğe yükseldi."
     },
     "GBP": {
       "rate_to_krw": "1687.947179",
-      "data_as_of": "2027-01-01",
-      "headline": "Sterlin 1,271'de tutundu; won güçlenince 1.687,9",
-      "brief": "31 Ara'da düşük likiditede GBP/USD 1,271 (ECB 1,2707) yakınında sakin kaldı ancak won'daki yükseliş ECB GBP/KRW'yi 1.687,9 won'a indirdi."
+      "data_as_of": "2027-01-02",
+      "headline": "Londra tatili sterlini 1,271'de tuttu; 1.687,9 won",
+      "brief": "1 Ocak'ta Londra ve Seul kapalıyken GBP/USD 1,271 (ECB 1,2707) yakınında kaldı. Yükselen petrol ve güçlü dolar baskısıyla ECB GBP/KRW 1.687,9 won'da."
     },
     "HKD": {
       "rate_to_krw": "169.364009",
-      "data_as_of": "2027-01-01",
-      "headline": "Hang Seng +%0,22 ve HKD bandı 7,843'te sabit; 169,4",
-      "brief": "31 Ara'da yarım günlük seansta Hang Seng %0,22 (22.773,48) artarken HKD 7,843 (ECB 7,8432) yakınında sakin kaldı; ECB HKD/KRW 169,4 won."
+      "data_as_of": "2027-01-02",
+      "headline": "HKD bandı 7,843'te sabit & CFETS payı arttı; 169,4",
+      "brief": "1 Ocak'ta Hong Kong kapalıyken HKD 7,843 (ECB 7,8432) yakınında dengeli kaldı. 2027 CFETS sepet payı da yükselirken ECB HKD/KRW 169,4 won oldu."
     },
     "JPY": {
       "rate_to_krw": "8.169543",
-      "data_as_of": "2027-01-01",
-      "headline": "Tokyo tatili ve ABD faizleriyle yen 162,6; 817,0 won",
-      "brief": "31 Ara'da Tokyo kapalıyken ABD getirilerindeki artış USD/JPY'yi 162,6'ya (ECB 162,60) çıkardı; ECB JPY/KRW 100 yen başına 817,0 won'a indi."
+      "data_as_of": "2027-01-02",
+      "headline": "Tokyo tatili ve BOJ beklentisiyle yen 162,6; 817,0 won",
+      "brief": "1 Ocak'ta Tokyo kapalıyken USD/JPY 162,6 (ECB 162,60) yakınında kaldı. Piyasalar 19 Ocak'ta BOJ'un %1,5'te sabit kalmasını >%90 fiyatlıyor; ECB JPY/KRW 817,0."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2027-01-01",
-      "headline": "İhracatçı satışlarıyla Seul 1.325,9'da (-7,1 won) kapandı",
-      "brief": "31 Ara'da Seul'de yılın son döviz seansında ihracatçı dolar satışlarıyla USD/KRW 7,1 won düşerek 1.325,9'da kapandı; ECB 1.328,4."
+      "data_as_of": "2027-01-02",
+      "headline": "CFETS won ağırlığı %8,72'ye çıktı; ECB 1.328,4 won",
+      "brief": "1 Ocak'ta Seul kapalıyken USD/KRW 1.325,9 kapanışını (ECB 1.328,4 won) korudu. 2027 CFETS won payı 4 Ocak açılışı öncesi %8,72'ye yükseldi."
     },
     "USD": {
       "rate_to_krw": "1328.351441",
-      "data_as_of": "2027-01-01",
-      "headline": "ABD 10Y faizi %5,21 & DXY 107,47; ECB 1.328,4 won",
-      "brief": "31 Ara'da 10 yıllık ABD tahvil faizi %5,21'e, DXY 107,47'ye sıçrarken S&P 500 %0,90 geriledi; won rallisi ECB USD/KRW'yi 1.328,4'te tuttu."
+      "data_as_of": "2027-01-02",
+      "headline": "DXY 2027'ye 107,47 ile güçlü başladı; CFETS %15,95",
+      "brief": "1 Ocak tatilinde DXY yeni yıla 107,47 yakınında güçlü girdi. Ancak doların 2027 CFETS sepetindeki ağırlığı %15,95'e düşürüldü; ECB USD/KRW 1.328,4 won."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261231T233308Z",
-    "source_input_digest": "822740870c2d2811f923b54141b83906e17cad36452e5e3904b2e81cac4a1bda",
-    "translated_at": "2026-12-31T23:33:08+00:00",
+    "source_batch_id": "20270101T233338Z",
+    "source_input_digest": "f5cb2526c159de978dc7a639594b9970b4fd4119b25b4ff9cca28743f2de6ba4",
+    "translated_at": "2027-01-01T23:33:38+00:00",
     "direction": "ltr"
   }
 }

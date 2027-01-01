@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261231T233308Z",
-  "published_at": "2026-12-31T23:33:08+00:00",
-  "checked_at": "2026-12-31T23:33:08+00:00",
-  "valid_until": "2027-01-02T11:33:08+00:00",
+  "batch_id": "20270101T233338Z",
+  "published_at": "2027-01-01T23:33:38+00:00",
+  "checked_at": "2027-01-01T23:33:38+00:00",
+  "valid_until": "2027-01-03T11:33:38+00:00",
   "locale": "es",
-  "input_digest": "822740870c2d2811f923b54141b83906e17cad36452e5e3904b2e81cac4a1bda",
+  "input_digest": "f5cb2526c159de978dc7a639594b9970b4fd4119b25b4ff9cca28743f2de6ba4",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "es",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "1328.351441",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -36,7 +36,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "Ventas exportadoras llevan cierre en Seúl a 1.325,9 wones",
-        "summary": "El 31 dic., en la última sesión cambiaria de Seúl en 2026, USD/KRW cayó 7,1 wones a 1.325,9 por ventas de exportadores (BCE 1.328,4).",
+        "headline": "Cierre festivo en 1.328,4; DXY 107,47 y won CFETS 8,72%",
+        "summary": "Con Seúl y NY cerrados el 1 ene., BCE USD/KRW siguió en 1.328,4 wones (Seúl 1.325,9). DXY inició 2027 firme en 107,47 y el peso del won en la cesta CFETS 2027 subió al 8,72%.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "es",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "1406.060000",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -82,7 +82,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "Alza de rendimientos EE. UU. lleva EUR/KRW a 1.406,1",
-        "summary": "EUR/KRW cayó a 1.406,1 wones (BCE 1.406,06) el 31 dic. El salto del bono a 10 años al 5,21% y el dólar firme empujaron a EUR/USD hasta 1,0585.",
+        "headline": "Euro #1 en cesta CFETS (18,38%); EUR/KRW sigue en 1.406,1",
+        "summary": "Con el BCE cerrado el 1 ene., EUR/KRW siguió en 1.406,1 wones (1.406,06) y EUR/USD en 1,0585. Aun así, el euro superó por primera vez al dólar en la cesta CFETS con 18,38%.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "es",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "8.169543",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -128,7 +128,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "Rendimientos EE. UU. llevan USD/JPY a 162,6; JPY/KRW 817,0",
-        "summary": "JPY/KRW bajó a 817,0 wones por 100 yenes (BCE 8,170) el 31 dic. Con Tokio cerrado por festivo, los mayores rendimientos en EE. UU. subieron USD/JPY a ~162,6 (BCE 162,60).",
+        "headline": "Feriado en Tokio y pausa del BOJ dejan JPY/KRW en 817,0",
+        "summary": "Con mercados cerrados el 1 ene., BCE JPY/KRW quedó en 817,0 wones por 100 yenes (8,170). El mercado ve >90% de opción de pausa del BOJ al 1,5% el 19 ene. con USD/JPY en 162,6.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "es",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "1687.947179",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -174,7 +174,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "Libra firme en 1,271 y alza del won llevan GBP/KRW a 1.687,9",
-        "summary": "GBP/KRW retrocedió a 1.687,9 wones (BCE 1.687,95) el 31 dic. Pese a que GBP/USD resistió cerca de 1,271 (BCE 1,2707), la fortaleza del won bajó el cruce.",
+        "headline": "Feriado en Londres y Seúl mantiene GBP/KRW en 1.687,9 wones",
+        "summary": "El 1 ene., el cierre por Año Nuevo en Londres y Seúl dejó BCE GBP/KRW en 1.687,9 wones (1.687,95). GBP/USD aguarda cerca de 1,271 (BCE 1,2707) la reapertura del 4 de enero.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "es",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "199.257422",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -220,7 +220,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "Fijación PBOC 6,6988 y Shanghái +0,76%; CNY/KRW en 199,3",
-        "summary": "CNY/KRW bajó a 199,3 wones (BCE 199,26) el 31 dic. El PBOC fijó USD/CNY en 6,6988, su nivel más fuerte desde julio de 2022, y Shanghái subió 0,76%.",
+        "headline": "El euro lidera cesta CFETS 2027; CNY/KRW sigue en 199,3 wones",
+        "summary": "Con mercados cerrados el 1 ene., BCE CNY/KRW siguió en 199,3 wones (199,26). La cesta CFETS 2027 ubicó al euro primero (18,38%) y elevó al won al tercer lugar (8,72%).",
         "evidence_ids": [
           "e1",
           "e2"
@@ -247,70 +247,70 @@
   "currencies": {
     "AUD": {
       "rate_to_krw": "861.028781",
-      "data_as_of": "2027-01-01",
-      "headline": "AUD defiende 0,648 pero won fuerte lo baja a 861,0 wones",
-      "brief": "El 31 dic., AUD/USD resistió cerca de 0,648 (BCE 0,6482) pese al dólar firme, pero la subida del won bajó BCE AUD/KRW a 861,0 wones."
+      "data_as_of": "2027-01-02",
+      "headline": "AUD sostiene 0,648 en pausa de Año Nuevo; 861,0 wones",
+      "brief": "Con mercados cerrados el 1 ene., AUD/USD siguió cerca de 0,648 (BCE 0,6482). Tensiones en Oriente Medio y dólar firme dejan BCE AUD/KRW en 861,0 wones."
     },
     "CAD": {
       "rate_to_krw": "920.316795",
-      "data_as_of": "2027-01-01",
-      "headline": "Crudo +5% sostiene USD/CAD en 1,443; 920,3 wones",
-      "brief": "Con el WTI subiendo más de 5% hacia 80,6 $ por tensiones en Oriente Medio el 31 dic., USD/CAD siguió en 1,443 (BCE 1,4434); BCE CAD/KRW 920,3."
+      "data_as_of": "2027-01-02",
+      "headline": "Brent supera $90 y apoya al CAD en 1,443; 920,3 wones",
+      "brief": "El 1 ene., el Brent superó los 90 $/barril por tensiones en Oriente Medio, apoyando al CAD. En la pausa festiva, USD/CAD siguió en 1,443 (BCE 1,4434); BCE CAD/KRW 920,3."
     },
     "CHF": {
       "rate_to_krw": "1526.832447",
-      "data_as_of": "2027-01-01",
-      "headline": "Dólar firme lleva USD/CHF a 0,870; 1.526,8 wones",
-      "brief": "En flujos tranquilos el 31 dic., USD/CHF subió a 0,870 (BCE 0,8700) con EUR/CHF en 0,9209, situando BCE CHF/KRW en 1.526,8 wones."
+      "data_as_of": "2027-01-02",
+      "headline": "Tensión en Oriente Medio y tasas EE. UU.: 0,870; 1.526,8",
+      "brief": "En la pausa global del 1 ene., USD/CHF quedó en 0,870 (BCE 0,8700). Demanda refugio y altos rendimientos en EE. UU. mantienen BCE CHF/KRW en 1.526,8 wones."
     },
     "CNY": {
       "rate_to_krw": "199.257422",
-      "data_as_of": "2027-01-01",
-      "headline": "Fijación PBOC 6,6988 y Shanghái +0,76%; 199,3 wones",
-      "brief": "El 31 dic., el PBOC fijó USD/CNY en 6,6988, su nivel más fuerte desde julio de 2022, y Shanghái subió 0,76% (3.610,97); BCE CNY/KRW 199,3."
+      "data_as_of": "2027-01-02",
+      "headline": "Euro lidera cesta CFETS 2027 y baja peso USD; 199,3",
+      "brief": "En la cesta CFETS 2027 vigente desde el 1 ene., el euro (18,38%) superó por primera vez al dólar (15,95%). En el feriado, BCE CNY/KRW siguió en 199,3 wones."
     },
     "EUR": {
       "rate_to_krw": "1406.060000",
-      "data_as_of": "2027-01-01",
-      "headline": "Alza de rendimientos EE. UU. lleva euro a 1,0585; 1.406,1",
-      "brief": "El 31 dic., EUR/USD bajó a 1,0585 (BCE 1,0585) por el salto de los rendimientos y el dólar fuerte, llevando BCE EUR/KRW a 1.406,1 wones."
+      "data_as_of": "2027-01-02",
+      "headline": "Euro #1 en cesta CFETS (18,38%); 1.406,1 wones",
+      "brief": "Con el BCE cerrado el 1 ene., EUR/USD quedó en 1,0585 y BCE EUR/KRW en 1.406,1 wones (1.406,06). Destaca que el euro pasó al 1.er puesto en CFETS con 18,38%."
     },
     "GBP": {
       "rate_to_krw": "1687.947179",
-      "data_as_of": "2027-01-01",
-      "headline": "Libra resiste en 1,271 pero alza del won la baja a 1.687,9",
-      "brief": "El 31 dic., GBP/USD se mantuvo firme cerca de 1,271 (BCE 1,2707) en escasa liquidez, pero la fortaleza del won bajó BCE GBP/KRW a 1.687,9 wones."
+      "data_as_of": "2027-01-02",
+      "headline": "Feriado en Londres deja libra en 1,271; 1.687,9 wones",
+      "brief": "Con Londres y Seúl cerrados el 1 ene., GBP/USD se mantuvo cerca de 1,271 (BCE 1,2707). Entre crudo al alza y dólar firme, BCE GBP/KRW sigue en 1.687,9 wones."
     },
     "HKD": {
       "rate_to_krw": "169.364009",
-      "data_as_of": "2027-01-01",
-      "headline": "Hang Seng +0,22% y banda HKD estable en 7,843; 169,4",
-      "brief": "El 31 dic., el Hang Seng ganó 0,22% (22.773,48) en media jornada y el HKD siguió estable en 7,843 (BCE 7,8432); BCE HKD/KRW 169,4 wones."
+      "data_as_of": "2027-01-02",
+      "headline": "Banda HKD estable en 7,843 y mayor peso CFETS; 169,4",
+      "brief": "Con Hong Kong cerrado el 1 ene., el HKD siguió estable en 7,843 (BCE 7,8432). Su peso en la cesta CFETS 2027 también subió; BCE HKD/KRW marca 169,4 wones."
     },
     "JPY": {
       "rate_to_krw": "8.169543",
-      "data_as_of": "2027-01-01",
-      "headline": "Festivo en Tokio y yields EE. UU. llevan yen a 162,6; 817,0",
-      "brief": "Con Tokio cerrado el 31 dic., el alza de yields en EE. UU. subió USD/JPY a ~162,6 (BCE 162,60) y BCE JPY/KRW bajó a 817,0 wones por 100 yenes."
+      "data_as_of": "2027-01-02",
+      "headline": "Feriado en Tokio y pausa BOJ dejan yen en 162,6; 817,0",
+      "brief": "Con Tokio cerrado el 1 ene., USD/JPY siguió cerca de 162,6 (BCE 162,60). El mercado da >90% de pausa del BOJ al 1,5% el 19 ene.; BCE JPY/KRW en 817,0 wones."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2027-01-01",
-      "headline": "Ventas exportadoras cierran Seúl en 1.325,9 (-7,1 wones)",
-      "brief": "En la última sesión de Seúl el 31 dic., ventas de dólares de exportadores bajaron USD/KRW 7,1 wones a 1.325,9; BCE fijó 1.328,4 wones."
+      "data_as_of": "2027-01-02",
+      "headline": "Peso del won en CFETS sube al 8,72%; BCE 1.328,4 wones",
+      "brief": "Con Seúl cerrado el 1 ene., USD/KRW mantuvo su cierre de 1.325,9 (BCE 1.328,4 wones). El peso del won en CFETS 2027 subió al 8,72% rumbo a la apertura del 4 ene."
     },
     "USD": {
       "rate_to_krw": "1328.351441",
-      "data_as_of": "2027-01-01",
-      "headline": "Bono 10A EE. UU. salta al 5,21% y DXY 107,47; BCE 1.328,4",
-      "brief": "El 31 dic., el bono a 10 años saltó al 5,21% y DXY subió a 107,47 con el S&P 500 (-0,90%); BCE USD/KRW cerró en 1.328,4 wones."
+      "data_as_of": "2027-01-02",
+      "headline": "DXY inicia 2027 firme en 107,47; peso CFETS baja a 15,95%",
+      "brief": "En la pausa del 1 ene., DXY arrancó 2027 fuerte cerca de 107,47. Sin embargo, el peso del dólar en la cesta CFETS 2027 bajó a 15,95%; BCE USD/KRW 1.328,4."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261231T233308Z",
-    "source_input_digest": "822740870c2d2811f923b54141b83906e17cad36452e5e3904b2e81cac4a1bda",
-    "translated_at": "2026-12-31T23:33:08+00:00",
+    "source_batch_id": "20270101T233338Z",
+    "source_input_digest": "f5cb2526c159de978dc7a639594b9970b4fd4119b25b4ff9cca28743f2de6ba4",
+    "translated_at": "2027-01-01T23:33:38+00:00",
     "direction": "ltr"
   }
 }

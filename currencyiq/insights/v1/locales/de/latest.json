@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2",
-  "batch_id": "20261231T233308Z",
-  "published_at": "2026-12-31T23:33:08+00:00",
-  "checked_at": "2026-12-31T23:33:08+00:00",
-  "valid_until": "2027-01-02T11:33:08+00:00",
+  "batch_id": "20270101T233338Z",
+  "published_at": "2027-01-01T23:33:38+00:00",
+  "checked_at": "2027-01-01T23:33:38+00:00",
+  "valid_until": "2027-01-03T11:33:38+00:00",
   "locale": "de",
-  "input_digest": "822740870c2d2811f923b54141b83906e17cad36452e5e3904b2e81cac4a1bda",
+  "input_digest": "f5cb2526c159de978dc7a639594b9970b4fd4119b25b4ff9cca28743f2de6ba4",
   "source": {
     "id": "ECB",
     "name": "European Central Bank",
@@ -20,9 +20,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 USD",
       "locale": "de",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "1328.351441",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -36,7 +36,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -51,8 +51,8 @@
         }
       },
       "analysis": {
-        "headline": "Exporteursverkäufe drücken Seoul zum Jahresende auf 1.325,9 Won",
-        "summary": "Zum Jahresabschluss 2026 in Seoul am 31. Dez. fiel USD/KRW durch Dollarverkäufe der Exporteure um 7,1 Won auf 1.325,9 (EZB 1.328,4).",
+        "headline": "Feiertagskurs 1.328,4; DXY 107,47 & CFETS-Won auf 8,72%",
+        "summary": "Am 1. Jan. blieben Seoul und NY geschlossen; EZB USD/KRW hielt 1.328,4 Won (Seoul 1.325,9). Der DXY startete stark bei 107,47, während der Won im CFETS-Korb 2027 auf 8,72% stieg.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -66,9 +66,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 EUR",
       "locale": "de",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "1406.060000",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -82,7 +82,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -97,8 +97,8 @@
         }
       },
       "analysis": {
-        "headline": "Steile US-Renditen & fester Dollar drücken EUR/KRW auf 1.406,1",
-        "summary": "EUR/KRW sank am 31. Dez. auf 1.406,1 Won (EZB 1.406,06). Der Sprung der 10J-US-Rendite auf 5,21% und Dollarstärke drückten EUR/USD bis auf 1,0585.",
+        "headline": "Euro Nr. 1 im CFETS-Korb (18,38%); EUR/KRW bei 1.406,1 Won",
+        "summary": "Wegen Neujahrsfeiertag blieb EZB EUR/KRW am 1. Jan. bei 1.406,1 Won (1.406,06) und EUR/USD bei 1,0585. Dennoch überholte der Euro im CFETS-Korb mit 18,38% erstmals den Dollar.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -112,9 +112,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 JPY",
       "locale": "de",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "8.169543",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -128,7 +128,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -143,8 +143,8 @@
         }
       },
       "analysis": {
-        "headline": "USD/JPY bei 162,6 im Feiertagshandel; JPY/KRW bei 817,0",
-        "summary": "JPY/KRW sank am 31. Dez. auf 817,0 Won je 100 Yen (EZB 8,170). Während Tokio geschlossen blieb, stieg USD/JPY mit den US-Renditen auf rund 162,6 (EZB 162,60).",
+        "headline": "Tokio-Pause & BOJ-Erwartung halten JPY/KRW auf 817,0 Won",
+        "summary": "Bei geschlossenen Märkten am 1. Jan. lag EZB JPY/KRW bei 817,0 Won je 100 Yen (8,170). Mit >90% Wahrscheinlichkeit für eine BOJ-Pause bei 1,5% am 19. Jan. bleibt USD/JPY bei 162,6.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -158,9 +158,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 GBP",
       "locale": "de",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "1687.947179",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -174,7 +174,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -189,8 +189,8 @@
         }
       },
       "analysis": {
-        "headline": "Stabiles Pfund bei 1,271 & starker Won senken GBP/KRW auf 1.687,9",
-        "summary": "GBP/KRW fiel am 31. Dez. auf 1.687,9 Won (EZB 1.687,95). GBP/USD hielt sich bei rund 1,271 (EZB 1,2707), doch der festere Won drückte den Kurs.",
+        "headline": "Feiertagsruhe in London & Seoul hält GBP/KRW auf 1.687,9",
+        "summary": "Am 1. Jan. hielten Feiertagsschließungen in London und Seoul EZB GBP/KRW auf 1.687,9 Won (1.687,95). GBP/USD wartet bei ~1,271 (EZB 1,2707) auf den Handelsstart am 4. Januar.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -204,9 +204,9 @@
       "base_units": 1,
       "rate_unit": "KRW per 1 CNY",
       "locale": "de",
-      "data_as_of": "2027-01-01",
+      "data_as_of": "2027-01-02",
       "reference_rate": "199.257422",
-      "generated_at": "2026-12-31T23:33:08+00:00",
+      "generated_at": "2027-01-01T23:33:38+00:00",
       "summary_origin": "computed_observations",
       "validation": {
         "status": "passed"
@@ -220,7 +220,7 @@
         {
           "id": "e2",
           "label": "ECB",
-          "text": "2027-01-01"
+          "text": "2027-01-02"
         }
       ],
       "metrics": {
@@ -235,8 +235,8 @@
         }
       },
       "analysis": {
-        "headline": "PBOC-Fixing 6,6988 & Shanghai +0,76%; CNY/KRW bei 199,3",
-        "summary": "CNY/KRW fiel am 31. Dez. auf 199,3 Won (EZB 199,26). Die PBOC setzte USD/CNY auf 6,6988 – den stärksten Stand seit Juli 2022 –, während Shanghai um 0,76% stieg.",
+        "headline": "Euro übernimmt CFETS-Spitze 2027; CNY/KRW bei 199,3 Won",
+        "summary": "Am Neujahrstag (1. Jan.) blieben die Märkte geschlossen; EZB CNY/KRW lag bei 199,3 Won (199,26). Im CFETS-Korb 2027 stieg der Euro auf Platz 1 (18,38%), der Won auf 8,72%.",
         "evidence_ids": [
           "e1",
           "e2"
@@ -247,70 +247,70 @@
   "currencies": {
     "AUD": {
       "rate_to_krw": "861.028781",
-      "data_as_of": "2027-01-01",
-      "headline": "AUD behauptet 0,648; starker Won drückt auf 861,0 Won",
-      "brief": "Am 31. Dez. hielt sich AUD/USD in dünner Jahresendliquidität bei ~0,648 (EZB 0,6482), doch die Won-Rally drückte EZB AUD/KRW auf 861,0 Won."
+      "data_as_of": "2027-01-02",
+      "headline": "AUD hält 0,648 in Neujahrsruhe; EZB 861,0 Won",
+      "brief": "Bei weltweiten Neujahrsschließungen am 1. Jan. hielt sich AUD/USD nahe 0,648 (EZB 0,6482). Nahost-Spannungen und Dollarstärke hielten EZB AUD/KRW bei 861,0 Won."
     },
     "CAD": {
       "rate_to_krw": "920.316795",
-      "data_as_of": "2027-01-01",
-      "headline": "Ölsprung +5% stützt CAD bei 1,443; 920,3 Won",
-      "brief": "WTI-Öl sprang am 31. Dez. wegen Nahost-Spannungen über 5% auf ~80,6 $, wodurch USD/CAD bei 1,443 (EZB 1,4434) hielt; EZB CAD/KRW 920,3 Won."
+      "data_as_of": "2027-01-02",
+      "headline": "Brent über 90 $ stützt CAD bei 1,443; 920,3 Won",
+      "brief": "Am 1. Jan. kletterte Brent-Öl wegen Nahost-Risiken über 90 $/Barrel und stützte den CAD. Im Feiertagshandel lag USD/CAD bei 1,443 (EZB 1,4434); EZB CAD/KRW 920,3 Won."
     },
     "CHF": {
       "rate_to_krw": "1526.832447",
-      "data_as_of": "2027-01-01",
-      "headline": "Fester Dollar hebt USD/CHF auf 0,870; 1.526,8 Won",
-      "brief": "Im ruhigen Jahresendhandel am 31. Dez. stieg USD/CHF auf 0,870 (EZB 0,8700) bei EUR/CHF 0,9209; EZB CHF/KRW notierte bei 1.526,8 Won."
+      "data_as_of": "2027-01-02",
+      "headline": "Nahost-Risiko & US-Zinsen halten CHF bei 0,870; 1.526,8",
+      "brief": "Während der Feiertagspause am 1. Jan. pausierte USD/CHF bei 0,870 (EZB 0,8700). Sichere-Hafen-Nachfrage und hohe US-Renditen hielten EZB CHF/KRW bei 1.526,8 Won."
     },
     "CNY": {
       "rate_to_krw": "199.257422",
-      "data_as_of": "2027-01-01",
-      "headline": "PBOC-Fixing 6,6988 & Shanghai +0,76%; 199,3 Won",
-      "brief": "Am 31. Dez. setzte die PBOC USD/CNY auf 6,6988 (stärkstes Fixing seit Juli 2022); Shanghai stieg 0,76% (3.610,97), EZB CNY/KRW lag bei 199,3 Won."
+      "data_as_of": "2027-01-02",
+      "headline": "Euro im CFETS-Korb 2027 vorn, Dollar gekürzt; 199,3",
+      "brief": "Im CFETS-Yuan-Korb 2027 ab 1. Jan. überholte der Euro (18,38%) erstmals den Dollar (15,95%). Bei Neujahrsruhe lag EZB CNY/KRW unverändert bei 199,3 Won."
     },
     "EUR": {
       "rate_to_krw": "1406.060000",
-      "data_as_of": "2027-01-01",
-      "headline": "US-Renditeanstieg drückt Euro auf 1,0585; 1.406,1 Won",
-      "brief": "Am 31. Dez. fiel EUR/USD durch steigende US-Renditen und Dollarstärke auf 1,0585 (EZB 1,0585), sodass EZB EUR/KRW auf 1.406,1 Won sank."
+      "data_as_of": "2027-01-02",
+      "headline": "Euro Nr. 1 im CFETS-Korb (18,38%); 1.406,1 Won",
+      "brief": "Da die EZB am 1. Jan. geschlossen blieb, verharrten EUR/USD bei 1,0585 und EZB EUR/KRW bei 1.406,1 Won (1.406,06). Im CFETS-Korb stieg der Euro auf Platz 1 (18,38%)."
     },
     "GBP": {
       "rate_to_krw": "1687.947179",
-      "data_as_of": "2027-01-01",
-      "headline": "Pfund hält 1,271; Won-Stärke senkt Kurs auf 1.687,9",
-      "brief": "Am 31. Dez. behauptete sich GBP/USD bei dünnem Handel um 1,271 (EZB 1,2707), doch der stärkere Won drückte EZB GBP/KRW auf 1.687,9 Won."
+      "data_as_of": "2027-01-02",
+      "headline": "Londoner Neujahrspause hält Pfund bei 1,271; 1.687,9",
+      "brief": "Mit London und Seoul am 1. Jan. geschlossen blieb GBP/USD bei ~1,271 (EZB 1,2707). Hohe Ölpreise und ein fester Dollar hielten EZB GBP/KRW bei 1.687,9 Won."
     },
     "HKD": {
       "rate_to_krw": "169.364009",
-      "data_as_of": "2027-01-01",
-      "headline": "Hang Seng +0,22% & HKD-Peg stabil bei 7,843; 169,4",
-      "brief": "Am 31. Dez. legte der Hang Seng im verkürzten Handel 0,22% zu (22.773,48); HKD blieb stabil bei 7,843 (EZB 7,8432), EZB HKD/KRW 169,4 Won."
+      "data_as_of": "2027-01-02",
+      "headline": "HKD-Peg stabil bei 7,843 & CFETS-Anteil hoch; 169,4",
+      "brief": "Bei geschlossenem Markt in Hongkong am 1. Jan. blieb HKD stabil bei 7,843 (EZB 7,8432). Auch das CFETS-Gewicht 2027 stieg leicht; EZB HKD/KRW lag bei 169,4 Won."
     },
     "JPY": {
       "rate_to_krw": "8.169543",
-      "data_as_of": "2027-01-01",
-      "headline": "Tokio-Feiertag & US-Zinsen heben USD/JPY auf 162,6; 817,0",
-      "brief": "Während Tokio am 31. Dez. geschlossen blieb, trieben US-Renditen USD/JPY auf ~162,6 (EZB 162,60); EZB JPY/KRW sank auf 817,0 Won je 100 Yen."
+      "data_as_of": "2027-01-02",
+      "headline": "Tokio-Feiertag & BOJ-Pause stützen 162,6; 817,0 Won",
+      "brief": "Während Tokio am 1. Jan. geschlossen blieb, notierte USD/JPY bei 162,6 (EZB 162,60). Über 90% erwarten eine BOJ-Pause bei 1,5% am 19. Jan.; EZB JPY/KRW 817,0 Won."
     },
     "KRW": {
       "rate_to_krw": "1.000000",
-      "data_as_of": "2027-01-01",
-      "headline": "Exporteursverkäufe senken Seoul-Schluss auf 1.325,9 Won",
-      "brief": "Zum Jahresabschluss 2026 in Seoul (31. Dez.) fiel USD/KRW nach Dollarverkäufen von Exporteuren um 7,1 Won auf 1.325,9 (EZB 1.328,4 Won)."
+      "data_as_of": "2027-01-02",
+      "headline": "CFETS-Won-Gewicht steigt auf 8,72%; EZB 1.328,4 Won",
+      "brief": "Am Neujahrsfeiertag in Seoul (1. Jan.) blieb USD/KRW beim Jahresschluss von 1.325,9 (EZB 1.328,4). Das CFETS-Gewicht 2027 stieg auf 8,72% vor dem Start am 4. Jan."
     },
     "USD": {
       "rate_to_krw": "1328.351441",
-      "data_as_of": "2027-01-01",
-      "headline": "10J-US-Rendite 5,21% & DXY 107,47; EZB 1.328,4 Won",
-      "brief": "Am 31. Dez. sprang die 10J-US-Rendite auf 5,21%, DXY stieg auf 107,47 und der S&P 500 fiel 0,90%; EZB USD/KRW schloss bei 1.328,4 Won."
+      "data_as_of": "2027-01-02",
+      "headline": "DXY startet 2027 fest bei 107,47; CFETS auf 15,95%",
+      "brief": "In der Feiertagspause am 1. Jan. startete der DXY stark bei 107,47 ins Jahr 2027. Zugleich sank das USD-Gewicht im CFETS-Korb auf 15,95%; EZB USD/KRW 1.328,4 Won."
     }
   },
   "translation": {
     "source_locale": "ko",
-    "source_batch_id": "20261231T233308Z",
-    "source_input_digest": "822740870c2d2811f923b54141b83906e17cad36452e5e3904b2e81cac4a1bda",
-    "translated_at": "2026-12-31T23:33:08+00:00",
+    "source_batch_id": "20270101T233338Z",
+    "source_input_digest": "f5cb2526c159de978dc7a639594b9970b4fd4119b25b4ff9cca28743f2de6ba4",
+    "translated_at": "2027-01-01T23:33:38+00:00",
     "direction": "ltr"
   }
 }
